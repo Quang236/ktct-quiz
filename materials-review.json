@@ -1,0 +1,4732 @@
+[
+  {
+    "id": "s840-1-8",
+    "text": "Ý nghĩa của tư tưởng kinh tế của chủ nghĩa trọng Thương là gì?",
+    "options": [
+      "Phát hiện ra quy luật kinh tế",
+      "Áp dụng quy luật kinh tế",
+      "Chưa phát hiện quy luật kinh tế",
+      "Phát hiện và áp dụng quy luật kinh tế"
+    ],
+    "chapter": 1,
+    "sources": [
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 4,
+        "number": 8,
+        "chapter": 1
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 4,
+          "number": 8,
+          "chapter": 1
+        },
+        "letter": "C",
+        "notation": "key"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 1, mục I, Chủ nghĩa trọng thương",
+      "originalAnswer": "C"
+    },
+    "reviewReasons": [
+      "Phương án khóa nêu hạn chế của trọng thương, trong khi câu hỏi hỏi ý nghĩa. Đóng góp được giáo trình ghi nhận là bước đầu nghiên cứu nền sản xuất tư bản chủ nghĩa và nhận ra mục đích tìm kiếm lợi nhuận của nhà tư bản. Không có phương án diễn đạt đóng góp ấy."
+    ]
+  },
+  {
+    "id": "s840-2-12",
+    "text": "Chọn phương án đúng nhất: Hàng hoá có những đặc điểm nào?",
+    "options": [
+      "Không cất trữ được, sản xuất và tiêu dùng diễn ra đồng thời",
+      "Cất trữ được, sản xuất và tiêu dùng diễn ra đồng thời",
+      "Không cất trữ được, sản xuất và tiêu dùng tách rời nhau",
+      "Cất trữ được, sản xuất và tiêu dùng tách rời nhau"
+    ],
+    "chapter": 2,
+    "sources": [
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 12,
+        "number": 12,
+        "chapter": 2
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 12,
+          "number": 12,
+          "chapter": 2
+        },
+        "letter": "A",
+        "notation": "key"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 2, mục Hàng hóa"
+    },
+    "reviewReasons": [
+      "Đề hỏi hàng hóa nói chung nhưng các lựa chọn dùng khả năng cất trữ và thời điểm tiêu dùng để phân biệt hàng hóa hữu hình với dịch vụ. A trong khóa đáp án chỉ mô tả một đặc điểm thường gặp của dịch vụ, còn D phù hợp với nhiều hàng hóa hữu hình. Cần nêu loại hàng hóa trong đề."
+    ]
+  },
+  {
+    "id": "s840-2-13",
+    "text": "Chọn phương án đúng nhất: Đặc điểm của hàng hoá hữu hình là…",
+    "options": [
+      "có thể cất trữ được, tồn tại ở các dạng vật thể, thực hiện giá trị sử dụng và giá trị cùng diễn ra",
+      "không thể cất trữ được, tồn tại ở các dạng vật thể, thực hiện giá trị sử dụng và giá trị cùng diễn ra",
+      "có thể cất trữ được, tồn tại ở các dạng phi vật thể, thực hiện giá trị sử dụng và giá trị cùng diễn ra",
+      "không thể cất trữ được, tồn tại ở các dạng phi vật thể, thực hiện giá trị sử dụng và giá trị cùng diễn ra"
+    ],
+    "chapter": 2,
+    "sources": [
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 12,
+        "number": 13,
+        "chapter": 2
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 12,
+          "number": 13,
+          "chapter": 2
+        },
+        "letter": "A",
+        "notation": "key"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 2, mục Hai thuộc tính của hàng hóa"
+    },
+    "reviewReasons": [
+      "A mô tả đúng dạng vật thể và khả năng cất trữ, nhưng mọi lựa chọn đều khẳng định giá trị và giá trị sử dụng được thực hiện cùng lúc. Giá trị được thực hiện qua bán hàng, còn giá trị sử dụng được thực hiện khi tiêu dùng. Hai việc có thể diễn ra ở những thời điểm khác nhau."
+    ]
+  },
+  {
+    "id": "s840-2-47",
+    "text": "Khi tăng cường độ lao động lên 2 lần thì các nhân tố khác như thế nào?",
+    "options": [
+      "Tổng số sản phẩm và lượng giá tri trong một đơn vị hàng hoá cùng tăng lên 2 lần",
+      "Tổng số sản phẩm tăng lên 2 lần và lượng giá trị trong một đơn vị hàng hoá cùng giảm xuống 2 lần",
+      "không đổi",
+      "quyết định lượng giá trị sử dụng"
+    ],
+    "chapter": 2,
+    "sources": [
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 18,
+        "number": 47,
+        "chapter": 2
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 18,
+          "number": 47,
+          "chapter": 2
+        },
+        "letter": "D",
+        "notation": "key"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 2, mục I.2, Cường độ lao động",
+      "originalAnswer": "D"
+    },
+    "reviewReasons": [
+      "Nếu cường độ lao động tăng gấp đôi trong cùng thời gian và các điều kiện khác giữ nguyên, tổng sản lượng và tổng giá trị mới đều tăng gấp đôi, còn giá trị đơn vị không đổi. Phương án “không đổi” thiếu đại lượng và không có phương án nào trình bày đúng toàn bộ kết quả."
+    ]
+  },
+  {
+    "id": "s840-2-116",
+    "text": "Vai trò chủ yếu của thị trường là gì?",
+    "options": [
+      "Thực hiện giá trị hàng hoá, kích thích sự sáng tạo và gắn kết nền kinh tế thành một chỉnh thể",
+      "Thực hiện giá trị hàng hoá, kích thích sự sáng tạo và tạo ra cách thức phân bổ nguồn lực hiệu quả trong nền kinh tế",
+      "Kích thích sự sáng tạo và tạo ra cách thức phân bổ nguồn lực hiệu quả trong nền kinh tế, gắn kết nền kinh tế thành một chỉnh thể",
+      "Thực hiện giá trị hàng hoá và gắn kết nền kinh tế thành một chỉnh thể"
+    ],
+    "chapter": 2,
+    "sources": [
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 31,
+        "number": 116,
+        "chapter": 2
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 31,
+          "number": 116,
+          "chapter": 2
+        },
+        "letter": "A",
+        "notation": "key"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 2, mục II.1.b, Vai trò của thị trường",
+      "originalAnswer": "A"
+    },
+    "reviewReasons": [
+      "Giáo trình liệt kê nhiều vai trò cùng đúng, bao gồm tạo điều kiện cho sản xuất và trao đổi, thúc đẩy phân bổ nguồn lực, và gắn kết nền kinh tế trong nước với thế giới. Các phương án nêu từng vai trò riêng đều có căn cứ."
+    ]
+  },
+  {
+    "id": "s840-3-23",
+    "text": "Giá trị sử dụng hàng hoá sức lao động khác với giá trị sử dụng hàng hoá thông thường ở điểm nào?",
+    "options": [
+      "Tạo ra giá trị nhiều hơn giá trị hàng hoá thông thường",
+      "Phụ thuộc vào yếu tố tinh thần",
+      "Phụ thuộc vào yếu tố lịch sử",
+      "Phụ thuộc vào yếu tố tinh thần và lịch sử"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 53,
+        "number": 23,
+        "chapter": 3
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 53,
+          "number": 23,
+          "chapter": 3
+        },
+        "letter": "D",
+        "notation": "key"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 3, mục I.1.b, Giá trị sử dụng của hàng hóa sức lao động",
+      "originalAnswer": "D"
+    },
+    "reviewReasons": [
+      "Đặc điểm cần tìm là khi sử dụng sức lao động, người mua có thể thu được giá trị mới lớn hơn giá trị của chính sức lao động. Yếu tố lịch sử và tinh thần thuộc mặt giá trị. Phương án so sánh với “giá trị hàng hóa thông thường” dùng sai đối tượng so sánh."
+    ]
+  },
+  {
+    "id": "s840-3-30",
+    "text": "Cạnh tranh trong nội bộ ngành dẫn đến…",
+    "options": [
+      "Giảm giá trị thị trường của hàng hóa và hình thành lợi nhuận bình quân",
+      "Hình thành lợi nhuận độc quyền và giá trị độc quyền",
+      "Giảm giá trị xã hội của hàng hóa",
+      "Chỉ ra nơi đầu tư có lợi cho nhà tư bản"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 55,
+        "number": 30,
+        "chapter": 3
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 55,
+          "number": 30,
+          "chapter": 3
+        },
+        "letter": "A",
+        "notation": "key"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 2, mục II.3, Cạnh tranh; Chương 3, mục III.1, Lợi nhuận",
+      "originalAnswer": "A"
+    },
+    "reviewReasons": [
+      "Cạnh tranh trong nội bộ ngành hình thành giá trị thị trường. Cạnh tranh giữa các ngành dẫn tới tỷ suất lợi nhuận bình quân. Giá trị thị trường cũng không nhất thiết giảm trong mọi trường hợp cạnh tranh."
+    ]
+  },
+  {
+    "id": "s840-3-34",
+    "text": "Khi tỉ lệ phân chia giữa tích luỹ và tiêu dùng đã được xác định thì quy mô tích luỹ phụ thuộc vào khối lượng giá trị thặng dư. Muốn tăng khối lượng giá trị thặng dư thì nhân tố quyết định là…",
+    "options": [
+      "tăng cường bóc lột giá trị thặng dư",
+      "tăng năng suất lao động",
+      "chênh lệch giữa tư bản sử dụng và tư bản tiêu dùng",
+      "quy mô của tư bản ứng trước"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 55,
+        "number": 34,
+        "chapter": 3
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 55,
+          "number": 34,
+          "chapter": 3
+        },
+        "letter": "B",
+        "notation": "key"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 3, mục I.2, Tỷ suất và khối lượng giá trị thặng dư",
+      "originalAnswer": "B"
+    },
+    "reviewReasons": [
+      "Khối lượng giá trị thặng dư phụ thuộc trực tiếp vào tỷ suất giá trị thặng dư và tổng tư bản khả biến. Năng suất lao động có thể tác động gián tiếp thông qua giá trị sức lao động. Đề thiếu điều kiện để chọn một nhân tố trong các phương án."
+    ]
+  },
+  {
+    "id": "s840-3-47",
+    "text": "Lợi nhuận bình quân của các ngành khác nhau phụ thuộc vào…",
+    "options": [
+      "tư bản ứng trước",
+      "tỉ suất giá trị thặng dư",
+      "cấu tạo hữu cơ của tư bản",
+      "tỉ suất lợi nhuận bình quân"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 58,
+        "number": 47,
+        "chapter": 3
+      },
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 58,
+        "number": 325
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 58,
+          "number": 47,
+          "chapter": 3
+        },
+        "letter": "D",
+        "notation": "key"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, tr. 114–115"
+    },
+    "reviewReasons": [
+      "Lợi nhuận bình quân bằng tỷ suất lợi nhuận bình quân nhân tư bản ứng trước, nên cả A và D là nhân tố của công thức. Nếu xét nguyên nhân khiến các ngành có lợi nhuận bình quân khác nhau tại cùng một tỷ suất thì chọn A. Nếu hỏi tỷ suất dùng để tính thì chọn D như khóa đáp án. Đề thiếu điều kiện phân biệt hai cách hiểu."
+    ]
+  },
+  {
+    "id": "s840-3-85",
+    "text": "Điểm khác nhau giữa tích tụ và tập trung tư bản là…",
+    "options": [
+      "Biện pháp làm tăng quy mô tư bản cá biệt",
+      "Biện pháp bóc lột công nhân",
+      "Biện pháp phân chia tư bản",
+      "Biện pháp sản xuất giá trị thặng dư"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 65,
+        "number": 85,
+        "chapter": 3
+      },
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 79,
+        "number": 166,
+        "chapter": 3
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 65,
+          "number": 85,
+          "chapter": 3
+        },
+        "letter": "A",
+        "notation": "key"
+      },
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 79,
+          "number": 166,
+          "chapter": 3
+        },
+        "letter": "A",
+        "notation": "key"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 3, mục II.3, Tích tụ và tập trung tư bản",
+      "originalAnswer": "A"
+    },
+    "reviewReasons": [
+      "Tăng quy mô tư bản cá biệt là điểm chung. Tích tụ dùng giá trị thặng dư để mở rộng tư bản, còn tập trung hợp nhất những tư bản đã có. Câu hỏi yêu cầu điểm khác nhau nhưng thiếu phương án nêu khác biệt về cơ chế."
+    ]
+  },
+  {
+    "id": "s840-3-92",
+    "text": "Khẳng định nào dưới đây KHÔNG đúng về lợi nhuận?",
+    "options": [
+      "Lợi nhuận là hình thức biến tướng của giá trị thặng dư",
+      "Lợi nhuận là giá trị thặng dư được coi là con đẻ của tư bản ứng trước",
+      "Lợi nhuận là hiệu số giữa tổng doanh thu trừ đi tổng chi phí",
+      "Lợi nhuận là hình thức biểu hiện ra bên ngoài của giá trị thặng dư"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 66,
+        "number": 92,
+        "chapter": 3
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 66,
+          "number": 92,
+          "chapter": 3
+        },
+        "letter": "B",
+        "notation": "key"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 3, mục Lợi nhuận"
+    },
+    "reviewReasons": [
+      "Phương án B diễn tả cách giá trị thặng dư xuất hiện dưới hình thức lợi nhuận, như thể do toàn bộ tư bản ứng trước sinh ra. A và D cũng diễn tả sự chuyển hóa này, còn doanh thu trừ chi phí ở C là cách biểu thị số lợi nhuận. Không có phương án sai duy nhất."
+    ]
+  },
+  {
+    "id": "s840-3-138",
+    "text": "Giá trị thặng dư siêu ngạch là hình thức biến tướng của giá trị thặng dư tương đối vì đều dựa trên cơ sở rút ngắn:",
+    "options": [
+      "Thời gian lao động tất yếu",
+      "Thời gian lao động trong ngày",
+      "Thời gian lao động thặng dư",
+      "Cả A, B, C"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 74,
+        "number": 138,
+        "chapter": 3
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 74,
+          "number": 138,
+          "chapter": 3
+        },
+        "letter": "A",
+        "notation": "key"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 3, mục I.3, Các phương pháp sản xuất giá trị thặng dư",
+      "originalAnswer": "A"
+    },
+    "reviewReasons": [
+      "Giá trị thặng dư siêu ngạch gắn với năng suất cá biệt cao hơn mức xã hội. Giá trị thặng dư tương đối gắn với rút ngắn thời gian lao động tất yếu nhờ tăng năng suất xã hội trong các ngành có liên quan. Đề thiếu phương án diễn đạt đúng điểm chung và giữ được sự phân biệt này."
+    ]
+  },
+  {
+    "id": "s840-4-7",
+    "text": "Sự ra đời của tư bản tài chính là kết quả của sự phát triển…",
+    "options": [
+      "độc quyền ngân hàng",
+      "sự phát triển của thị trường tài chính",
+      "độc quyền công nghiệp",
+      "quá trình xâm nhập liên kết độc quyền ngân hàng với độc quyền"
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 103,
+        "number": 7,
+        "chapter": 4
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 103,
+          "number": 7,
+          "chapter": 4
+        },
+        "letter": "D",
+        "notation": "key"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 4, mục II.1, Tư bản tài chính",
+      "originalAnswer": "D"
+    },
+    "reviewReasons": [
+      "Phương án D trong tài liệu kết thúc ở chữ “độc quyền” và bỏ đối tượng liên kết. Định nghĩa đầy đủ là sự dung hợp giữa tư bản độc quyền ngân hàng và tư bản độc quyền công nghiệp. Có thể ôn cùng câu s840-4-60."
+    ]
+  },
+  {
+    "id": "s840-4-25",
+    "text": "Các tổ chức độc quyền sử dụng loại giá cả nào?",
+    "options": [
+      "Giá cả chính trị",
+      "Giá cả độc quyền cao",
+      "Giá cả độc quyền thấp",
+      "Giá cả sản xuất"
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 106,
+        "number": 25,
+        "chapter": 4
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 106,
+          "number": 25,
+          "chapter": 4
+        },
+        "letter": "B",
+        "notation": "key"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 4, mục Giá cả độc quyền"
+    },
+    "reviewReasons": [
+      "Khóa nguồn chọn B, nhưng tổ chức độc quyền có thể bán với giá độc quyền cao và mua với giá độc quyền thấp. B và C đều phù hợp vì đề không nói đang hỏi giá bán hay giá mua."
+    ]
+  },
+  {
+    "id": "s840-4-29",
+    "text": "Trong thời kỳ CNTB độc quyền:",
+    "options": [
+      "Mâu thuẫn giữa giai cấp tư sản và vô sản không thay đổi",
+      "Mâu thuẫn trên có phần dịu đi",
+      "Mâu thuẫn trên ngày càng sâu sắc hơn",
+      "Đời sống của giai cấp công nhân và nhân dân lao động dần được cải thiện hơn"
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 107,
+        "number": 29,
+        "chapter": 4
+      },
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 108,
+        "number": 36,
+        "chapter": 4
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 107,
+          "number": 29,
+          "chapter": 4
+        },
+        "letter": "C",
+        "notation": "key"
+      },
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 108,
+          "number": 36,
+          "chapter": 4
+        },
+        "letter": "C",
+        "notation": "key"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 4, mục II–III, Độc quyền và tác động của độc quyền",
+      "originalAnswer": "C"
+    },
+    "reviewReasons": [
+      "Câu dẫn chỉ nêu thời kỳ, không xác định khía cạnh hoặc điều kiện. Giáo trình phân tích tác động và mâu thuẫn của độc quyền trên nhiều mặt, nên diễn biến mâu thuẫn giai cấp và biến động mức sống có thể cùng xảy ra."
+    ]
+  },
+  {
+    "id": "s840-4-30",
+    "text": "Chọn đáp án đúng nhất, chủ nghĩa tư bản độc quyền ra đời dưới sự tác động của…",
+    "options": [
+      "Quy luật giá trị",
+      "Sự phát triển khoa học kỹ thuật và quy luật giá trị",
+      "Quy luật cung - cầu",
+      "Quy luật cạnh tranh"
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 107,
+        "number": 30,
+        "chapter": 4
+      },
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 114,
+        "number": 67,
+        "chapter": 4
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 107,
+          "number": 30,
+          "chapter": 4
+        },
+        "letter": "B",
+        "notation": "key"
+      },
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 114,
+          "number": 67,
+          "chapter": 4
+        },
+        "letter": "B",
+        "notation": "key"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 4, mục I, Nguyên nhân hình thành độc quyền",
+      "originalAnswer": "B"
+    },
+    "reviewReasons": [
+      "Giáo trình nêu tiến bộ kỹ thuật thúc đẩy tập trung sản xuất và cạnh tranh làm doanh nghiệp lớn lên hoặc liên kết. B và D mỗi phương án chỉ diễn đạt một phần nguyên nhân, nên không có căn cứ chọn một phương án đầy đủ hơn theo cách hỏi."
+    ]
+  },
+  {
+    "id": "s840-4-31",
+    "text": "Yếu tố nào dưới đây KHÔNG phải là nguồn gốc lợi nhuận của lợi nhuận độc quyền cao?",
+    "options": [
+      "Lao động của công nhân làm việc trong các xí nghiệp độc quyền",
+      "Lao động không công của công nhân làm việc trong các xí nghiệp ngoài độc quyền",
+      "Giá trị thặng dư của các nhà tư bản vừa và nhỏ thu được",
+      "Lao động thặng dư và đôi khi cả phần lao động tất yếu của những người sản xuất nhỏ, nhân dân lao động ở các nước tư bản và các nước thuộc địa và phụ thuộc"
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 107,
+        "number": 31,
+        "chapter": 4
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 107,
+          "number": 31,
+          "chapter": 4
+        },
+        "letter": "C",
+        "notation": "key"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 4, mục I, Lợi nhuận độc quyền",
+      "originalAnswer": "C"
+    },
+    "reviewReasons": [
+      "Một phần giá trị thặng dư của doanh nghiệp ngoài độc quyền có thể chuyển sang tổ chức độc quyền qua giá cả độc quyền. Diễn đạt rộng và chồng lấn của các phương án còn lại khiến câu hỏi phủ định không có lựa chọn riêng biệt đủ chắc."
+    ]
+  },
+  {
+    "id": "s840-4-45",
+    "text": "Đâu là chính sách điều tiết kinh tế của nhà nước tư sản trong chủ nghĩa tư bản độc quyền nhà nước?",
+    "options": [
+      "Chính sách đối nội",
+      "Chính sách kinh tế đối ngoại",
+      "Chính sách đối ngoại",
+      "Cả A, B. C"
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 110,
+        "number": 45,
+        "chapter": 4
+      },
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 124,
+        "number": 134,
+        "chapter": 4
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 110,
+          "number": 45,
+          "chapter": 4
+        },
+        "letter": "B",
+        "notation": "key"
+      },
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 124,
+          "number": 134,
+          "chapter": 4
+        },
+        "letter": "B",
+        "notation": "key"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 4, mục Sự điều tiết kinh tế của nhà nước tư sản"
+    },
+    "reviewReasons": [
+      "B gọi đúng một nhóm chính sách kinh tế, nhưng cách ghi “Cả A, B. C” bị lỗi và các cụm đối nội, đối ngoại quá rộng, có thể bao hàm cả chính sách kinh tế. Cần chuẩn hóa phương án tổng hợp và nêu rõ cấp độ phân loại."
+    ]
+  },
+  {
+    "id": "s840-4-46",
+    "text": "Nhà nước tư sản sử dụng công cụ gì để điều tiết kinh tế trong chủ nghĩa tư bản độc quyền nhà nước?",
+    "options": [
+      "Chỉ dùng ngân sách",
+      "Chỉ dùng thuế",
+      "Chỉ lập kế hoạch",
+      "Cả A, B, C"
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 110,
+        "number": 46,
+        "chapter": 4
+      },
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 124,
+        "number": 135,
+        "chapter": 4
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 110,
+          "number": 46,
+          "chapter": 4
+        },
+        "letter": "D",
+        "notation": "key"
+      },
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 124,
+          "number": 135,
+          "chapter": 4
+        },
+        "letter": "D",
+        "notation": "key"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 4, mục Sự điều tiết kinh tế của nhà nước tư sản"
+    },
+    "reviewReasons": [
+      "Ngân sách, thuế và kế hoạch đều có thể được sử dụng phối hợp. Từng lựa chọn A–C lại có từ “chỉ”, nên D không thể đúng theo nguyên văn. Cần bỏ từ “chỉ” hoặc viết một lựa chọn nêu cả ba công cụ."
+    ]
+  },
+  {
+    "id": "s840-4-126",
+    "text": "Trong chủ nghĩa tư bản độc quyền nhà nước, sở hữu nhà nước phản ánh như thế nào về bản chất của chế độ sở hữu tư nhân tư bản chủ nghĩa?",
+    "options": [
+      "Đúng",
+      "Đầy đủ",
+      "Chính xác",
+      "Xuyên tạc"
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 123,
+        "number": 126,
+        "chapter": 4
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 123,
+          "number": 126,
+          "chapter": 4
+        },
+        "letter": "D",
+        "notation": "key"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 4, mục II.2, Sở hữu nhà nước tư sản",
+      "originalAnswer": "D"
+    },
+    "reviewReasons": [
+      "Giáo trình phân tích bản chất giai cấp của sở hữu nhà nước tư sản và lợi ích mà nó phục vụ. Ba lựa chọn “đúng”, “đầy đủ”, “chính xác” gần nghĩa nhau, còn khóa “xuyên tạc” không trình bày một quan hệ được định nghĩa rõ trong giáo trình."
+    ]
+  },
+  {
+    "id": "s840-4-128",
+    "text": "Sự điều tiết kinh tế của nhà nước tư sản trong chủ nghĩa tư bản độc quyền nhà nước thông qua hệ thống:",
+    "options": [
+      "Điều tiết kinh tế",
+      "Chính trị",
+      "Quân sự",
+      "Hành chính"
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 123,
+        "number": 128,
+        "chapter": 4
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 123,
+          "number": 128,
+          "chapter": 4
+        },
+        "letter": "B",
+        "notation": "key"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 4, mục II.2, Điều tiết kinh tế của nhà nước tư sản",
+      "originalAnswer": "B"
+    },
+    "reviewReasons": [
+      "Giáo trình nói đến bộ máy nhà nước và các công cụ chính sách như ngân sách, thuế, tiền tệ. “Điều tiết kinh tế” nhắc lại hiện tượng đã nêu trong câu hỏi, còn “chính trị” không gọi đúng hệ thống công cụ đó."
+    ]
+  },
+  {
+    "id": "s840-4-160",
+    "text": "Trong chủ nghĩa tư bản độc quyền nhà nước, nhà nước tư sản:",
+    "options": [
+      "Thống trị các tổ chức độc quyền",
+      "Phụ thuộc vào các tổ chức độc quyền",
+      "Không phụ thuộc vào các tổ chức độc quyền",
+      "Bảo vệ lợi ích của giai cấp vô sản"
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 128,
+        "number": 160,
+        "chapter": 4
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 128,
+          "number": 160,
+          "chapter": 4
+        },
+        "letter": "B",
+        "notation": "key"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 4, mục II.2, Độc quyền nhà nước",
+      "originalAnswer": "B"
+    },
+    "reviewReasons": [
+      "Độc quyền nhà nước hình thành từ sự kết hợp sức mạnh của nhà nước tư sản và tổ chức độc quyền. Các phương án buộc chọn một quan hệ lệ thuộc một chiều, thiếu phương án mô tả sự kết hợp và tương tác mà giáo trình phân tích."
+    ]
+  },
+  {
+    "id": "s840-5-8",
+    "text": "Khi đề cập đến sở hữu, hàm ý trong đó không bao gồm yếu tố nào dưới đây?",
+    "options": [
+      "Chủ thể sở hữu",
+      "Tính chất sở hữu",
+      "Đối tượng sở hữu",
+      "Lợi ích từ đối tượng sở hữu"
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 131,
+        "number": 8,
+        "chapter": 5
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 131,
+          "number": 8,
+          "chapter": 5
+        },
+        "letter": "C",
+        "notation": "key"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 5, mục I.3, Quan hệ sở hữu và thành phần kinh tế",
+      "originalAnswer": "C"
+    },
+    "reviewReasons": [
+      "Giáo trình đề cập cả chủ thể sở hữu và đối tượng sở hữu. Bản chất sở hữu nằm ở quan hệ giữa người với người đối với đối tượng sở hữu. Các phương án không tách được các mặt này để chỉ còn một đáp án."
+    ]
+  },
+  {
+    "id": "s840-5-52",
+    "text": "Quan hệ nào dưới đây KHÔNG phải là biểu hiện của quan hệ lợi ích kinh tế?",
+    "options": [
+      "Quan hệ giữa một tổ chức kinh tế với một cá nhân trong tổ chức kinh tế đó",
+      "Quan hệ giữa các chủ thể, các tổ chức, các bộ phận khác nhau hợp thành nền kinh tế",
+      "Quan hệ giữa một tổ chức kinh tế với một cá nhân ngoài tổ chức kinh tế đó",
+      "Quan hệ giữa một quốc gia với các quốc gia khác trên thế giới"
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 141,
+        "number": 52,
+        "chapter": 5
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 141,
+          "number": 52,
+          "chapter": 5
+        },
+        "letter": "C",
+        "notation": "key"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 5, mục III.2, Quan hệ lợi ích kinh tế",
+      "originalAnswer": "C"
+    },
+    "reviewReasons": [
+      "Quan hệ giữa một tổ chức và cá nhân ngoài tổ chức có thể là quan hệ lợi ích kinh tế, chẳng hạn giữa doanh nghiệp và khách hàng. Phân loại của giáo trình không cho phép loại bỏ quan hệ này chỉ dựa vào việc cá nhân nằm ngoài tổ chức."
+    ]
+  },
+  {
+    "id": "s840-5-70",
+    "text": "Nghiệp đoàn là tổ chức bảo vệ quyền lợi của …",
+    "options": [
+      "lao động làm thuê",
+      "người sử dụng lao động",
+      "người lao động",
+      "công nhân trong nhà máy"
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 145,
+        "number": 70,
+        "chapter": 5
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 145,
+          "number": 70,
+          "chapter": 5
+        },
+        "letter": "B",
+        "notation": "key"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 5, mục Quan hệ lợi ích giữa người lao động và người sử dụng lao động"
+    },
+    "reviewReasons": [
+      "Chương 5 phân biệt công đoàn của người lao động với tổ chức đại diện cho giới chủ. Đề dùng “nghiệp đoàn” mà không chỉ rõ loại tổ chức. A, C và D còn chỉ các nhóm người lao động chồng lấn, nên khóa B không đủ căn cứ để chấm."
+    ]
+  },
+  {
+    "id": "s840-6-12",
+    "text": "Cách mạng công nghiệp lần thứ ba diễn ra vào khoảng thời gian nào?",
+    "options": [
+      "Từ nửa cuối thế kỉ XIX đến đầu thế kỉ XX",
+      "Những năm cuối thập niên 40 của thế kỉ XX đến cuối thế kỉ XX",
+      "Những năm cuối thập niên 50 của thế kỉ XX đến cuối thế kỉ XX",
+      "Những năm cuối thập niên 60 của thế kỉ XX đến cuối thế kỉ XX"
+    ],
+    "chapter": 6,
+    "sources": [
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 151,
+        "number": 12,
+        "chapter": 6
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 151,
+          "number": 12,
+          "chapter": 6
+        },
+        "letter": "D",
+        "notation": "key"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 6, mục I.1.a, tr. 227",
+      "originalAnswer": "D"
+    },
+    "reviewReasons": [
+      "Giáo trình đặt mốc bắt đầu Cách mạng công nghiệp lần thứ ba vào đầu thập niên 1960. Câu này không có phương án ấy. Câu s840-6-25 có phương án khớp mốc của giáo trình."
+    ]
+  },
+  {
+    "id": "s840-6-27",
+    "text": "Internet ra đời vào khoảng thời gian nào của thế kỉ XX?",
+    "options": [
+      "Thập niên 60",
+      "Thập niên 70",
+      "Thập niên 80",
+      "Thập niên 90"
+    ],
+    "chapter": 6,
+    "sources": [
+      {
+        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+        "page": 153,
+        "number": 27,
+        "chapter": 6
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
+          "page": 153,
+          "number": 27,
+          "chapter": 6
+        },
+        "letter": "D",
+        "notation": "key"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Internet Society, A Brief History of the Internet"
+    },
+    "reviewReasons": [
+      "ARPANET vận hành năm 1969. Việc chuyển sang TCP/IP diễn ra năm 1983, còn Internet và Web phổ biến rộng vào thập niên 1990. Các mốc dẫn đến những phương án khác nhau, tùy “ra đời” được hiểu theo nghĩa nào."
+    ]
+  },
+  {
+    "id": "s689-14",
+    "text": "Chức năng nhận thức của kinh tế- chính trị là nhằm:",
+    "options": [
+      "Phát hiện bản chất của các hiện tượng và quá trình kinh tế.",
+      "Sự tác động giữa quan hệ sản xuất với lực lượng sản xuất và kiến trúc thượng tầng.",
+      "Tìm ra các quy luật kinh tế",
+      "Cả a, b, c"
+    ],
+    "chapter": 1,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 3,
+        "number": 14
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+          "page": 3,
+          "number": 14
+        },
+        "letter": "D",
+        "notation": "underlined"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 1, mục III.1, Chức năng nhận thức",
+      "originalAnswer": "D"
+    },
+    "reviewReasons": [
+      "Phát hiện bản chất của các hiện tượng và tìm ra quy luật kinh tế đều thuộc chức năng nhận thức. B nêu quan hệ tác động giữa các yếu tố nhưng không diễn đạt chức năng nhận thức đối với quan hệ đó. Câu thiếu tổ hợp chỉ gồm A và C."
+    ]
+  },
+  {
+    "id": "s689-17",
+    "text": "Bản chất khoa học và cách mạng của kinh tế - chính trị Mác- Lênin thể hiện ở chức năng nào?",
+    "options": [
+      "Nhận thức",
+      "Tư tưởng",
+      "Phương pháp luận",
+      "Cả a, b và c"
+    ],
+    "chapter": 1,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 3,
+        "number": 17
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 1: Bốn chức năng của môn học",
+      "previousInference": "D"
+    },
+    "reviewReasons": [
+      "Đề cũ chọn A, B, C nhưng giáo trình còn liệt kê chức năng thực tiễn. Đề không nêu tiêu chí phân bổ “bản chất khoa học và cách mạng” cho riêng các chức năng trong tổ hợp."
+    ]
+  },
+  {
+    "id": "s689-54",
+    "text": "Nội dung của tái sản xuất xã hội bao gồm:",
+    "options": [
+      "Tái sản xuất của cải vật chất và QHSX",
+      "Tái sản xuất sức lao động và tư liệu sản xuất",
+      "Tái sản xuất tư liệu tiêu dùng và môi trường sinh thái",
+      "Tái sản xuất sức lao động, của cải vật chất, QHSX và môi trường sinh thái"
+    ],
+    "chapter": 1,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 10,
+        "number": 54
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 3: Tái sản xuất và tích lũy; Tư bản II, Chương 20",
+      "previousInference": "D"
+    },
+    "reviewReasons": [
+      "Giáo trình và Tư bản phân tích tái sản xuất của cải, sức lao động và các quan hệ sản xuất. Phương án D đưa thêm môi trường theo một khung bền vững mở rộng, nhưng câu hỏi không nêu đang sử dụng khung nào."
+    ]
+  },
+  {
+    "id": "s689-62",
+    "text": "Tăng trưởng kinh tế có vai trò thế nào?",
+    "options": [
+      "Là điều kiện để khắc phục tình trạng đói nghèo, lạc hậu",
+      "Để tạo thêm việc làm, giảm thất nghiệp",
+      "Để củng cố an ninh, quốc phòng",
+      "Cả a, b và c"
+    ],
+    "chapter": 1,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 12,
+        "number": 62
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 5: Gắn tăng trưởng với tiến bộ và công bằng xã hội",
+      "previousInference": "D"
+    },
+    "reviewReasons": [
+      "A là khả năng tạo nguồn lực để giảm nghèo. B và C phụ thuộc vào cách tăng trưởng tạo việc làm, phân bổ thu nhập và sử dụng ngân sách. Phương án gộp không nêu điều kiện để kết luận cả ba."
+    ]
+  },
+  {
+    "id": "s689-64",
+    "text": "Phát triển kinh tế bao gồm những nội dung nào dưới đây?",
+    "options": [
+      "Sự gia tăng của GNP, hoặc GDP và GNP hoặc GDP trên đầu người.",
+      "Cơ cấu kinh tế thay đổi theo hướng: tỷ trọng của công nghiệp và dịch vụ trong GNP tăng lên còn của nông nghiệp trong GNP giảm xuống.",
+      "Chất lượng cuộc sống của đại đa số dân cư tăng lên cả về mặt vật chất, tinh thần và môi trường sinh thái được bảo vệ.",
+      "Cả a, b, c"
+    ],
+    "chapter": 1,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 12,
+        "number": 64
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 5: Gắn tăng trưởng với tiến bộ và công bằng xã hội",
+      "previousInference": "D"
+    },
+    "reviewReasons": [
+      "Phát triển rộng hơn tăng sản lượng và có thể đi kèm cải thiện cơ cấu, chất lượng sống. Tuy nhiên B nêu một hướng thay đổi tỷ trọng ngành như tiêu chí chung bắt buộc, trong khi giáo trình đặt nội dung đó trong bối cảnh công nghiệp hóa."
+    ]
+  },
+  {
+    "id": "s689-66",
+    "text": "Liên hợp quốc dùng chỉ số HDI làm tiêu chí đánh giá sự phát triển, sự tiến bộ của mỗi quốc gia. Chỉ số HDI gồm những tiêu chí cơ bản nào?",
+    "options": [
+      "Mức thu nhập bình quân (GDP/người)",
+      "Thành tựu giáo dục",
+      "Tuổi thọ bình quân",
+      "Cả a, b và c"
+    ],
+    "chapter": 1,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 12,
+        "number": 66
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "UNDP, phương pháp tính Chỉ số phát triển con người"
+    },
+    "reviewReasons": [
+      "HDI kết hợp sức khỏe, giáo dục và mức sống. Chỉ tiêu thu nhập là GNI bình quân đầu người quy đổi theo sức mua tương đương. A ghi GDP bình quân đầu người nên D cũng không đúng theo phương pháp hiện hành, còn B và C riêng lẻ đều thiếu."
+    ]
+  },
+  {
+    "id": "s689-68",
+    "text": "Chọn ý đúng về tăng trưởng kinh tế và phát triển kinh tế",
+    "options": [
+      "Muốn phát triển kinh tế thì cần phải tăng trưởng kinh tế",
+      "Có thể có tăng trưởng kinh tế nhưng không có phát triển kinh tế",
+      "Những nhân tố làm tăng trưởng kinh tế đều làm phát triển kinh tế",
+      "Cả a, b, c đều đúng"
+    ],
+    "chapter": 2,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 13,
+        "number": 68
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+          "page": 13,
+          "number": 68
+        },
+        "letter": "D",
+        "notation": "underlined"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 5, mục Gắn tăng trưởng kinh tế với tiến bộ và công bằng xã hội"
+    },
+    "reviewReasons": [
+      "Tăng sản lượng có thể đi cùng bất bình đẳng hoặc suy giảm môi trường, nên B đúng. A cũng có thể đúng nếu hiểu tăng trưởng là điều kiện vật chất của phát triển dài hạn. C tuyệt đối hóa quan hệ này, nên không thể chọn D như nguồn đánh dấu."
+    ]
+  },
+  {
+    "id": "s689-89",
+    "text": "Số lượng giá trị sử dụng phụ thuộc các nhân tố nào?",
+    "options": [
+      "Những điều kiện tự nhiên",
+      "Trình độ khoa học công nghệ",
+      "Chuyên môn hoá sản xuất",
+      "Cả a, b và c"
+    ],
+    "chapter": 2,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 17,
+        "number": 89
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 2: Giá trị sử dụng và phân công lao động",
+      "previousInference": "D"
+    },
+    "reviewReasons": [
+      "Công dụng dựa vào thuộc tính tự nhiên và có thể được phát hiện thêm nhờ công nghệ. Đề không xác định “số lượng giá trị sử dụng” là số công dụng của vật hay số loại sản phẩm do chuyên môn hóa tạo ra."
+    ]
+  },
+  {
+    "id": "s689-123",
+    "text": "Tiền có 5 chức năng. Chức năng nào không đòi hỏi có tiền vàng?",
+    "options": [
+      "Chức năng thước đo giá trị",
+      "Chức năng phương tiện lưu thông và phương tiện thanh toán",
+      "Chức năng phương tiện cất trữ",
+      "Cả a và c"
+    ],
+    "chapter": 2,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 23,
+        "number": 123
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 2, mục Chức năng của tiền"
+    },
+    "reviewReasons": [
+      "Ở chức năng thước đo giá trị, không cần có tiền vàng hiện diện trực tiếp để định giá. Lưu thông và thanh toán cũng có thể dùng tiền đại diện. A và B vì vậy cùng có thể được bênh vực, tùy cách hiểu “có tiền vàng”."
+    ]
+  },
+  {
+    "id": "s689-126",
+    "text": "Lưu thông hàng hoá dựa trên nguyên tắc ngang giá. Điều này được hiểu như thế nào là đúng?",
+    "options": [
+      "Giá cả của từng hàng hoá luôn luôn bằng giá trị của nó",
+      "Giá cả có thể tách rời giá trị và xoay quanh giá trị của nó",
+      "( giá trị = ( giá cả",
+      "Cả b và c"
+    ],
+    "chapter": 2,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 23,
+        "number": 126
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 2, mục Quy luật giá trị"
+    },
+    "reviewReasons": [
+      "B mô tả đúng sự dao động của giá cả quanh giá trị. Bản PDF in dấu “(” ở hai vế của C, khiến không thể xác định C đang phát biểu đẳng thức nào. Vì D phụ thuộc C, chưa thể chốt giữa B và D mà không sửa đề."
+    ]
+  },
+  {
+    "id": "s689-129",
+    "text": "Quy luật giá trị hoạt động tự phát có thể dẫn đến sự hình thành QHSX TBCN không? Chọn câu trả lời đúng nhất:",
+    "options": [
+      "Có",
+      "Không",
+      "Có nhưng rất chậm chạp"
+    ],
+    "chapter": 2,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 24,
+        "number": 129
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 2: Tác động phân hóa của quy luật giá trị",
+      "previousInference": "A"
+    },
+    "reviewReasons": [
+      "A và C cùng khẳng định khả năng xuất hiện quan hệ tư bản. Giáo trình phân tích sự phân hóa người sản xuất nhưng không xác định một tốc độ chung để chọn hay bác cụm “rất chậm”."
+    ]
+  },
+  {
+    "id": "s689-146",
+    "text": "Sự hoạt động của quy luật giá trị được biểu hiện:",
+    "options": [
+      "Giá cả thị trường xoay quanh giá trị xã hội của hàng hoá",
+      "Giá cả thị trường xoay quanh giá cả sản xuất",
+      "Giá cả thị trường xoay quanh giá cả độc quyền",
+      "Cả a, b, c"
+    ],
+    "chapter": 2,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 27,
+        "number": 146
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 2: Quy luật giá trị; Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 3: Giá cả sản xuất; Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 4: Giá cả độc quyền",
+      "previousInference": "D"
+    },
+    "reviewReasons": [
+      "Ba phương án trộn các cấp độ phân tích. Giá trị, giá cả sản xuất và giá cả độc quyền có vai trò khác nhau tùy giai đoạn và cấu trúc thị trường. Đề không chỉ rõ phạm vi để chứng minh D theo nguyên văn."
+    ]
+  },
+  {
+    "id": "s689-153",
+    "text": "Kinh tế chính trị và kinh tế học có quan hệ gì với nhau?",
+    "options": [
+      "Có cùng một nguồn gốc",
+      "Mỗi môn có thế mạnh riêng",
+      "Có quan hệ với nhau, có thể bổ sung cho nhau",
+      "Cả a, b và c"
+    ],
+    "chapter": 1,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 28,
+        "number": 153
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 1: Lịch sử và đối tượng của kinh tế chính trị",
+      "previousInference": "D"
+    },
+    "reviewReasons": [
+      "Giáo trình phân biệt đối tượng của kinh tế chính trị với kinh tế học hiện đại theo cấp độ tiếp cận. “Cùng một nguồn gốc” và “mỗi môn có thế mạnh riêng” không có tiêu chí đủ cụ thể để chấm tổ hợp D."
+    ]
+  },
+  {
+    "id": "s689-154",
+    "text": "Khi tăng vốn đầu tư cho sản xuất sẽ có tác động đến sản lượng, việc làm và giá cả. Chọn các ý đúng dưới đây:",
+    "options": [
+      "Sản lượng tăng",
+      "Thất nghiệp giảm",
+      "Giá cả không thay đổi",
+      "Cả a, b"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 28,
+        "number": 154
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Phân tích kinh tế vĩ mô, đầu tư và việc làm"
+    },
+    "reviewReasons": [
+      "Tăng đầu tư có thể nâng sản lượng và tạo việc làm, nhưng kết quả còn tùy công nghệ, công suất dư thừa và thị trường lao động. Đề không nêu mô hình hay giả định giữ các yếu tố khác cố định. Không thể khẳng định đồng thời sản lượng tăng và thất nghiệp giảm trong mọi trường hợp."
+    ]
+  },
+  {
+    "id": "s689-176",
+    "text": "Tư bản khả biến là:",
+    "options": [
+      "Tư bản luôn luôn biến đổi",
+      "Sức lao động của công nhân làm thuê",
+      "Là nguồn gốc của giá trị thặng dư",
+      "Cả b và c"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 32,
+        "number": 176
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+          "page": 32,
+          "number": 176
+        },
+        "letter": "D",
+        "notation": "underlined"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 3, mục I.1, Tư bản bất biến và tư bản khả biến",
+      "originalAnswer": "D"
+    },
+    "reviewReasons": [
+      "Tư bản khả biến là khoản tư bản ứng để mua sức lao động. Lao động sống trong sản xuất là nguồn tạo giá trị mới, gồm cả giá trị thặng dư. Đề đồng nhất khoản ứng trước, hàng hóa sức lao động và hoạt động lao động nên đáp án tổng hợp thiếu chính xác."
+    ]
+  },
+  {
+    "id": "s689-184",
+    "text": "Các cách diễn tả giá trị hàng hoá dưới đây, cách nào đúng?",
+    "options": [
+      "Giá trị hàng hoá = c + v + m",
+      "Giá trị hàng hoá = giá trị cũ + giá trị mới",
+      "Giá trị hàng hoá = k + p",
+      "Cả a, b và c"
+    ],
+    "chapter": 2,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 34,
+        "number": 184
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+          "page": 34,
+          "number": 184
+        },
+        "letter": "D",
+        "notation": "underlined"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 3, mục III.1, Chi phí sản xuất và lợi nhuận",
+      "originalAnswer": "D"
+    },
+    "reviewReasons": [
+      "Chi phí sản xuất là k = c + v, còn giá trị hàng hóa là k + m. Đại lượng k + p bằng giá trị hàng hóa khi giả định bán đúng giá trị. Đề và đáp án tổng hợp bỏ giả định này."
+    ]
+  },
+  {
+    "id": "s689-202",
+    "text": "Trong phương pháp sản xuất giá trị thặng dư tuyệt đối, người lao động muốn giảm thời gian lao động trong ngày còn nhà tư bản lại muốn kéo dài thời gian lao động trong ngày. Giới hạn tối thiểu của ngày lao động là bao nhiêu?",
+    "options": [
+      "Đủ bù đắp giá trị sức lao động của công nhân",
+      "Bằng thời gian lao động cần thiết",
+      "Do nhà tư bản quy định",
+      "Lớn hơn thời gian lao động cần thiết"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 38,
+        "number": 202
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 3, mục Sản xuất giá trị thặng dư tuyệt đối"
+    },
+    "reviewReasons": [
+      "A và B cùng mô tả mốc tái tạo giá trị sức lao động. Nếu chỉ làm tới mốc đó thì giá trị thặng dư bằng không. D là điều kiện để có thặng dư dương. Câu hỏi trộn giới hạn lý thuyết với điều kiện sinh ra thặng dư."
+    ]
+  },
+  {
+    "id": "s689-217",
+    "text": "Nguồn vốn nào dưới đây mà ta có nghĩa vụ phải trả?",
+    "options": [
+      "FDI.",
+      "ODA",
+      "Cả FDI và ODA",
+      "Vốn liên doanh của nước ngoài"
+    ],
+    "chapter": 6,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 41,
+        "number": 217
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "OECD, Official development assistance: definition and coverage"
+    },
+    "reviewReasons": [
+      "ODA có cả viện trợ không hoàn lại và vốn vay. Nghĩa vụ trả nợ áp dụng cho phần vay theo điều khoản, không áp dụng cho toàn bộ ODA. Đề không có lựa chọn chỉ nói vốn vay ODA."
+    ]
+  },
+  {
+    "id": "s689-219",
+    "text": "Chọn ý không đúng về lợi nhuận:",
+    "options": [
+      "Là hình thức biến tướng của giá trị thặng dư",
+      "Là giá trị thặng dư được coi là con đẻ của tư bản ứng trước",
+      "Là hiệu số giữa tổng doanh thu trừ đi tổng chi phí",
+      "Cả a và b."
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 41,
+        "number": 219
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 3, mục Lợi nhuận"
+    },
+    "reviewReasons": [
+      "A và B phù hợp với cách giáo trình giải thích hình thức lợi nhuận. C phù hợp với cách tính lợi nhuận bằng chênh lệch giữa doanh thu và chi phí trong phạm vi đang xét. D không tạo ra một mệnh đề sai đủ rõ vì chỉ tập hợp A và B."
+    ]
+  },
+  {
+    "id": "s689-221",
+    "text": "Chọn các ý không đúng về lợi nhuận và giá trị thặng dư.",
+    "options": [
+      "Bản chất của lợi nhuận là giá trị thặng dư",
+      "Lợi nhuận và giá trị thặng dư luôn luôn bằng nhau",
+      "Giá trị thặng dư được hình thành từ sản xuất còn lợi nhuận hình thành trên thị trường",
+      "Cả a và c"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 41,
+        "number": 221
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 3, mục Lợi nhuận"
+    },
+    "reviewReasons": [
+      "B sai vì lợi nhuận thực hiện có thể khác giá trị thặng dư khi giá bán khác giá trị. C sai nếu “hình thành trên thị trường” được hiểu là thị trường tạo ra lợi nhuận, vì thị trường thực hiện giá trị đã được tạo trong sản xuất. Đề hỏi các ý sai nhưng thiếu tổ hợp B và C."
+    ]
+  },
+  {
+    "id": "s689-223",
+    "text": "Chi phí TBCN là:",
+    "options": [
+      "Tổng số tiền nhà tư bản ứng ra",
+      "Số tiền nhà tư bản mua máy móc, nguyên vật liệu",
+      "Chi phí về TLSX và sức lao động",
+      "Chi phí tư bản (c) và (v)"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 42,
+        "number": 223
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 3, mục Chi phí sản xuất tư bản chủ nghĩa"
+    },
+    "reviewReasons": [
+      "C và D cùng diễn tả chi phí k = c + v, gồm phần tư liệu sản xuất đã tiêu dùng và tiền mua sức lao động. Không có một lựa chọn duy nhất giữa hai cách diễn đạt tương đương."
+    ]
+  },
+  {
+    "id": "s689-225",
+    "text": "Chọn các ý đúng trong các nhận xét dưới đây:",
+    "options": [
+      "Phạm trù tư bản bất biến rộng hơn phạm trù tư bản cố định",
+      "Phạm trù tư bản khả biến hẹp hơn phạm trù tư bản lưu động.",
+      "Tư bản cố định không thay đổi về lượng trong quá trình sản xuất.",
+      "Cả a, b, c đều đúng."
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 42,
+        "number": 225
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 3, tr. 91–92, 96–97",
+      "previousInference": "D"
+    },
+    "reviewReasons": [
+      "A và B phù hợp với hai cách phân loại tư bản. C có thể đúng nếu nói việc máy móc không tạo giá trị mới, nhưng máy móc thực tế mất dần giá trị qua hao mòn. Đề thiếu tổ hợp A và B."
+    ]
+  },
+  {
+    "id": "s689-237",
+    "text": "Những ý kiến dưới đây về sản xuất giá trị thặng dư của CNTB ngày nay, nhận xét nào đúng?",
+    "options": [
+      "Máy móc thiết bị hiện đại thay thế lao động sống nhiều hơn.",
+      "Tăng NSLĐ và khối lượng giá trị thặng dư",
+      "Tỷ suất giá trị thặng dư tăng lên.",
+      "Cả a, b và c"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 44,
+        "number": 237
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 3, mục Sản xuất giá trị thặng dư trong điều kiện ngày nay"
+    },
+    "reviewReasons": [
+      "Giáo trình phân tích xu hướng ứng dụng công nghệ để nâng năng suất, nhưng lượng m và tỷ suất m′ còn phụ thuộc số lao động, ngày lao động và giá trị sức lao động. Đề chưa nêu điều kiện để xác định khi nào A, B, C đúng đồng thời."
+    ]
+  },
+  {
+    "id": "s689-239",
+    "text": "Đâu là nguồn gốc của tích luỹ tư bản?",
+    "options": [
+      "Tài sản kế thừa.",
+      "Lợi nhuận",
+      "Của cải tiết kiệm của nhà tư bản",
+      "Cả a, b và c"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 45,
+        "number": 239
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 3, tr. 104",
+      "previousInference": "B"
+    },
+    "reviewReasons": [
+      "Giáo trình xác định nguồn gốc duy nhất là giá trị thặng dư. Lợi nhuận là hình thức biểu hiện đã chuyển hóa, nhưng đề hỏi nguồn gốc và không cho phương án giá trị thặng dư. Tài sản thừa kế hoặc tiết kiệm không thay thế được định nghĩa này."
+    ]
+  },
+  {
+    "id": "s689-241",
+    "text": "Để có thể tăng quy mô tích luỹ, các nhà tư bản sử dụng nhiều biện pháp. Biện pháp nào đúng?",
+    "options": [
+      "Tăng m'",
+      "Giảm v",
+      "Tăng NSLĐ",
+      "Cả a, b và c"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 45,
+        "number": 241
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 3, mục Nhân tố ảnh hưởng đến quy mô tích lũy"
+    },
+    "reviewReasons": [
+      "Tăng m′ hay tăng năng suất đều có thể mở rộng tích lũy, nếu các điều kiện phù hợp. Giảm v tự nó không bảo đảm tổng thặng dư tăng. Đề thiếu lựa chọn kết hợp A và C."
+    ]
+  },
+  {
+    "id": "s689-243",
+    "text": "Quy luật chung của tích luỹ tư bản là gì? ý nào sau đây không đúng:",
+    "options": [
+      "Giai cấp tư sản ngày càng giàu có, mâu thuẫn trong CNTB tăng lên.",
+      "Cấu tạo hữu cơ của tư bản tăng lên",
+      "Tích tụ và tập trung tư bản tăng lên",
+      "Quá trình bần cùng hoá giai cấp vô sản."
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 45,
+        "number": 243
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 3, mục Hệ quả của tích lũy tư bản"
+    },
+    "reviewReasons": [
+      "Giáo trình thảo luận cấu tạo hữu cơ tăng, tích tụ, tập trung và phân hóa thu nhập. A và D cũng có thể mô tả các hệ quả trong khung lý luận, tùy cách hiểu bần cùng hóa tuyệt đối hay tương đối. Đề không có mệnh đề sai duy nhất rõ ràng."
+    ]
+  },
+  {
+    "id": "s689-250",
+    "text": "Cách diễn đạt dưới đây các ý nào đúng?",
+    "options": [
+      "Tiền công phụ thuộc vào giá trị sức lao động",
+      "Giá trị sức lao động phụ thuộc vào giá trị tư liệu tiêu dùng và dịch vụ.",
+      "Giá trị tư liệu tiêu dùng và dịch vụ phụ thuộc vào tiền công của người lao động làm việc trong các ngành đó.",
+      "Cả a, b và c"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 46,
+        "number": 250
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 3, mục Giá trị hàng hóa sức lao động và mục Tiền công"
+    },
+    "reviewReasons": [
+      "A và B diễn tả đúng quan hệ trong giáo trình. C đảo chiều giải thích nếu coi tiền công trực tiếp quyết định giá trị của tư liệu tiêu dùng, vốn do hao phí lao động xã hội cần thiết quyết định. Đề thiếu tổ hợp chỉ A và B."
+    ]
+  },
+  {
+    "id": "s689-257",
+    "text": "Khi cấu tạo hữu cơ của tư bản tăng lên thì ý nào dưới đây là không đúng?",
+    "options": [
+      "Phản ánh sự phát triển của lực lượng sản xuất",
+      "C tăng tuyệt đối và tương đối",
+      "V không tăng",
+      "V tăng tuyệt đối, giảm tương đối"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 48,
+        "number": 257
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+          "page": 48,
+          "number": 257
+        },
+        "letter": "C",
+        "notation": "underlined"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 3, mục II.3, Tăng cấu tạo hữu cơ của tư bản",
+      "originalAnswer": "C"
+    },
+    "reviewReasons": [
+      "Khi c/v tăng, tỷ trọng tư bản khả biến trong tổng tư bản giảm. Mức tuyệt đối của c và v còn phụ thuộc quy mô tư bản ứng trước. Câu hỏi thiếu giả thiết về quy mô và có nhiều phương án đúng tùy cách hiểu."
+    ]
+  },
+  {
+    "id": "s689-275",
+    "text": "Cuộc khủng hoảng kinh tế đầu tiên nổ ra vào năm nào?",
+    "options": [
+      "1825",
+      "1836",
+      "1839",
+      "1842"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 51,
+        "number": 275
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 4: Giới hạn lịch sử của chủ nghĩa tư bản; phân kỳ các cuộc khủng hoảng",
+      "previousInference": "A"
+    },
+    "reviewReasons": [
+      "1825 thường được nêu là mốc khủng hoảng công nghiệp chu kỳ đầu tiên ở Anh. Câu hỏi bỏ hai điều kiện “công nghiệp chu kỳ” và “ở Anh”, trong khi các khủng hoảng tín dụng và tài chính đã từng xảy ra trước đó."
+    ]
+  },
+  {
+    "id": "s689-277",
+    "text": "Khủng hoảng kinh tế trong nông nghiệp có đặc điểm gì khác so với trong công nghiệp?",
+    "options": [
+      "Không có tính chu kỳ đều đặn và thường kéo dài hơn",
+      "Có tính chu kỳ đều đặn hơn",
+      "Thời gian khủng hoảng ngắn hơn",
+      "Cả b và c"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 51,
+        "number": 277
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 3: Địa tô; Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 4: Giới hạn lịch sử của chủ nghĩa tư bản",
+      "previousInference": "A"
+    },
+    "reviewReasons": [
+      "Khủng hoảng nông nghiệp có thể bị kéo dài bởi mùa vụ, độ trễ đầu tư và tính cố định của đất. Nhưng không có quy luật chung cho mọi ngành nông nghiệp và mọi thời kỳ như cách hỏi so sánh tuyệt đối này."
+    ]
+  },
+  {
+    "id": "s689-278",
+    "text": "Nhận xét nào dưới đây là đúng?",
+    "options": [
+      "Khủng hoảng kinh tế là nguyên nhân gây ra thất nghiệp",
+      "Chống khủng hoảng kinh tế phải chấp nhận thất nghiệp",
+      "Khủng hoảng kinh tế là nguyên nhân gia tăng thất nghiệp",
+      "Cả a, b và c"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 51,
+        "number": 278
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Khái niệm khủng hoảng và thất nghiệp"
+    },
+    "reviewReasons": [
+      "A và C cùng diễn tả việc suy giảm sản xuất làm mất việc hoặc gia tăng thất nghiệp. B nêu sự đánh đổi bắt buộc mà đề không có căn cứ áp dụng chung. Không có phương án ghép A và C."
+    ]
+  },
+  {
+    "id": "s689-282",
+    "text": "Chi phí thực tế của xã hội tạo ra:",
+    "options": [
+      "Tạo ra sản phẩm cần thiết và sản phẩm thặng dư",
+      "Tạo ra giá trị thặng dư",
+      "Tạo ra giá trị hàng hoá",
+      "Cả a, b, c"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 52,
+        "number": 282
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 3: Chi phí sản xuất tư bản chủ nghĩa",
+      "previousInference": "C"
+    },
+    "reviewReasons": [
+      "Chi phí lao động xã hội được biểu hiện trong toàn bộ giá trị hàng hóa. Sản phẩm cần thiết, sản phẩm thặng dư và giá trị thặng dư cũng là những phần của kết quả sản xuất. Đề không ghi hỏi kết quả “toàn bộ” nên nhiều mệnh đề có thể đúng."
+    ]
+  },
+  {
+    "id": "s689-287",
+    "text": "Giá cả sản xuất được xác định theo công thức nào?",
+    "options": [
+      "c + v + m",
+      "c + v",
+      "k + p",
+      "k + p"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 53,
+        "number": 287
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, tr. 115"
+    },
+    "reviewReasons": [
+      "Giá cả sản xuất bằng chi phí sản xuất cộng lợi nhuận bình quân, tức k + p̄. Bản PDF in C và D cùng là k + p. Không thể gán duy nhất một chữ cái mà vẫn giữ nguyên phương án."
+    ]
+  },
+  {
+    "id": "s689-292",
+    "text": "Tư bản cho vay không ra đời từ:",
+    "options": [
+      "Tư bản tiền tệ",
+      "Tư bản công nghiệp",
+      "Tư bản thương nghiệp",
+      "Cả b và c"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 53,
+        "number": 292
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, tr. 117–118"
+    },
+    "reviewReasons": [
+      "Giáo trình giải thích tư bản cho vay là vốn tiền tệ nhàn rỗi được cho người khác sử dụng. Tiền nhàn rỗi có thể phát sinh ở nhiều chủ thể. Đề không nêu đang hỏi nguồn vốn trực tiếp hay vốn hình thành trong khu vực nào, nên không có cơ sở loại dứt khoát công nghiệp hoặc thương nghiệp."
+    ]
+  },
+  {
+    "id": "s689-297",
+    "text": "Lợi nhuận ngân hàng được xác định theo:",
+    "options": [
+      "Tỷ suất lợi nhuận",
+      "Tỷ suất lợi nhuận bình quân",
+      "Tỷ suất giá trị thặng dư",
+      "Tỷ suất lợi tức"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 54,
+        "number": 297
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 3: Lợi tức; Tư bản III, các chương về tư bản ngân hàng",
+      "previousInference": "B"
+    },
+    "reviewReasons": [
+      "Tỷ suất bình quân có thể làm chuẩn cạnh tranh dài hạn, nhưng lợi nhuận thực của ngân hàng phụ thuộc thu lãi, chi lãi, phí, chi phí và tổn thất. Đề không cho biết “xác định theo” nghĩa là chuẩn lý thuyết hay cách tính thực tế."
+    ]
+  },
+  {
+    "id": "s689-301",
+    "text": "Tư bản giả không tồn tại dưới các hình thức:",
+    "options": [
+      "Cổ phiếu",
+      "Trái phiếu",
+      "Công trái",
+      "Cả a và b"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 55,
+        "number": 301
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, tr. 118 và C. Mác, Tư bản, Quyển III, phần Tín dụng và tư bản giả"
+    },
+    "reviewReasons": [
+      "Cổ phiếu, trái phiếu và công trái đều có thể thuộc tư bản giả. Công trái là một loại giấy nợ chính phủ. Không có phương án đúng cho câu hỏi phủ định này."
+    ]
+  },
+  {
+    "id": "s689-302",
+    "text": "Chọn ý đúng về đặc điểm của tư bản giả:",
+    "options": [
+      "Không có giá trị",
+      "Có thể mua bán được",
+      "Nó có thể mang lại thu nhập cho người sở hữu nó",
+      "Cả a, b, c"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 55,
+        "number": 302
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 3, tr. 118–119",
+      "previousInference": "D"
+    },
+    "reviewReasons": [
+      "Giáo trình coi cổ phiếu, trái phiếu là quyền tài chính có thể giao dịch tương đối tách khỏi tư bản sản xuất. A nói “không có giá trị” nhưng không phân biệt giá trị theo nghĩa lý luận với giá thị trường hoặc quyền nhận thu nhập."
+    ]
+  },
+  {
+    "id": "s689-316",
+    "text": "Trong CNTB giá cả đất đai ngày càng tăng lên vì:",
+    "options": [
+      "Tỷ suất lợi tức có xu hướng giảm",
+      "Đất đai ngày càng khan hiếm",
+      "Địa tô ngày càng tăng",
+      "Cả a, b, c"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 57,
+        "number": 316
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 3: Giá cả ruộng đất",
+      "previousInference": "D"
+    },
+    "reviewReasons": [
+      "Địa tô tăng hoặc lãi suất vốn hóa giảm có thể làm giá đất tăng. Đề coi ba xu hướng đồng thời xảy ra trên mọi thị trường, trong khi giá thực tế còn phụ thuộc cầu, vị trí và thời kỳ."
+    ]
+  },
+  {
+    "id": "s689-318",
+    "text": "Chọn các ý đúng trong các ý dưới đây:",
+    "options": [
+      "Tư bản cho vay là tư bản tiềm thế",
+      "Tư bản ngân hàng là tư bản tiềm thế",
+      "Tư bản ngân hàng là tư bản hoạt động",
+      "Cả a và c"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 57,
+        "number": 318
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 3, tr. 117–119",
+      "previousInference": "D"
+    },
+    "reviewReasons": [
+      "Giáo trình phân tích tư bản cho vay từ phía sở hữu và sử dụng mà không đưa cách phân đôi “tư bản tiềm thế” với “tư bản hoạt động” này cho toàn bộ vốn ngân hàng. Một ngân hàng có cả vốn đang vận động và khoản tiền tạm nhàn rỗi."
+    ]
+  },
+  {
+    "id": "s689-320",
+    "text": "ý nào trong các ý dưới đây không đúng?",
+    "options": [
+      "Tư bản cho vay là tư bản tiềm thế",
+      "Tư bản ngân hàng là tư bản tiềm thế",
+      "Tư bản ngân hàng là tư bản hoạt động",
+      "Cả a và c"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 57,
+        "number": 320
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 3, tr. 117–119",
+      "previousInference": "B"
+    },
+    "reviewReasons": [
+      "Giáo trình phân tích tư bản cho vay từ phía sở hữu và sử dụng mà không đưa cách phân đôi “tư bản tiềm thế” với “tư bản hoạt động” này cho toàn bộ vốn ngân hàng. Một ngân hàng có cả vốn đang vận động và khoản tiền tạm nhàn rỗi."
+    ]
+  },
+  {
+    "id": "s689-321",
+    "text": "Khi tỷ suất giá trị thặng dư không đổi thì tỷ suất lợi nhuận phụ thuộc vào:",
+    "options": [
+      "Cấu tạo kỹ thuật của tư bản",
+      "Cấu tạo giá trị của tư bản",
+      "Cấu tạo hữu cơ của tư bản",
+      "Cả a, b, c"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 58,
+        "number": 321
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 3, tr. 106–107 và mục Tỷ suất lợi nhuận",
+      "previousInference": "C"
+    },
+    "reviewReasons": [
+      "Về công thức p′ = m′/(c/v + 1) trong mô hình p = m. B gọi c/v là cấu tạo giá trị, còn C gọi nó là cấu tạo hữu cơ khi phản ánh cấu tạo kỹ thuật. Đề không nêu giả định để phân biệt B và C."
+    ]
+  },
+  {
+    "id": "s689-335",
+    "text": "Giá cả ruộng đất không phụ thuộc vào:",
+    "options": [
+      "Độ màu mỡ của đất",
+      "Mức địa tô của đất",
+      "Tỷ suất lợi tức tiền gửi ngân hàng",
+      "Cả b và c"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 60,
+        "number": 335
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 3: Giá cả ruộng đất",
+      "previousInference": "A"
+    },
+    "reviewReasons": [
+      "Độ màu mỡ không đứng trực tiếp trong công thức vốn hóa địa tô, nhưng nó có thể làm thay đổi địa tô và qua đó thay đổi giá đất. Đề ghi “không phụ thuộc” mà không giới hạn ở tác động trực tiếp."
+    ]
+  },
+  {
+    "id": "s689-347",
+    "text": "Xuất khẩu hàng hoá là đặc điểm của:",
+    "options": [
+      "Sản xuất hàng hoá giản đơn",
+      "Của CNTB",
+      "Của CNTB tự do cạnh tranh",
+      "Của CNTB độc quyền"
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 62,
+        "number": 347
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 4: Xuất khẩu tư bản",
+      "previousInference": "C"
+    },
+    "reviewReasons": [
+      "V.I. Lênin đối chiếu xuất khẩu hàng hóa như nét điển hình của cạnh tranh tự do với xuất khẩu tư bản như nét điển hình của độc quyền. Đề chỉ nói “là đặc điểm”, nên B và D cũng có thể đúng theo nghĩa có hoạt động xuất khẩu hàng hóa."
+    ]
+  },
+  {
+    "id": "s689-352",
+    "text": "Xuất khẩu hàng hoá phát triển mạnh vào giai đoạn nào?",
+    "options": [
+      "Từ cuối thế kỷ 17",
+      "Trong thế kỷ 18",
+      "Cuối thế kỷ 18 - thế kỷ 19",
+      "Cuối thế kỷ 19 - đầu thế kỷ 20"
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 63,
+        "number": 352
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 4: Xuất khẩu tư bản và đối chiếu lịch sử thương mại",
+      "previousInference": "C"
+    },
+    "reviewReasons": [
+      "Xuất khẩu hàng hóa tăng ở nhiều giai đoạn. “Phát triển mạnh” cần chỉ tiêu, khu vực hoặc điểm so sánh, nhất là khi cuối thế kỷ XIX cũng có tăng mạnh về thương mại quốc tế."
+    ]
+  },
+  {
+    "id": "s689-362",
+    "text": "Cuối thế kỷ 19 đầu thế kỷ 20 các nước đế quốc có thuộc địa nhiều nhất xếp theo thứ tự nào là đúng?",
+    "options": [
+      "Anh - Nga - Pháp - Mỹ",
+      "Anh - Pháp - Nga - Mỹ",
+      "Pháp - Anh - Nga - Mỹ",
+      "Nga - Anh - Mỹ - Pháp"
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 64,
+        "number": 362
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 4, mục Phân chia thế giới về lãnh thổ"
+    },
+    "reviewReasons": [
+      "Đề không chỉ rõ năm thống kê, tiêu chí xếp hạng theo số thuộc địa, dân số hay diện tích, hoặc có tính lãnh thổ lục địa của Nga không. Những cách tính này làm thay đổi thứ tự nên chưa chốt được một phương án."
+    ]
+  },
+  {
+    "id": "s689-364",
+    "text": "Biện pháp canh tranh mà tổ chức độc quyền thường sử dụng đối với các xí nghiệp độc quyền:",
+    "options": [
+      "Thương lượng",
+      "Thôn tính",
+      "Phân chia thị trường, nguồn nguyên liệu…",
+      "Độc chiếm nguồn nguyên liệu, sức lao động…"
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 65,
+        "number": 364
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 4, mục Cạnh tranh giữa các tổ chức độc quyền"
+    },
+    "reviewReasons": [
+      "Giáo trình nêu cạnh tranh giữa các tổ chức độc quyền có thể kết thúc bằng thỏa hiệp hoặc phá sản. Thương lượng và phân chia thị trường là hai biểu hiện của thỏa hiệp. Đề hỏi chung “thường sử dụng” mà không cho điều kiện để chọn giữa A và C."
+    ]
+  },
+  {
+    "id": "s689-369",
+    "text": "Các tổ chức độc quyền sử dụng loại giá cả nào?",
+    "options": [
+      "Giá cả chính trị",
+      "Giá cả độc quyền cao",
+      "Giá cả độc quyền thấp",
+      "Cả a, b"
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 65,
+        "number": 369
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 4, mục Giá cả độc quyền"
+    },
+    "reviewReasons": [
+      "Giá bán độc quyền cao và giá mua độc quyền thấp đều được sử dụng. B và C cùng phù hợp, còn D ghép A với B và bỏ C."
+    ]
+  },
+  {
+    "id": "s689-372",
+    "text": "Trong thời kỳ CNTB độc quyền quan hệ giá trị và giá cả hàng hoá sẽ thế nào nếu xét toàn bộ hệ thống kinh tế TBCN?",
+    "options": [
+      "Tổng giá cả > tổng giá trị",
+      "Tổng giá cả < tổng giá trị",
+      "Tổng giá cả = tổng giá trị",
+      "Tổng giá cả ( tổng giá trị"
+    ],
+    "chapter": 2,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 66,
+        "number": 372
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 4: Giá cả độc quyền; bản PDF 689 câu",
+      "previousInference": "C"
+    },
+    "reviewReasons": [
+      "Giá cả độc quyền có thể phân phối lại giá trị trong khung lý luận. Phương án D bị mất ký hiệu so sánh, nên không thể kiểm tra có trùng với C hoặc làm thay đổi lựa chọn theo bản gốc."
+    ]
+  },
+  {
+    "id": "s689-384",
+    "text": "Trong thời kỳ CNTB độc quyền:",
+    "options": [
+      "Mâu thuẫn giữa giai cấp tư sản và vô sản không thay đổi",
+      "Mâu thuẫn trên có phần dịu đi",
+      "Mâu thuẫn trên ngày càng sâu sắc hơn",
+      "Đời sống của giai cấp công nhân và nhân dân lao động dần dần được cải thiện hơn"
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 68,
+        "number": 384
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 4: Vai trò và giới hạn lịch sử của chủ nghĩa tư bản",
+      "previousInference": "C"
+    },
+    "reviewReasons": [
+      "C nêu khuynh hướng lý luận về mâu thuẫn, còn D nêu một nhận định thực chứng có thể đúng ở một số giai đoạn. Đề không nêu nước, thời kỳ hoặc đang hỏi xu hướng lý luận, nên thiếu điều kiện để chấm."
+    ]
+  },
+  {
+    "id": "s689-385",
+    "text": "Sự xuất hiện của CNTB độc quyền nhà nước làm cho:",
+    "options": [
+      "Mâu thuẫn giai cấp vô sản và tư sản giảm đi",
+      "Làm cho mâu thuẫn trên sâu sắc hơn",
+      "Làm hạn chế tác động tiêu cực của độc quyền",
+      "Cả a, b, c"
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 68,
+        "number": 385
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 4, mục Độc quyền nhà nước"
+    },
+    "reviewReasons": [
+      "Sự điều tiết có thể giảm một số tác động tiêu cực hoặc làm dịu xung đột trong ngắn hạn, trong khi mâu thuẫn cơ bản vẫn tồn tại. A, B và C lẫn lộn các mức độ và thời hạn. D còn ghép hai chiều biến đổi trái nhau của cùng mâu thuẫn."
+    ]
+  },
+  {
+    "id": "s689-388",
+    "text": "Trong cơ chế của CNTB độc quyền nhà nước thì:",
+    "options": [
+      "Tổ chức độc quyền phụ thuộc vào nhà nước.",
+      "Nhà nước phụ thuộc vào tổ chức độc quyền",
+      "Nhà nước không phụ thuộc vào tổ chức độc quyền",
+      "Nhà nước chi phối tổ chức độc quyền"
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 68,
+        "number": 388
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 4, mục Cơ chế điều tiết kinh tế của độc quyền nhà nước"
+    },
+    "reviewReasons": [
+      "Giáo trình mô tả sự kết hợp sức mạnh của nhà nước tư sản với các tổ chức độc quyền tư nhân. Không có phương án nêu quan hệ kết hợp hai chiều. Các lựa chọn đều khẳng định sự phụ thuộc, độc lập hoặc chi phối một chiều."
+    ]
+  },
+  {
+    "id": "s689-389",
+    "text": "CNTB độc quyền nhà nước là:",
+    "options": [
+      "Một quan hệ kinh tế, chính trị, xã hội",
+      "Một chính sách trong giai đoạn độc quyền",
+      "Một kiểu tổ chức kinh tế - xã hội",
+      "Một cơ chế điều tiết của nhà nước tư sản"
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 69,
+        "number": 389
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 4, mục Độc quyền nhà nước"
+    },
+    "reviewReasons": [
+      "Khái niệm trung tâm là sự kết hợp sức mạnh kinh tế của các tổ chức độc quyền với sức mạnh chính trị của nhà nước tư sản. D chỉ nói về cơ chế điều tiết, còn A và C quá rộng. Không có cách diễn đạt đủ rõ để chọn một đáp án."
+    ]
+  },
+  {
+    "id": "s689-390",
+    "text": "Trong lịch sử hình thức can thiệp phi kinh tế là của nhà nước nào?",
+    "options": [
+      "Phong kiến",
+      "CNTB tự do cạnh tranh",
+      "CNTB độc quyền",
+      "Cả a, b, c"
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 69,
+        "number": 390
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 4, mục Sự điều tiết của nhà nước"
+    },
+    "reviewReasons": [
+      "Đề không định nghĩa “can thiệp phi kinh tế”. Nếu hiểu là cưỡng bức siêu kinh tế trong thu địa tô phong kiến thì A có cơ sở. Nếu hiểu là dùng công cụ hành chính hay chính trị để can thiệp, hiện tượng không giới hạn ở nhà nước phong kiến."
+    ]
+  },
+  {
+    "id": "s689-391",
+    "text": "Sở hữu độc quyền nhà nước là sự kết hợp của:",
+    "options": [
+      "Sở hữu nhà nước và sở hữu tư nhân TBCN",
+      "Sở hữu nhà nước và sở hữu độc quyền tư nhân",
+      "Sở hữu của nhà nước tư sản",
+      "Sở hữu của nhiều nước tư bản"
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 69,
+        "number": 391
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 4: Sở hữu nhà nước trong chủ nghĩa tư bản độc quyền",
+      "previousInference": "B"
+    },
+    "reviewReasons": [
+      "Giáo trình phân biệt sở hữu nhà nước với cơ chế kết hợp độc quyền tư nhân và nhà nước. Đề hỏi một “sự kết hợp” nhưng không nói đang xét quan hệ quản lý hay hình thức sở hữu hỗn hợp. A và B lại có phạm vi lồng nhau."
+    ]
+  },
+  {
+    "id": "s689-397",
+    "text": "Tỷ suất lợi tức phụ thuộc vào các nhân tố nào?",
+    "options": [
+      "ý chí của người cho vay",
+      "Yêu cầu bức thiết của người vay",
+      "Tỷ suất lợi nhuận bình quân",
+      "Cả a, b và c"
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 70,
+        "number": 397
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, tr. 118"
+    },
+    "reviewReasons": [
+      "Hai nhân tố chủ yếu là tỷ suất lợi nhuận bình quân và cung cầu về tư bản cho vay. C nêu đúng nhân tố thứ nhất. A và B chỉ nói ý chí của một bên và nhu cầu của bên kia, không thay thế được cung cầu thị trường. Đề hỏi các nhân tố nhưng không có lựa chọn nêu đủ hai nhân tố."
+    ]
+  },
+  {
+    "id": "s689-398",
+    "text": "Tỷ suất lợi tức thay đổi trong phạm vi nào?",
+    "options": [
+      "Lớn hơn không (z' >0)",
+      "Bằng tỷ suất lợi nhuận bình quân (z' = p')",
+      "Lớn hơn tỷ suất lợi nhuận bình quân (z' > p')",
+      "Cả a, b và c"
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 70,
+        "number": 398
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, tr. 117–118"
+    },
+    "reviewReasons": [
+      "Trong mô hình, lợi tức là một phần lợi nhuận bình quân. A chỉ nêu cận dưới, B và C không diễn tả khoảng thông thường mà bên vay vẫn giữ được một phần lợi nhuận. Không có lựa chọn nêu cả cận dưới và cận trên."
+    ]
+  },
+  {
+    "id": "s689-400",
+    "text": "Giá cả thị trường của hàng hoá xoay quanh yếu tố nào?",
+    "options": [
+      "Giá trị thị trường",
+      "Giá trị của hàng hoá",
+      "Giá cả sản xuất",
+      "Quan hệ cung cầu hàng hoá"
+    ],
+    "chapter": 2,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 70,
+        "number": 400
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 2, mục Quy luật giá trị và Chương 3, mục Giá cả sản xuất"
+    },
+    "reviewReasons": [
+      "Ở mức khái quát, giá cả dao động quanh giá trị. Giá trị thị trường là cách biểu hiện trong nội bộ ngành, còn giá cả sản xuất liên quan đến sự bình quân hóa lợi nhuận giữa các ngành. Đề không nêu cấp độ đang xét nên A, B và C có thể được viện dẫn trong những ngữ cảnh khác nhau."
+    ]
+  },
+  {
+    "id": "s689-402",
+    "text": "Cổ phiếu và trái phiếu đều là hình thức đầu tư. Chọn ý kiến đúng dưới đây:",
+    "options": [
+      "Đều là đầu tư trực tiếp, dài hạn",
+      "Đều là đầu tư gián tiếp, ngắn hạn",
+      "Cổ phiếu là đầu tư trực tiếp còn trái phiếu là đầu tư gián tiếp",
+      "Cả a, b và c"
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 71,
+        "number": 402
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Khái niệm vốn chủ sở hữu, chứng khoán nợ và đầu tư trực tiếp"
+    },
+    "reviewReasons": [
+      "Cổ phiếu tạo quyền sở hữu, còn trái phiếu xác lập quan hệ chủ nợ. Việc đầu tư trực tiếp hay đầu tư danh mục còn tùy quyền kiểm soát, còn kỳ hạn không thể suy ra chỉ từ tên công cụ. Các phương án khẳng định quá rộng và không có lựa chọn đúng chung."
+    ]
+  },
+  {
+    "id": "s689-408",
+    "text": "Khi lạm phát phi mã xảy ra, hình thức sử dụng tiền nào có lợi nhất?",
+    "options": [
+      "Cất ở nhà",
+      "Gửi ngân hàng",
+      "Đầu tư vào sản xuất kinh doanh",
+      "Mua hàng hoá hoặc vàng cất giữ"
+    ],
+    "chapter": 2,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 72,
+        "number": 408
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Khái niệm sức mua và lạm phát"
+    },
+    "reviewReasons": [
+      "Lạm phát làm giảm sức mua của tiền mặt. Tuy nhiên, thứ hạng lợi ích giữa giữ tài sản, gửi ngân hàng và sản xuất phụ thuộc vào lãi suất thực, giá tài sản, rủi ro và thời hạn. Đề không cung cấp các dữ kiện để chọn phương án “có lợi nhất”."
+    ]
+  },
+  {
+    "id": "s689-410",
+    "text": "Những tiến trình có tính quy luật để chuyển kinh tế hàng hoá giản đơn lên kinh tế TBCN là gì?",
+    "options": [
+      "Cách mạng trong nông nghiệp và trong lực lượng lao động",
+      "Chuyển từ tư hữu nhỏ sang tư hữu lớn TBCN",
+      "Nhà nước đóng vai trò \"bà đỡ\"",
+      "Cả a, b và c"
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 72,
+        "number": 410
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Tư bản I, Phần VIII về tích lũy nguyên thủy",
+      "previousInference": "D"
+    },
+    "reviewReasons": [
+      "C. Mác phân tích tư hữu nhỏ, tước đoạt đất và vai trò nhà nước trong lịch sử nước Anh. Đề biến các diễn biến lịch sử cụ thể thành quy luật chung cho mọi nước, trong khi không giới hạn phạm vi."
+    ]
+  },
+  {
+    "id": "s689-412",
+    "text": "ý kiến nào đúng về hậu quả của lạm phát?",
+    "options": [
+      "Phân phối lại các nguồn thu nhập giữa các tầng lớp dân cư.",
+      "Người giữ tiền, người cho vay bị thiệt, người giữ hàng hoá người đi vay có lợi.",
+      "Tiền lương thực tế giảm.",
+      "Cả a, b và c"
+    ],
+    "chapter": 2,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 72,
+        "number": 412
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 2: Lưu thông tiền tệ và lạm phát",
+      "previousInference": "D"
+    },
+    "reviewReasons": [
+      "Lạm phát có thể làm giảm lương thực và phân phối lại thu nhập, nhưng B và C phụ thuộc điều chỉnh lương, lãi suất, kỳ vọng và điều khoản nợ. Đề không nêu giả thiết để kết luận D."
+    ]
+  },
+  {
+    "id": "s689-414",
+    "text": "Tiêu chí nào là quan trọng nhất để đánh giá hiệu quả kinh tế?",
+    "options": [
+      "GNP",
+      "GDP",
+      "GNP hoặc GDP trên đầu người",
+      "Năng suất lao động"
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 73,
+        "number": 414
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 6: Năng suất lao động và phát triển kinh tế",
+      "previousInference": "D"
+    },
+    "reviewReasons": [
+      "Năng suất lao động phù hợp nếu tiêu chí là đầu ra trên một đơn vị lao động. “Hiệu quả kinh tế” còn có thể xét hiệu quả vốn, chi phí, tài nguyên hoặc phúc lợi. Đề không nêu đối tượng và mẫu số so sánh."
+    ]
+  },
+  {
+    "id": "s689-427",
+    "text": "Hình thức xuất khẩu chủ yếu của CNTB ngày nay là:",
+    "options": [
+      "Đầu tư trực tiếp",
+      "Đầu tư gián tiếp",
+      "Đầu tư trực tiếp kết hợp đầu tư gián tiếp.",
+      "Xuất khẩu tư bản kết hợp xuất khẩu hàng hoá"
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 75,
+        "number": 427
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 4: Biểu hiện mới của xuất khẩu tư bản",
+      "previousInference": "A"
+    },
+    "reviewReasons": [
+      "Đề thiếu đối tượng thống kê, thời kỳ và cách tính “chủ yếu”. Giáo trình mô tả cả đầu tư trực tiếp, gián tiếp và các dạng kết hợp, nên không thể dùng một nhận định về tỷ trọng bất biến."
+    ]
+  },
+  {
+    "id": "s689-430",
+    "text": "Hệ thống kinh tế thế giới của CNTB hình thành từ khi nào?",
+    "options": [
+      "Có phương thức sản xuất TBCN",
+      "Xuất hiện CNTB độc quyền",
+      "Xuất hiện CNTB độc quyền nhà nước",
+      "Xuất hiện các công ty xuyên quốc gia."
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 76,
+        "number": 430
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 4: Hình thành độc quyền và phân chia thị trường thế giới",
+      "previousInference": "B"
+    },
+    "reviewReasons": [
+      "Thị trường thế giới và thương mại tư bản xuất hiện trước giai đoạn độc quyền. Ở giai đoạn độc quyền chúng phát triển mạnh qua xuất khẩu tư bản và phân chia thị trường. Đề không định nghĩa ngưỡng để gọi là “hệ thống”."
+    ]
+  },
+  {
+    "id": "s689-433",
+    "text": "Chỉ số phát triển con người (HDI) gồm những tiêu chí:",
+    "options": [
+      "Tuổi thọ, GDP, trình độ dân trí",
+      "Tuổi thọ bình quân, tỷ lệ người biết chữ, GDP/người.",
+      "GDP/người, thành tựu giáo dục, tỷ lệ người cao tuổi.",
+      "Tuổi thọ trung bình, thành tựu giáo dục, GDP/người."
+    ],
+    "chapter": 4,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 76,
+        "number": 433
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "UNDP, phương pháp tính Chỉ số phát triển con người"
+    },
+    "reviewReasons": [
+      "HDI dùng kỳ vọng sống lúc sinh, các chỉ tiêu về số năm đi học và GNI bình quân đầu người theo sức mua tương đương. D gần đúng về ba nhóm chỉ tiêu nhưng ghi GDP/người. Các lựa chọn còn lại cũng không đúng đủ ba thành phần."
+    ]
+  },
+  {
+    "id": "s689-437",
+    "text": "Nếu lao động là hàng hoá thì mệnh đề nào dưới đây đúng?",
+    "options": [
+      "Giá trị mới do công nhân tạo ra bằng giá trị sức lao động",
+      "Khi nhà tư bản trả công cho công nhân bằng giá trị sức lao động sẽ không có bóc lột.",
+      "Lợi nhuận của nhà tư bản là kết quả của mua rẻ, bán đắt, gian lận.",
+      "Cả a, b, c"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 77,
+        "number": 437
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, tr. 88–92"
+    },
+    "reviewReasons": [
+      "Giáo trình phân biệt lao động với sức lao động. Nếu xem đây là giả thuyết phản chứng, còn phải biết đang giả định trao đổi ngang giá hay không. A và B có thể được liên hệ trong một giả định hẹp, còn C là lời giải thích khác về lợi nhuận. Đề thiếu điều kiện để chọn một phương án."
+    ]
+  },
+  {
+    "id": "s689-442",
+    "text": "Kinh tế chính trị Mác- Lênin không nghiên cứu gì?",
+    "options": [
+      "Sản xuất của cải vật chất",
+      "Quan hệ xã hội giữa người với người",
+      "Lịch sử phát triển của lực lượng sản xuất",
+      "Cả a, b và c."
+    ],
+    "chapter": 1,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 78,
+        "number": 442
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+          "page": 78,
+          "number": 442
+        },
+        "letter": "A",
+        "notation": "underlined"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 1, mục Đối tượng nghiên cứu"
+    },
+    "reviewReasons": [
+      "Đối tượng trực tiếp là quan hệ xã hội của sản xuất và trao đổi, trong liên hệ với lực lượng sản xuất và kiến trúc thượng tầng. A và C đều có thể được coi là nằm ngoài đối tượng trực tiếp, trong khi “không nghiên cứu” có nghĩa rộng hơn. Câu hỏi không cho biết đang dùng nghĩa nào."
+    ]
+  },
+  {
+    "id": "s689-472",
+    "text": "ý kiến nào dưới đây không đúng về hàng hoá sức lao động",
+    "options": [
+      "Bán chịu",
+      "Giá cả = giá trị mới do sức lao động tạo ra",
+      "Mua bán có thời hạn",
+      "Giá trị sử dụng quyết định giá trị"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 84,
+        "number": 472
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+          "page": 84,
+          "number": 472
+        },
+        "letter": "B",
+        "notation": "underlined"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, tr. 86–92"
+    },
+    "reviewReasons": [
+      "B sai vì giá cả sức lao động khác lượng giá trị mới mà sức lao động có thể tạo ra. D cũng sai vì giá trị của sức lao động do hao phí cần thiết để tái sản xuất nó quyết định, không do giá trị sử dụng quyết định. Đề thiếu phương án kết hợp B và D."
+    ]
+  },
+  {
+    "id": "s689-477",
+    "text": "Các nhận xét dưới đây nhận xét nào đúng?",
+    "options": [
+      "Giá trị thặng dư cũng là giá trị",
+      "Giá trị thặng dư và giá trị có cùng nguồn gốc và bản chất",
+      "Giá trị thặng dư là giá trị mới do công nhân làm thuê tạo ra",
+      "Cả a, b và c đều đúng"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 85,
+        "number": 477
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 3, tr. 89–92",
+      "previousInference": "D"
+    },
+    "reviewReasons": [
+      "A đúng vì m là giá trị. C mô tả m là “giá trị mới” nhưng bỏ giới hạn cốt lõi: m chỉ là phần vượt quá v. B cũng không nói rõ xét giá trị mới hay cả c, nên không đủ cơ sở lấy D làm đáp án."
+    ]
+  },
+  {
+    "id": "s689-489",
+    "text": "Khái niệm nào về lợi nhuận dưới đây không đúng?",
+    "options": [
+      "Lợi nhuận là hình thức biến tướng của giá trị thặng dư",
+      "Là giá trị thặng dư được coi là con đẻ của tư bản ứng trước",
+      "Là hiệu số giữa tổng doanh thu trừ đi tổng chi phí",
+      "Cả a, b, c"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 87,
+        "number": 489
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+          "page": 87,
+          "number": 489
+        },
+        "letter": "A",
+        "notation": "underlined"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 3, mục Lợi nhuận"
+    },
+    "reviewReasons": [
+      "A, B và C tương thích với các cách giải thích lợi nhuận trong phạm vi kinh tế chính trị hoặc cách đo kết quả kinh doanh. A trong đáp án gạch chân phù hợp với định nghĩa. Câu phủ định không có lựa chọn sai rõ ràng."
+    ]
+  },
+  {
+    "id": "s689-493",
+    "text": "Ai là người nêu ra lý thuyết về thời đại mới?",
+    "options": [
+      "C.Mác",
+      "Ph. Ăng ghen",
+      "V.I.Lênin",
+      "J.Stalin"
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 88,
+        "number": 493
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Đối chiếu Chương 6 về bối cảnh lịch sử và các phương án"
+    },
+    "reviewReasons": [
+      "“Thời đại mới” được dùng cho nhiều mốc và luận điểm. Đề không nói tên lý thuyết, tác phẩm, hoặc mốc sự kiện, nên không thể xác minh tác giả chỉ dựa vào cụm này."
+    ]
+  },
+  {
+    "id": "s689-500",
+    "text": "Trong TKQĐ lên CNXH có những mâu thuẫn cơ bản nào?",
+    "options": [
+      "Mâu thuẫn giữa CNXH với CNTB",
+      "Mâu thuẫn giữa CNXH với trình tự phát triển tiểu tư sản",
+      "Mâu thuẫn giữa giai cấp công nhân và nhân dân lao động với giai cấp tư sản.",
+      "Cả a, b và c"
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 89,
+        "number": 500
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "V.I. Lênin, các tác phẩm về thời kỳ quá độ ở Nga",
+      "previousInference": "D"
+    },
+    "reviewReasons": [
+      "Bản PDF in “trình tự phát triển tiểu tư sản” trong B. Các mâu thuẫn được nêu có thể thuộc những bình diện khác nhau của một giai đoạn lịch sử. Cần xác minh nguyên văn B và phạm vi trước khi dùng tổ hợp D."
+    ]
+  },
+  {
+    "id": "s689-501",
+    "text": "Thời kỳ quá độ ở Liên Xô bắt đầu và kết thúc năm nào?",
+    "options": [
+      "Từ 1917 - 1929",
+      "Từ 1917 - 1932",
+      "Từ 1917 - 1936",
+      "Từ 1917 - 1938"
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 89,
+        "number": 501
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Đối chiếu khái niệm thời kỳ quá độ và các mốc lịch sử Liên Xô"
+    },
+    "reviewReasons": [
+      "Các năm đưa ra có thể gắn với những tiêu chí khác nhau, như tập thể hóa, kế hoạch kinh tế hoặc hiến pháp. Đề không chỉ rõ tài liệu hay tiêu chí xác định “kết thúc”, nên không thể chọn một khoảng duy nhất."
+    ]
+  },
+  {
+    "id": "s689-503",
+    "text": "Tư tưởng về quá độ lên CNXH bỏ qua TBCN do ai nêu ra?",
+    "options": [
+      "C.Mác",
+      "Ph.Ăng ghen",
+      "V.I.Lênin",
+      "Cả a, b và c"
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 90,
+        "number": 503
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Quan điểm về những con đường quá độ trong các văn bản của C. Mác, Ph. Ăngghen và V.I. Lênin"
+    },
+    "reviewReasons": [
+      "C. Mác và Ph. Ăngghen bàn khả năng chuyển biến trong những điều kiện lịch sử cụ thể, còn V.I. Lênin phát triển lý luận về con đường quá độ ở các nước xuất phát thấp. Đề không phân biệt đặt vấn đề với phát triển thành luận điểm, nên cách gán một tác giả chưa đủ rõ."
+    ]
+  },
+  {
+    "id": "s689-505",
+    "text": "Tư tưởng quá độ bỏ qua chế độ TBCN lên CNXH lần đầu tiên thể hiện trong văn kiện nào của Đảng CSVN?",
+    "options": [
+      "Năm 1930 trong cương lĩnh do đồng chí Trần Phú soạn thảo",
+      "Năm 1951 trong văn kiện Đại hội II",
+      "Năm 1960 trong văn kiện Đại hội III",
+      "Năm 1976 trong văn kiện Đại hội IV"
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 90,
+        "number": 505
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Tư liệu Văn kiện Đảng, Luận cương chánh trị tháng 10-1930"
+    },
+    "reviewReasons": [
+      "Phương án A gọi văn kiện do Trần Phú soạn là “cương lĩnh”, trong khi văn kiện tháng 10 năm 1930 là Luận cương chính trị và cần phân biệt với Cương lĩnh đầu năm 1930. Đề không xác định đang hỏi cách diễn đạt nguyên văn hay tư tưởng tiền đề."
+    ]
+  },
+  {
+    "id": "s689-507",
+    "text": "Thời kỳ quá độ lên CNXH ở nước ta bắt đầu từ khi nào?",
+    "options": [
+      "Sau Cách mạng tháng 8 - 1945",
+      "Sau khi miền Bắc được giải phóng (1954)",
+      "Sau đại thắng mùa xuân 1975"
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 90,
+        "number": 507
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Tư liệu Văn kiện Đảng, Tư tưởng Hồ Chí Minh và con đường cách mạng Việt Nam, tr. 188"
+    },
+    "reviewReasons": [
+      "Nếu hỏi miền Bắc, mốc phù hợp là sau năm 1954. Nếu hỏi cả nước sau thống nhất, mốc là sau năm 1975. Đề ghi “ở nước ta” mà không chỉ rõ phạm vi, nên B và C phụ thuộc cách hiểu."
+    ]
+  },
+  {
+    "id": "s689-514",
+    "text": "Những quan điểm mới về CNH-HĐH đất nước được đề ra ở Đại hội nào của Đảng?",
+    "options": [
+      "Đại hội VI",
+      "Đại hội VII",
+      "Đại hội VIII",
+      "Đại hội IX"
+    ],
+    "chapter": 6,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 92,
+        "number": 514
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 6, mục Công nghiệp hóa, hiện đại hóa ở Việt Nam"
+    },
+    "reviewReasons": [
+      "Đường lối công nghiệp hóa, hiện đại hóa được bổ sung qua nhiều kỳ đại hội. Cụm “những quan điểm mới” không có nội dung trích dẫn để phân biệt Đại hội VII, VIII hoặc một kỳ đại hội khác. Cần nêu quan điểm cụ thể."
+    ]
+  },
+  {
+    "id": "s689-517",
+    "text": "Phạm trù chiếm hữu là:",
+    "options": [
+      "Hành vi chưa xuất hiện trong xã hội nguyên thuỷ",
+      "Biểu hiện quan hệ giữa người với tự nhiên trong quá trinh sản xuất ra của cải vật chất.",
+      "Là quan hệ giữa người với người trong việc chiếm hữu của cải.",
+      "Là phạm trù lịch sử"
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 92,
+        "number": 517
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 5, tr. 178–179",
+      "previousInference": "B"
+    },
+    "reviewReasons": [
+      "Chiếm hữu có thể chỉ hành vi nắm giữ nguồn lực, hoặc được phân tích trong quan hệ giữa các chủ thể. Giáo trình dùng phân tích đó để định nghĩa sở hữu. Đề chưa chỉ rõ góc độ để loại C hay chọn B."
+    ]
+  },
+  {
+    "id": "s689-526",
+    "text": "Trong TKQĐ ở nước ta, sở hữu nhà nước giữ vai trò gì?",
+    "options": [
+      "Thống trị trong cơ cấu sở hữu ở nước ta",
+      "Nền tảng trong cơ cấu sở hữu ở nước ta",
+      "Chủ đạo trong cơ cấu sở hữu ở nước ta",
+      "Quan trọng trong cơ cấu sở hữu ở nước ta"
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 94,
+        "number": 526
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 5, mục Quan hệ sở hữu và thành phần kinh tế"
+    },
+    "reviewReasons": [
+      "Giáo trình nói kinh tế nhà nước giữ vai trò chủ đạo, trong khi đề hỏi một hình thức sở hữu trong “cơ cấu sở hữu”. Hai khái niệm có liên quan nhưng không đồng nhất. Câu hỏi không cho căn cứ để chuyển nguyên mệnh đề “chủ đạo” sang sở hữu nhà nước."
+    ]
+  },
+  {
+    "id": "s689-527",
+    "text": "Trong TKQĐ ở nước ta, sở hữu nhà nước được thiết lập:",
+    "options": [
+      "Đối với lĩnh vực kết cấu hạ tầng, tài nguyên, các tài sản quốc gia",
+      "ở các lĩnh vực then chốt của nền kinh tế",
+      "ở các lĩnh vực cung ứng hàng hoá, dịch vụ thông thường.",
+      "Cả a, b và c"
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 94,
+        "number": 527
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 5, mục Quan hệ sở hữu và thành phần kinh tế"
+    },
+    "reviewReasons": [
+      "A và B có thể cùng đúng vì tài sản, hạ tầng thường thuộc các lĩnh vực quan trọng. C mô tả một nhóm hoạt động có thể có sở hữu nhà nước nhưng không phải lúc nào cũng vậy. Đề không phân biệt lĩnh vực được phép tham gia và lĩnh vực cần ưu tiên."
+    ]
+  },
+  {
+    "id": "s689-530",
+    "text": "Chọn ý đúng trong các ý dưới đây:",
+    "options": [
+      "Sở hữu là mục đích của cách mạng XHCN",
+      "Là hình thức, là phương tiện để phát triển LLSX, nâng cao đời sống nhân dân",
+      "Công hữu càng nhiều thì tính chất XHCN càng cao",
+      "Sở hữu nhà nước là sở hữu toàn dân"
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 95,
+        "number": 530
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 5: Mục tiêu phát triển và quan hệ sở hữu",
+      "previousInference": "B"
+    },
+    "reviewReasons": [
+      "B phù hợp khi xét sở hữu như phương tiện phát triển. D dùng “sở hữu nhà nước” và “sở hữu toàn dân” như từ đồng nghĩa, trong khi giáo trình phân biệt chủ thể toàn dân và vai trò đại diện, quản lý của Nhà nước. Câu chọn ý đúng cần làm rõ cách dùng thuật ngữ cũ."
+    ]
+  },
+  {
+    "id": "s689-542",
+    "text": "Các HTX kiểu mới được xây dựng và hoạt động theo nguyên tắc:",
+    "options": [
+      "Tự nguyện, cùng có lợi",
+      "Bình đẳng, quản lý dân chủ",
+      "Có sự lãnh đạo của Đảng và quản lý của nhà nước",
+      "Cả a, b, c"
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 97,
+        "number": 542
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 5: Kinh tế tập thể; Luật Hợp tác xã số 17/2023/QH15",
+      "previousInference": "D"
+    },
+    "reviewReasons": [
+      "Tự nguyện, cùng có lợi và quản trị dân chủ là các nguyên tắc hoạt động của hợp tác xã. C nêu vai trò lãnh đạo hoặc quản lý ở cấp vĩ mô, khác nguyên tắc tổ chức nội bộ. Đề không có phương án chỉ ghép A và B."
+    ]
+  },
+  {
+    "id": "s689-547",
+    "text": "Điểm khác nhau cơ bản giữa kinh tế cá thể và kinh tế tiểu chủ là ở:",
+    "options": [
+      "Kinh tế cá thể chỉ sử dụng lao động bản thân và gia đình.",
+      "Kinh tế tiểu chủ có sử dụng lao động làm thuê nhưng không đáng kể",
+      "Kinh tế cá thể có thể trở thành kinh tế tiểu chủ",
+      "Kinh tế tiểu chủ có thể trở thành kinh tế cá thể"
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 98,
+        "number": 547
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Đối chiếu cách phân loại kinh tế cá thể và tiểu chủ trong tài liệu cũ"
+    },
+    "reviewReasons": [
+      "A và B là hai vế của cùng tiêu chí phân biệt về sử dụng lao động làm thuê. C và D nói về khả năng chuyển đổi, không phải tiêu chí. Cần ghép A và B thành một lựa chọn."
+    ]
+  },
+  {
+    "id": "s689-548",
+    "text": "Thành phần kinh tế tư bản tư nhân dựa trên:",
+    "options": [
+      "Sở hữu tư nhân về TLSX",
+      "Chế độ tư hữu nhỏ về TLSX",
+      "Chế độ tư hữu lớn về TLSX",
+      "Sử dụng lao động làm thuê"
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 98,
+        "number": 548
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 5: Kinh tế tư nhân",
+      "previousInference": "C"
+    },
+    "reviewReasons": [
+      "A nêu cơ sở sở hữu; C bổ sung quy mô lớn như cách phân loại cũ; D nêu sử dụng lao động làm thuê. Đề hỏi “dựa trên” mà không ghi đã xét riêng tiêu chí quy mô hay quan hệ sản xuất, nên A và C chồng lấn."
+    ]
+  },
+  {
+    "id": "s689-549",
+    "text": "Thành phần kinh tế tư bản nhà nước gồm:",
+    "options": [
+      "Hình thức liên doanh giữa nhà nước với tư bản tư nhân trong nước",
+      "Hình thức liên doanh giữa nhà nước với tư bản tư nhân nước ngoài.",
+      "Xí nghiệp 100% vốn nước ngoài",
+      "Cả a, b, c"
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 98,
+        "number": 549
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 5, mục Quan hệ sở hữu và thành phần kinh tế"
+    },
+    "reviewReasons": [
+      "Trong cách phân loại cũ, A và B đều có thể là liên doanh giữa nhà nước và tư bản tư nhân. Doanh nghiệp 100% vốn nước ngoài ở C không mặc nhiên có góp vốn nhà nước. Đề không có tổ hợp A và B."
+    ]
+  },
+  {
+    "id": "s689-551",
+    "text": "Thành phần kinh tế có vốn đầu tư nước ngoài bao gồm:",
+    "options": [
+      "Kinh tế nhà nước với tư nhân nước ngoài",
+      "Giữa tư nhân trong nước với nước ngoài",
+      "Kinh tế nhà nước với các nước XHCN",
+      "Các DN có 100% vốn nước ngoài."
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 99,
+        "number": 551
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 5, mục Quan hệ sở hữu và thành phần kinh tế"
+    },
+    "reviewReasons": [
+      "Doanh nghiệp 100% vốn nước ngoài ở D là một trường hợp. Các hình thức liên doanh ở A và B cũng có thể thuộc nhóm có vốn đầu tư nước ngoài. Đề thiếu phương án bao quát hoặc điều kiện giới hạn vào doanh nghiệp do nhà đầu tư nước ngoài sở hữu toàn bộ."
+    ]
+  },
+  {
+    "id": "s689-554",
+    "text": "Các thành phần kinh tế cùng hoạt động trong TKQĐ. Chúng quan hệ với nhau thế nào?",
+    "options": [
+      "Tự nguyện hợp tác với nhau",
+      "Đấu tranh loại trừ nhau",
+      "Cạnh tranh với nhau",
+      "Cả a, b, c"
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 99,
+        "number": 554
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+          "page": 99,
+          "number": 554
+        },
+        "letter": "D",
+        "notation": "underlined"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 5, mục Quan hệ sở hữu và thành phần kinh tế"
+    },
+    "reviewReasons": [
+      "Các thành phần kinh tế có thể hợp tác và cạnh tranh, nên A và C có cơ sở. B dùng cụm “đấu tranh loại trừ nhau”, không phải nguyên tắc quan hệ chung. D trong đáp án nguồn ghép thêm B và đề không có phương án chỉ kết hợp A với C."
+    ]
+  },
+  {
+    "id": "s689-556",
+    "text": "Trong các luận điểm dưới đây, luận điểm nào không đúng?",
+    "options": [
+      "CNH là tất yếu đối với mọi nước lạc hậu",
+      "CNH là tất yếu đối với các nước nghèo, kém phát triển",
+      "CNH là tất yếu đối với mọi nước đi lên CNXH.",
+      "CNH là tất yếu đối với các nước chưa có nền sản xuất lớn, hiện đại."
+    ],
+    "chapter": 6,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 99,
+        "number": 556
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 6, mục Tính tất yếu của công nghiệp hóa, hiện đại hóa ở Việt Nam"
+    },
+    "reviewReasons": [
+      "A, B và D mô tả các nhóm điều kiện xuất phát chồng lấn. C dùng “mọi nước” nhưng chưa cho biết có tính cả những nước đã xây dựng được cơ sở công nghiệp hay không. Giáo trình giải thích tính tất yếu từ nhu cầu xây dựng cơ sở vật chất, kỹ thuật, nên cần nêu rõ điều kiện xuất phát để phân biệt."
+    ]
+  },
+  {
+    "id": "s689-564",
+    "text": "Trong kinh tế nông nghiệp, nông thôn hiện nay có sự tham gia của nhiều thành phần kinh tế, trong đó chủ yếu là:",
+    "options": [
+      "Kinh tế nhà nước",
+      "Kinh tế tập thể",
+      "Kinh tế cá thể, tiểu chủ",
+      "Cả a, b, c"
+    ],
+    "chapter": 6,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 101,
+        "number": 564
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 5: Kinh tế nhiều thành phần; Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 6: Công nghiệp hóa nông nghiệp",
+      "previousInference": "C"
+    },
+    "reviewReasons": [
+      "“Hiện nay” cần xác định thời điểm, địa bàn và chỉ tiêu như số hộ, sản lượng hoặc giá trị tăng thêm. “Kinh tế cá thể, tiểu chủ” là cách phân tổ cũ, không đủ căn cứ để xác định ưu thế hiện hành từ giáo trình."
+    ]
+  },
+  {
+    "id": "s689-567",
+    "text": "Chính sách thuế nông nghiệp của nhà nước dựa trên cơ sở nào?",
+    "options": [
+      "Lý luận địa tô của C.Mác",
+      "Chiến lược phát triển kinh tế của đất nước",
+      "Điều kiện cụ thể của từng vùng",
+      "Cả a, b, c"
+    ],
+    "chapter": 6,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 101,
+        "number": 567
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Đối chiếu phạm vi chính sách thuế nông nghiệp và lý luận địa tô"
+    },
+    "reviewReasons": [
+      "Chính sách thuế thay đổi theo loại thuế, mục tiêu quản lý, địa bàn và thời kỳ. Lý luận địa tô có thể giúp phân tích đất nhưng không tự nó xác lập căn cứ của mọi chính sách thuế nông nghiệp. Đề thiếu tên chính sách và mốc thời gian."
+    ]
+  },
+  {
+    "id": "s689-570",
+    "text": "Sự khác biệt cơ bản giữa kinh tế thị trường định hướng XHCN với kinh tế thị trường TBCN là:",
+    "options": [
+      "Có sự điều tiết của nhà nước XHCN",
+      "Nền kinh tế nhiều thành phần",
+      "Vai trò chủ đạo của kinh tế nhà nước",
+      "Có nhiều hình thức sở hữu TLSX"
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 102,
+        "number": 570
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+          "page": 102,
+          "number": 570
+        },
+        "letter": "C",
+        "notation": "underlined"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 5, mục I.3, Đặc trưng của kinh tế thị trường định hướng xã hội chủ nghĩa",
+      "originalAnswer": "C"
+    },
+    "reviewReasons": [
+      "Giáo trình so sánh theo mục tiêu, sở hữu, quản lý, phân phối và quan hệ giữa tăng trưởng với tiến bộ, công bằng xã hội. Việc riêng lẻ nhấn mạnh vị trí kinh tế nhà nước không xác định một tiêu chí duy nhất như câu hỏi yêu cầu."
+    ]
+  },
+  {
+    "id": "s689-600",
+    "text": "Những yếu tố nào dưới đây thuộc ngân sách nhà nước?",
+    "options": [
+      "Các khoản thu từ thuế, phí, lệ phí",
+      "Các khoản thu từ kinh tế nhà nước",
+      "Các khoản viện trợ và nhà nước vay để bù đắp bội chi",
+      "Cả a, b, c"
+    ],
+    "chapter": 2,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 108,
+        "number": 600
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 2: Vai trò của Nhà nước; phân biệt thu ngân sách với tài trợ bội chi",
+      "previousInference": "D"
+    },
+    "reviewReasons": [
+      "C ghép viện trợ với khoản vay. Khoản vay là nguồn tài trợ bội chi và được phân biệt với thu ngân sách theo nghĩa hẹp. “Thuộc ngân sách” không nói rõ bao gồm chế độ hạch toán nào."
+    ]
+  },
+  {
+    "id": "s689-603",
+    "text": "Yếu tố nào là chủ yếu nhất trong tổng thu của ngân sách nhà nước?",
+    "options": [
+      "Các khoản thu từ kinh tế nhà nước",
+      "Các khoản đóng góp của các tổ chức và cá nhân.",
+      "Các khoản thu từ thuế",
+      "Các nguồn viện trợ, tài trợ"
+    ],
+    "chapter": 2,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 108,
+        "number": 603
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 2: Vai trò của Nhà nước; phân loại nguồn thu ngân sách",
+      "previousInference": "C"
+    },
+    "reviewReasons": [
+      "Thuế thường là nguồn quan trọng, nhưng “chủ yếu nhất” là kết luận thực chứng về một ngân sách. Đề không ghi quốc gia, cấp ngân sách hoặc năm nên không thể xác định một cơ cấu thu cụ thể."
+    ]
+  },
+  {
+    "id": "s689-607",
+    "text": "Cơ quan, tổ chức nào là chủ thể giám đốc tài chính?",
+    "options": [
+      "Cơ quan nhà nước",
+      "Các tổ chức tài chính",
+      "Các chủ thể kinh tế trong nền kinh tế",
+      "Các tổ chức quần chúng"
+    ],
+    "chapter": 2,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 109,
+        "number": 607
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 2: Vai trò của các chủ thể; phân biệt chủ thể và đối tượng giám sát tài chính",
+      "previousInference": "C"
+    },
+    "reviewReasons": [
+      "Các phương án chồng lấn giữa “các chủ thể kinh tế” với nhà nước, tổ chức tài chính, hoặc giữa hoạt động kinh tế tài chính với hoạt động liên quan phân phối. Đề không giới hạn cơ chế, cơ quan hay quyền giám sát được hỏi."
+    ]
+  },
+  {
+    "id": "s689-608",
+    "text": "Đối tượng giám đốc tài chính là:",
+    "options": [
+      "Các hoạt động sản xuất kinh doanh",
+      "Các hoạt động kinh tế có liên quan đến các quan hệ phân phối tài chính",
+      "Các hoạt động kinh tế tài chính",
+      "Cả a, b, c"
+    ],
+    "chapter": 2,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 109,
+        "number": 608
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 2: Vai trò của các chủ thể; phân biệt chủ thể và đối tượng giám sát tài chính",
+      "previousInference": "B"
+    },
+    "reviewReasons": [
+      "Các phương án chồng lấn giữa “các chủ thể kinh tế” với nhà nước, tổ chức tài chính, hoặc giữa hoạt động kinh tế tài chính với hoạt động liên quan phân phối. Đề không giới hạn cơ chế, cơ quan hay quyền giám sát được hỏi."
+    ]
+  },
+  {
+    "id": "s689-609",
+    "text": "Bộ phận nào giữ vai trò quyết định trong hệ thống tài chính:",
+    "options": [
+      "Ngân sách nhà nước",
+      "Ngân sách và tài chính doanh nghiệp",
+      "Tài chính các doanh nghiệp",
+      "Hệ thống tín dụng"
+    ],
+    "chapter": 2,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 109,
+        "number": 609
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 2: Vai trò của Nhà nước và chủ thể thị trường",
+      "previousInference": "A"
+    },
+    "reviewReasons": [
+      "Giáo trình không xếp hạng một bộ phận “quyết định” toàn bộ hệ thống tài chính. Ngân sách nhà nước, tài chính doanh nghiệp và tín dụng giữ các chức năng khác nhau, tùy tiêu chí đánh giá."
+    ]
+  },
+  {
+    "id": "s689-612",
+    "text": "Quỹ tài chính của các tổ chức xã hội được hình thành từ:",
+    "options": [
+      "Chủ yếu từ ngân sách nhà nước và các nguồn thu khác",
+      "Từ các hoạt động từ thiện",
+      "Từ sự quyên góp, ủng hộ của dân cư",
+      "Từ sự đóng góp, ủng hộ của nước ngoài."
+    ],
+    "chapter": 2,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 110,
+        "number": 612
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Đối chiếu các nguồn hình thành quỹ của tổ chức xã hội"
+    },
+    "reviewReasons": [
+      "Nguồn quỹ phụ thuộc loại tổ chức, điều lệ, tài trợ và phạm vi hoạt động. Ngân sách, quyên góp trong nước hoặc hỗ trợ nước ngoài đều có thể xuất hiện. Đề không xác định tổ chức nào hay hỏi nguồn duy nhất, chủ yếu hoặc chỉ là một ví dụ."
+    ]
+  },
+  {
+    "id": "s689-616",
+    "text": "Quan hệ nào dưới đây thuộc về tín dụng?",
+    "options": [
+      "Vay mượn tiền tệ do ngân hàng làm môi giới.",
+      "Quan hệ giữa chủ thể sở hữu và chủ thể sử dụng nguồn vốn nhàn rỗi trong nền kinh tế",
+      "Quan hệ giữa chủ thể sở hữu và chủ thể sử dụng vốn nhàn rỗi theo nguyên tắc hoàn trả có kỳ hạn gốc và lãi.",
+      "Quan hệ giữa chủ thể sở hữu và chủ thể sử dụng vốn nhàn rỗi theo nguyên tắc hoàn trả gốc và lãi."
+    ],
+    "chapter": 2,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 110,
+        "number": 616
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 3, tr. 117–118",
+      "previousInference": "C"
+    },
+    "reviewReasons": [
+      "Bản chất tín dụng là chuyển quyền sử dụng vốn có hoàn trả. A là một hình thức cụ thể, còn C và D cùng mô tả hoàn trả gốc và lãi, khác nhau ở việc C nói rõ kỳ hạn. Đề không yêu cầu chọn định nghĩa đầy đủ nhất."
+    ]
+  },
+  {
+    "id": "s689-619",
+    "text": "Đặc điểm tín dụng nhà nước là:",
+    "options": [
+      "Thời hạn ngắn, lãi suất cao",
+      "Thời hạn dài, lãi suất thấp",
+      "Thời hạn ngắn, lãi suất cao",
+      "Thời hạn và lãi suất do quan hệ cung - cầu quy định"
+    ],
+    "chapter": 2,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 111,
+        "number": 619
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 3, mục Lợi tức và đối chiếu khái niệm tín dụng nhà nước"
+    },
+    "reviewReasons": [
+      "Tín dụng nhà nước có cả công cụ ngắn hạn lẫn dài hạn. Lãi suất còn tùy công cụ, điều kiện phát hành và cách xác định. A và C lặp nguyên văn, còn B và D đều không mô tả một đặc điểm phổ quát của tất cả hình thức."
+    ]
+  },
+  {
+    "id": "s689-621",
+    "text": "Tín dụng có vai trò gì?",
+    "options": [
+      "Góp phần giảm tiền nhàn rỗi, tăng hiệu quả sử dụng vốn",
+      "Tăng tốc độ chu chuyển của tiền, hạn chế lạm phát",
+      "Góp phần giao lưu tiền tệ trong nước và nước ngoài.",
+      "Cả a, b, c"
+    ],
+    "chapter": 2,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 111,
+        "number": 621
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 3: Tư bản cho vay và lợi tức",
+      "previousInference": "D"
+    },
+    "reviewReasons": [
+      "Tín dụng có thể huy động vốn nhàn rỗi và hỗ trợ thanh toán. Mở rộng tín dụng cũng có thể làm cầu và lạm phát tăng, nên mệnh đề B “hạn chế lạm phát” thiếu điều kiện. D không đủ căn cứ."
+    ]
+  },
+  {
+    "id": "s689-623",
+    "text": "Tỷ suất lợi tức biến động thế nào?",
+    "options": [
+      "0 < tỷ suất lợi tức ( Tỷ suất lợi nhuận bình quân",
+      "0 < tỷ suất lợi tức < Tỷ suất lợi nhuận bình quân",
+      "0 ( tỷ suất lợi tức < Tỷ suất lợi nhuận bình quân",
+      "0 ( tỷ suất lợi tức ( Tỷ suất lợi nhuận bình quân"
+    ],
+    "chapter": 2,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 112,
+        "number": 623
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, tr. 117–118"
+    },
+    "reviewReasons": [
+      "Công thức lý luận thường đặt tỷ suất lợi tức dương và thấp hơn tỷ suất lợi nhuận bình quân. B thể hiện được khoảng này, nhưng bản PDF in dấu “(” ở A, C và D nên không thể xác minh các bất đẳng thức cạnh tranh. Giữ riêng câu đến khi có bản đủ ký hiệu."
+    ]
+  },
+  {
+    "id": "s689-625",
+    "text": "Các tổ chức tín dụng có vai trò gì trong kinh tế thị trường",
+    "options": [
+      "Là chủ thể giám đốc của tín dụng",
+      "Là đối tượng giám đốc của tín dụng",
+      "Là chủ thể giám đốc các hoạt động kinh tế của doanh nghiệp.",
+      "Cả a và b"
+    ],
+    "chapter": 2,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 112,
+        "number": 625
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 3: Tư bản cho vay và lợi tức",
+      "previousInference": "D"
+    },
+    "reviewReasons": [
+      "Tổ chức tín dụng có thể giám sát khách hàng khi cho vay và có thể được cơ quan khác giám sát. Tuy nhiên B gọi chung là “đối tượng giám đốc của tín dụng” mà không chỉ rõ chủ thể hoặc quan hệ đang xét."
+    ]
+  },
+  {
+    "id": "s689-632",
+    "text": "Cơ cấu lợi ích nào dưới đây thuộc thành phần kinh tế nhà nước",
+    "options": [
+      "Lợi ích nhà nước, lợi ích tập thể, lợi ích cá nhân",
+      "Lợi ích doanh nghiệp, lợi ích xã hội, lợi ích cá nhân",
+      "Lợi ích chủ doanh nghiệp, lợi ích cá nhân, lợi ích xã hội",
+      "Lợi ích tập thể, lợi ích xã hội, lợi ích cá nhân."
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 113,
+        "number": 632
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 5: Các quan hệ lợi ích kinh tế",
+      "previousInference": "A"
+    },
+    "reviewReasons": [
+      "Giáo trình phân tích các quan hệ giữa người lao động, người sử dụng lao động, doanh nghiệp và xã hội. Đề giả định mỗi thành phần có một bộ lợi ích cố định, trong khi các phương án chồng lấn và thay đổi theo mô hình sở hữu, tổ chức."
+    ]
+  },
+  {
+    "id": "s689-633",
+    "text": "Cơ cấu lợi ích trong thành phần kinh tế tập thể là gì?",
+    "options": [
+      "Lợi ích tập thể, lợi ích xã hội, lợi ích cá nhân.",
+      "Lợi ích doanh nghiệp, lợi ích xã hội, lợi ích cá nhân",
+      "Lợi ích cá nhân, lợi ích xã hội, lợi ích tập thể",
+      "Lợi ích chủ doanh nghiệp, lợi ích cá nhân, lợi ích xã hội"
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 113,
+        "number": 633
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 5, mục Quan hệ lợi ích kinh tế"
+    },
+    "reviewReasons": [
+      "A và C cùng liệt kê lợi ích cá nhân, tập thể và xã hội. Thứ tự liệt kê không làm thay đổi nội dung. Đề có hai phương án tương đương."
+    ]
+  },
+  {
+    "id": "s689-634",
+    "text": "Cơ cấu lợi ích trong thành phần kinh tế tư bản nhà nước là",
+    "options": [
+      "Lợi ích cá nhân, lợi ích xã hội, lợi ích tập thể",
+      "Lợi ích chủ doanh nghiệp, lợi ích xã hội, lợi ích cá nhân",
+      "Lợi ích doanh nghiệp, lợi ích xã hội, lợi ích cá nhân",
+      "Lợi ích nhà nước, lợi ích tập thể, lợi ích cá nhân."
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 113,
+        "number": 634
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 5, mục Quan hệ lợi ích kinh tế"
+    },
+    "reviewReasons": [
+      "Nhà nước, đối tác góp vốn, doanh nghiệp và người lao động đều có thể có lợi ích trong mô hình hợp tác. Giáo trình phân tích quan hệ giữa các chủ thể, không đưa một bộ ba chung tương ứng duy nhất với cách phân loại trong đề."
+    ]
+  },
+  {
+    "id": "s689-635",
+    "text": "Cơ cấu lợi ích trong thành phần kinh tế cá thể, tiểu chủ:",
+    "options": [
+      "Lợi ích nhà nước, lợi ích tập thể, lợi ích cá nhân.",
+      "Lợi ích tập thể, lợi ích xã hội, lợi ích cá nhân.",
+      "Lợi ích cá nhân, lợi ích xã hội.",
+      "Lợi ích doanh nghiệp, lợi ích xã hội, lợi ích cá nhân"
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 113,
+        "number": 635
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 5: Các quan hệ lợi ích kinh tế",
+      "previousInference": "C"
+    },
+    "reviewReasons": [
+      "Giáo trình phân tích các quan hệ giữa người lao động, người sử dụng lao động, doanh nghiệp và xã hội. Đề giả định mỗi thành phần có một bộ lợi ích cố định, trong khi các phương án chồng lấn và thay đổi theo mô hình sở hữu, tổ chức."
+    ]
+  },
+  {
+    "id": "s689-636",
+    "text": "Cơ cấu lợi ích trong thành phần kinh tế tư bản tư nhân là:",
+    "options": [
+      "Lợi ích doanh nghiệp, lợi ích xã hội, lợi ích cá nhân",
+      "Lợi ích cá nhân, lợi ích xã hội, lợi ích tập thể",
+      "Lợi ích nhà nước, lợi ích tập thể, lợi ích cá nhân.",
+      "Lợi ích chủ doanh nghiệp, lợi ích cá nhân, lợi ích xã hội"
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 114,
+        "number": 636
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 5: Các quan hệ lợi ích kinh tế",
+      "previousInference": "D"
+    },
+    "reviewReasons": [
+      "Giáo trình phân tích các quan hệ giữa người lao động, người sử dụng lao động, doanh nghiệp và xã hội. Đề giả định mỗi thành phần có một bộ lợi ích cố định, trong khi các phương án chồng lấn và thay đổi theo mô hình sở hữu, tổ chức."
+    ]
+  },
+  {
+    "id": "s689-640",
+    "text": "Quan hệ phân phối có tính lịch sử. Yếu tố nào quy định tính lịch sử đó?",
+    "options": [
+      "Phương thức sản xuất",
+      "Lực lượng sản xuất",
+      "Quan hệ sản xuất",
+      "Kiến trúc thượng tầng"
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 114,
+        "number": 640
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 5: Tính lịch sử của sở hữu và phân phối",
+      "previousInference": "A"
+    },
+    "reviewReasons": [
+      "Quan hệ sản xuất trực tiếp chi phối phân phối, trong khi phương thức sản xuất là phạm trù rộng hơn bao gồm quan hệ sản xuất. A và C chồng lấn nếu câu hỏi không nói “trực tiếp” hay “Xét toàn bộ”."
+    ]
+  },
+  {
+    "id": "s689-645",
+    "text": "Trong kinh tế cá thể tồn tại nguyên tắc phân phối nào?",
+    "options": [
+      "Theo giá trị sức lao động",
+      "Theo vốn và năng lực kinh doanh",
+      "Theo lao động",
+      "Ngoài thù lao lao động"
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 115,
+        "number": 645
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 5: Phân phối theo lao động, hiệu quả và góp vốn",
+      "previousInference": "C"
+    },
+    "reviewReasons": [
+      "Thu nhập của hộ tự làm có thể gồm phần do lao động của chủ hộ và phần từ tài sản, vốn hoặc năng lực kinh doanh. Đề không giới hạn mô hình chỉ có lao động bản thân hoặc nói hỏi nguyên tắc chủ yếu."
+    ]
+  },
+  {
+    "id": "s689-647",
+    "text": "Quỹ phúc lợi xã hội được hình thành từ các nguồn nào?",
+    "options": [
+      "Sự đóng góp của doanh nghiệp và cá nhân",
+      "Từ nhà nước",
+      "Từ cá nhân và tổ chức nước ngoài",
+      "Cả a, b, c"
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 115,
+        "number": 647
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 5: An sinh xã hội và phúc lợi xã hội",
+      "previousInference": "D"
+    },
+    "reviewReasons": [
+      "Nguồn thu tùy loại quỹ. Ngân sách, đóng góp doanh nghiệp và tài trợ nước ngoài có thể được dùng cho các chương trình khác nhau, nhưng đề không định danh quỹ hay văn bản để chứng minh cả ba luôn là nguồn của cùng quỹ."
+    ]
+  },
+  {
+    "id": "s689-652",
+    "text": "Nền tảng của nền kinh tế quốc dân theo định hướng XHCN là",
+    "options": [
+      "Kinh tế nhà nước",
+      "Kinh tế quốc doanh và tập thể",
+      "Kinh tế quốc doanh, tập thể và CNTB nhà nước",
+      "Cả a, b, c"
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 116,
+        "number": 652
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 5: Vai trò của kinh tế nhà nước và kinh tế tập thể; Cương lĩnh năm 2011",
+      "previousInference": "B"
+    },
+    "reviewReasons": [
+      "Cách diễn đạt của Cương lĩnh dùng “kinh tế nhà nước cùng với kinh tế tập thể”. “Kinh tế quốc doanh” trong B có phạm vi hẹp hơn kinh tế nhà nước. Không có phương án ghi đúng đủ hai thành phần theo thuật ngữ giáo trình."
+    ]
+  },
+  {
+    "id": "s689-654",
+    "text": "Mối quan hệ giữa nội lực và ngoại lực trong phát triển kinh tế là:",
+    "options": [
+      "Nội lực là chính",
+      "Ngoại lực trong thời kỳ đầu là chính để phá vỡ \"cái vòng luẩn quẩn\"",
+      "Nội lực là chính, ngoại lực là rất quan trọng trong thời kỳ đầu.",
+      "Nội lực và ngoại lực quan trọng như nhau"
+    ],
+    "chapter": 6,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 117,
+        "number": 654
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 6: Xây dựng nền kinh tế độc lập, tự chủ và chủ động hội nhập",
+      "previousInference": "A"
+    },
+    "reviewReasons": [
+      "A nêu đúng vai trò quyết định của nội lực. C lặp lại A và bổ sung vai trò quan trọng của ngoại lực trong giai đoạn đầu, nhưng đề không quy định thời kỳ để phân biệt. Cần nêu ngoại lực quan trọng trong cả quá trình, không chỉ một mốc không xác định."
+    ]
+  },
+  {
+    "id": "s689-656",
+    "text": "Tỷ giá hối đoái thuộc về:",
+    "options": [
+      "Chính sách tài chính",
+      "Chính sách tiền tệ",
+      "Chính sách kinh tế đối ngoại",
+      "Cả a, b, c"
+    ],
+    "chapter": 6,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 117,
+        "number": 656
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Đối chiếu khái niệm tỷ giá, chính sách tiền tệ và kinh tế đối ngoại"
+    },
+    "reviewReasons": [
+      "Tỷ giá là biến số dùng trong chính sách tiền tệ và là công cụ ảnh hưởng tới kinh tế đối ngoại. B và C cùng có cơ sở theo hai góc nhìn, còn D ghép cả chính sách tài chính mà đề không định nghĩa."
+    ]
+  },
+  {
+    "id": "s689-659",
+    "text": "Đầu tư nước ngoài và xuất khẩu tư bản là:",
+    "options": [
+      "Hai hình thức đầu tư khác nhau",
+      "Một hình thức đầu tư, khác nhau về tên gọi",
+      "Giống nhau về mục đích, khác nhau về phương thức",
+      "Tên gọi của đầu tư nước ngoài trong những điều kiện khác nhau"
+    ],
+    "chapter": 6,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 117,
+        "number": 659
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 4, mục Xuất khẩu tư bản"
+    },
+    "reviewReasons": [
+      "Xuất khẩu tư bản xét từ phía đưa vốn ra nước ngoài. Đầu tư nước ngoài có thể được nói từ phía xuất vốn hoặc phía tiếp nhận, và cách dùng trong thống kê có thể phân biệt với cho vay. Nếu không quy định góc nhìn, B và D dễ trùng ý và không thể chọn một đáp án duy nhất."
+    ]
+  },
+  {
+    "id": "s689-672",
+    "text": "\"Khuyến khích làm giàu hợp pháp, đi đôi với xoá đói giảm nghèo\" là:",
+    "options": [
+      "Một trong những giải pháp thực hiện mục tiêu công bằng xã hội trong phân phối thu nhập.",
+      "Một trong những mục tiêu phân phối thu nhập trong TKQĐ",
+      "Một trong những nội dung của chính sách xóa đói giảm nghèo.",
+      "Một trong những giải pháp để thực hiện công bằng xã hội"
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 120,
+        "number": 672
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 5, mục Bảo đảm hài hòa các quan hệ lợi ích kinh tế"
+    },
+    "reviewReasons": [
+      "Giáo trình liên hệ làm giàu hợp pháp với chính sách hỗ trợ người nghèo. A và D cùng mô tả giải pháp hướng tới công bằng xã hội, với A thu hẹp vào phân phối thu nhập. Đề không giới hạn phạm vi để phân biệt hai lựa chọn chồng lấn."
+    ]
+  },
+  {
+    "id": "s689-673",
+    "text": "Phân phối theo lao động là nguyên tắc cơ bản, áp dụng cho:",
+    "options": [
+      "Thành phần kinh tế nhà nước",
+      "Thành phần kinh tế nhà nước, kinh tế tập thể và kinh tế tư bản nhà nước",
+      "Cho tất cả các thành phần kinh tế trong TKQĐ",
+      "Chỉ áp dụng cho các thành phần dựa trên sở hữu công cộng về TLSX."
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 120,
+        "number": 673
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 5, tr. 182–184",
+      "previousInference": "D"
+    },
+    "reviewReasons": [
+      "Giáo trình coi phân phối theo lao động và hiệu quả là hình thức chủ yếu trong mô hình nền kinh tế có nhiều hình thức phân phối. D thêm giới hạn “chỉ” theo khu vực sở hữu mà đề không định nghĩa chính xác."
+    ]
+  },
+  {
+    "id": "s689-674",
+    "text": "Phân phối theo vốn kết hợp với phân phối theo lao động được áp dụng ở thành phần kinh tế nào?",
+    "options": [
+      "Trong các HTX",
+      "Cho kinh tế tập thể và kinh tế nhà nước.",
+      "Cho kinh tế tập thể.",
+      "Cho kinh tế tập thể và kinh tế tư bản nhà nước."
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 120,
+        "number": 674
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 5, mục Quan hệ phân phối"
+    },
+    "reviewReasons": [
+      "Hợp tác xã là một hình thức của kinh tế tập thể, nên A nằm trong phạm vi C. Các mô hình có vốn góp cũng có thể trả thù lao lao động và phân phối theo vốn. Đề thiếu tiêu chí để chọn riêng A, C hoặc một phạm vi rộng hơn."
+    ]
+  },
+  {
+    "id": "s689-675",
+    "text": "Trong quan hệ kinh tế đối ngoại, việc \"đảm bảo ổn định về môi trường chính trị, kinh tế xã hội\" là:",
+    "options": [
+      "Điều kiện để thu hút vốn đầu tư nước ngoài.",
+      "Để phát triển kinh tế có vốn đầu tư nước ngoài và kinh tế tư bản nhà nước.",
+      "Giải pháp chủ yếu nhằm mở rộng, nâng cao hiệu quả kinh tế đối ngoại.",
+      "Để thu hút khách du lịch nước ngoài."
+    ],
+    "chapter": 6,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 120,
+        "number": 675
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 6: Nâng cao hiệu quả hội nhập kinh tế quốc tế",
+      "previousInference": "C"
+    },
+    "reviewReasons": [
+      "Ổn định chính trị, kinh tế và xã hội vừa tạo điều kiện thu hút vốn, vừa hỗ trợ mở rộng hoạt động đối ngoại nói chung. A và C cùng có cơ sở, còn đề không yêu cầu phương án bao quát nhất."
+    ]
+  },
+  {
+    "id": "s689-678",
+    "text": "Quá trình công nghiệp hoá, hiện đại hoá làm cho cơ cấu lao động chuyển dịch, ý nào dưới đây không đúng?",
+    "options": [
+      "Lao động nông nghiệp giảm tuyệt đối và tương đối, lao động công nghiệp tăng tuyệt đối và tương đối.",
+      "Lao động nông nghiệp chỉ giảm tuyệt đối, lao động công nghiệp chỉ tăng tương đối.",
+      "Lao động ngành dịch vụ tăng nhanh hơn các ngành sản xuất vật chất.",
+      "Tỷ trọng lao động trí tuệ trong nền kinh tế tăng lên."
+    ],
+    "chapter": 6,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 121,
+        "number": 678
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 6, mục Chuyển dịch cơ cấu kinh tế"
+    },
+    "reviewReasons": [
+      "Công nghiệp hóa thường làm giảm tỷ trọng lao động nông nghiệp, nhưng không bảo đảm số lao động nông nghiệp giảm tuyệt đối hay số lao động công nghiệp tăng tuyệt đối ở mọi thời kỳ. A và B đều chứa khẳng định quá mạnh. C còn phụ thuộc trình độ phát triển và giai đoạn."
+    ]
+  },
+  {
+    "id": "s689-682",
+    "text": "Khi nào nền kinh tế được gọi là nền kinh tế tri thức",
+    "options": [
+      "Khi tổng sản phẩm các ngành kinh tế tri thức chiếm khoảng 70% tổng sản phẩm trong nước (GDP).",
+      "Khi các ngành kinh tế tri thức chiếm 70% số ngành kinh tế",
+      "Khi tri thức góp phần tạo ra khoảng 70% của GDP",
+      "Cả a, b, c"
+    ],
+    "chapter": 6,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 122,
+        "number": 682
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình 2021, Chương 6, mục Phát triển kinh tế tri thức"
+    },
+    "reviewReasons": [
+      "Giáo trình nhấn mạnh tri thức là nguồn lực chủ yếu của sản xuất và phát triển. Các ngưỡng 70% trong đề đo ba đại lượng khác nhau và không đi kèm định nghĩa, phương pháp đo hay nguồn thống kê. Không thể xem một ngưỡng như tiêu chí thống nhất."
+    ]
+  },
+  {
+    "id": "s689-684",
+    "text": "Xét về lôgíc và lịch sử thì sản xuất hàng hoá xuất hiện từ khi nào?",
+    "options": [
+      "Xã hội chiếm hữu nô lệ",
+      "Cuối xã hội nguyên thuỷ, đầu xã hội nô lệ",
+      "Cuối xã hội nô lệ, đầu xã hội phong kiến",
+      "Trong xã hội phong kiến."
+    ],
+    "chapter": 2,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 122,
+        "number": 684
+      }
+    ],
+    "sourceAnswers": [],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 2: Điều kiện ra đời của sản xuất hàng hóa",
+      "previousInference": "B"
+    },
+    "reviewReasons": [
+      "Giáo trình xác định hai điều kiện kinh tế thay vì một mốc xuất hiện chung cho mọi xã hội. Trao đổi ban đầu và sản xuất thường xuyên để bán cũng không nhất thiết xuất hiện cùng lúc. Không đủ căn cứ chọn một giai đoạn tuyệt đối."
+    ]
+  }
+]

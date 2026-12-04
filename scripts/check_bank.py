@@ -1,0 +1,91 @@
+"""Check extraction coverage, provenance, and question bank integrity."""
+from collections import Counter
+import json
+from build_bank import ROOT, TMP, DATA, choices, equality, signature, inferred_reviews, final_reviews
+
+def read(path):
+    return json.loads(path.read_text())
+
+original = read(TMP / 'extracted.json')
+official = read(DATA / 'questions.json')
+review = read(ROOT / 'materials-review.json')
+status = read(DATA / 'status.json')
+all_items = official + review
+
+def source_key(source):
+    return source['file'], source.get('chapter'), source['number'], source['page']
+
+source_counts = Counter(source_key(q['source']) for q in original)
+bank_counts = Counter(source_key(source) for q in all_items for source in q['sources'])
+assert bank_counts == source_counts
+assert len(all_items) + status['duplicates'] == len(original) == status['extracted'] == 1529
+assert len(review) == status['review']
+assert len({q['id'] for q in all_items}) == len(all_items)
+assert len({signature(q) for q in all_items}) == len(all_items)
+assert status['chapters'] == [sum(q['chapter'] == n for q in official) for n in range(1, 7)]
+assert status['inferred'] == sum(q['answerOrigin'] == 'inferred' for q in official)
+assert status['verified'] == sum(q['answerOrigin'] == 'verified' for q in official)
+decisions = [
+    line.split('\t') for line in (ROOT / 'scripts/review-82.tsv').read_text().splitlines()
+]
+by_id = {q['id']: q for q in all_items}
+final = final_reviews()
+for question_id, choice, reference, reasoning in decisions:
+    if question_id in final:
+        continue
+    q = by_id[question_id]
+    assert q['verification']['reference'] == reference
+    if choice == '-':
+        assert q['answer'] is None and q['reviewReasons'] == [reasoning], question_id
+    else:
+        assert q['answerOrigin'] == 'verified' and q['answer'] == ord(choice) - ord('A'), question_id
+        assert q['explanation'] == reasoning and 'reviewReasons' not in q, question_id
+original_by_source = {source_key(q['source']): q for q in original}
+inference_decisions = inferred_reviews()
+assert len(inference_decisions) == 435
+for question_id, (choice, reference, reasoning) in inference_decisions.items():
+    if question_id in final:
+        continue
+    q = by_id[question_id]
+    assert q['verification']['reference'] == reference
+    if choice == '-':
+        assert q['answer'] is None and q['reviewReasons'] == [reasoning], question_id
+        assert q['verification']['previousInference'] in "ABCD", question_id
+    else:
+        assert q['answerOrigin'] == 'verified' and q['explanation'] == reasoning, question_id
+        if choice != '=':
+            assert q['answer'] == ord(choice) - ord('A'), question_id
+assert sum(q['key'] is not None for q in original) == 840
+assert all(q['answer'] is None and q['reviewReasons'] for q in review)
+assert all(q['verification']['reference'].strip() for q in all_items)
+assert status['inferred'] == 0
+for q in all_items:
+    canonical = original_by_source[source_key(q['sources'][0])]
+    assert q['text'] == canonical['text'] and q['options'] == choices(canonical), q['id']
+for question_id, (action, reference, reasoning) in final.items():
+    q = by_id[question_id]
+    assert q['verification']['reference'] == reference, question_id
+    if action == '-':
+        assert q['answer'] is None and q['reviewReasons'] == [reasoning], question_id
+    else:
+        assert q['explanation'] == reasoning and 'reviewReasons' not in q, question_id
+        if action != '=':
+            assert q['answer'] == ord(action) - ord('A'), question_id
+
+for q in official:
+    assert 1 <= q['chapter'] <= 6
+    assert 3 <= len(q['options']) <= 4
+    assert q['text'] and q['explanation'] and all(q['options'])
+    assert 0 <= q['answer'] < len(q['options'])
+    answer = equality(q['options'][q['answer']])
+    assert [equality(option) for option in q['options']].count(answer) == 1
+    if q['answerOrigin'] == 'source':
+        assert any(
+            equality(original_by_source[source_key(mark['source'])]['parts'][mark['letter']]) == answer
+            for mark in q['sourceAnswers']
+        ), q['id']
+
+for file, total in Counter(source['file'] for q in all_items for source in q['sources']).items():
+    print(f'{total} câu · {file}')
+print(f"{len(official)} câu hợp lệ · {status['duplicates']} lượt trùng · {len(review)} câu cần xác minh")
+print("Phân bố theo chương", status['chapters'])

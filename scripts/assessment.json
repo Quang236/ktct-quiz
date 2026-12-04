@@ -1,0 +1,965 @@
+{
+  "s840-2-12": {
+    "review": "Đáp án tài liệu mô tả dịch vụ, trong khi đề hỏi hàng hóa nói chung."
+  },
+  "s840-2-13": {
+    "review": "Đáp án ghép đặc điểm hàng hóa hữu hình với mệnh đề dễ nhầm về thời điểm thực hiện giá trị sử dụng và giá trị."
+  },
+  "s840-3-92": {
+    "review": "Phương án được khóa đáp án đánh dấu là sai lại phù hợp với cách giáo trình mô tả lợi nhuận là hình thức chuyển hóa của giá trị thặng dư."
+  },
+  "s840-4-25": {
+    "review": "Tổ chức độc quyền sử dụng cả giá bán độc quyền cao lẫn giá mua độc quyền thấp. Cần rà lại cách hỏi và các phương án."
+  },
+  "s840-4-134": {
+    "review": "Phương án tổng hợp cuối câu có lỗi ký hiệu trong bản PDF, và các khái niệm đối ngoại, kinh tế đối ngoại chồng lấn."
+  },
+  "s840-4-135": {
+    "review": "Các phương án dùng chữ chỉ, dù Nhà nước có thể phối hợp nhiều công cụ đồng thời. Cần xác minh cách hiểu phương án tổng hợp."
+  },
+  "s840-5-70": {
+    "review": "Cách dùng từ nghiệp đoàn trong đáp án cho người sử dụng lao động không đủ rõ và có thể nhầm với tổ chức của người lao động."
+  },
+  "s840-6-27": {
+    "review": "Đáp án là thập niên 1990, giai đoạn Internet phổ biến rộng. ARPANET có từ 1969 và TCP/IP được triển khai trước thập niên 1990. Đề đánh đồng hình thành với phổ biến."
+  },
+  "s840-6-42": {
+    "review": "Đáp án nguồn chọn thúc đẩy lực lượng sản xuất cho câu hỏi phủ định, trong khi đây là một vai trò của cách mạng công nghiệp."
+  },
+  "s689-66": {
+    "review": "Phương án nguồn dùng GDP bình quân đầu người, còn phương pháp HDI hiện dùng GNI bình quân đầu người theo PPP."
+  },
+  "s689-507": {
+    "review": "Cần phân biệt miền Bắc bắt đầu quá độ sau 1954 và cả nước sau 1975. Câu hỏi chưa nêu rõ phạm vi.",
+    "chapter": 5
+  },
+  "s689-68": {
+    "review": "Hai phương án A và B cùng có thể đúng, nhưng bản PDF gạch chân D bao gồm cả mệnh đề C quá rộng."
+  },
+  "s689-341": {
+    "review": "Đáp án gạch chân bao gồm mọi phương án. Giáo trình giải thích sự ra đời của độc quyền trước hết bằng quá trình tích tụ và tập trung sản xuất."
+  },
+  "s689-369": {
+    "review": "Tổ chức độc quyền có thể bán với giá độc quyền cao và mua với giá độc quyền thấp, nhưng đề thiếu phương án kết hợp B và C."
+  },
+  "s689-379": {
+    "chapter": 4
+  },
+  "s689-433": {
+    "review": "Các phương án dùng GDP bình quân đầu người. Chỉ số HDI hiện dùng GNI bình quân đầu người theo PPP."
+  },
+  "s689-70": {
+    "review": "Phương án gạch chân D chỉ nêu quan hệ sở hữu, còn C nêu điều kiện tổng quát là sự tách biệt kinh tế. Hai phương án chồng lấn."
+  },
+  "s689-171": {
+    "review": "Bản PDF đánh dấu A. Hai phạm trù bất biến và khả biến được xác định khi phân tích tư bản sản xuất."
+  },
+  "s689-131": {
+    "chapter": 6
+  },
+  "s689-132": {
+    "chapter": 6
+  },
+  "s689-211": {
+    "chapter": 6
+  },
+  "s689-217": {
+    "chapter": 6,
+    "review": "ODA bao gồm viện trợ không hoàn lại và các khoản vay. Nghĩa vụ hoàn trả chỉ áp dụng với phần vốn vay."
+  },
+  "s689-439": {
+    "chapter": 6
+  },
+  "s689-440": {
+    "chapter": 6
+  },
+  "s689-7": {
+    "chapter": 1
+  },
+  "s689-12": {
+    "chapter": 1
+  },
+  "s689-136": {
+    "chapter": 1
+  },
+  "s689-153": {
+    "chapter": 1
+  },
+  "s689-160": {
+    "chapter": 1
+  },
+  "s689-162": {
+    "chapter": 1
+  },
+  "s689-441": {
+    "chapter": 1
+  },
+  "s689-442": {
+    "chapter": 1,
+    "review": "Cụm “không nghiên cứu” có hơn một cách hiểu: môn học đặt cả nền sản xuất và lực lượng sản xuất trong bối cảnh quan hệ kinh tế, trong khi câu hỏi không nói rõ đối tượng nghiên cứu trực tiếp."
+  },
+  "s689-443": {
+    "chapter": 1
+  },
+  "s689-444": {
+    "chapter": 1
+  },
+  "s689-105": {
+    "chapter": 3
+  },
+  "s689-120": {
+    "chapter": 3
+  },
+  "s689-128": {
+    "chapter": 3
+  },
+  "s689-130": {
+    "chapter": 3
+  },
+  "s689-212": {
+    "chapter": 3
+  },
+  "s689-413": {
+    "chapter": 3
+  },
+  "s689-434": {
+    "chapter": 3
+  },
+  "s689-435": {
+    "chapter": 3
+  },
+  "s689-436": {
+    "chapter": 3
+  },
+  "s689-437": {
+    "chapter": 3
+  },
+  "s689-438": {
+    "chapter": 3
+  },
+  "s689-337": {
+    "chapter": 4
+  },
+  "s689-338": {
+    "chapter": 4
+  },
+  "s689-411": {
+    "chapter": 4
+  },
+  "s689-134": {
+    "chapter": 2
+  },
+  "s689-137": {
+    "chapter": 2
+  },
+  "s689-146": {
+    "chapter": 2
+  },
+  "s689-147": {
+    "chapter": 2
+  },
+  "s689-148": {
+    "chapter": 2
+  },
+  "s689-149": {
+    "chapter": 2
+  },
+  "s689-150": {
+    "chapter": 2
+  },
+  "s689-152": {
+    "chapter": 2
+  },
+  "s689-155": {
+    "chapter": 2
+  },
+  "s689-161": {
+    "chapter": 2
+  },
+  "s689-163": {
+    "chapter": 2
+  },
+  "s689-164": {
+    "chapter": 2
+  },
+  "s689-165": {
+    "chapter": 2
+  },
+  "s689-215": {
+    "chapter": 2
+  },
+  "s689-395": {
+    "chapter": 2
+  },
+  "s689-400": {
+    "chapter": 2
+  },
+  "s689-408": {
+    "chapter": 2
+  },
+  "s689-409": {
+    "chapter": 2
+  },
+  "s689-412": {
+    "chapter": 2
+  },
+  "s689-468": {
+    "review": "Phương án A là một bộ phận trong cách phân tích tổng sản phẩm xã hội. Đáp án gạch chân cần được đối chiếu.",
+    "chapter": 3
+  },
+  "s689-472": {
+    "review": "Mệnh đề B sai vì giá cả sức lao động khác giá trị mới do nó tạo ra. Phương án D cũng đặt quan hệ giá trị sử dụng và giá trị sai chiều.",
+    "chapter": 3
+  },
+  "s689-473": {
+    "review": "PDF gạch chân D, trong khi A và B mâu thuẫn nhau. C diễn đạt quan hệ tiền đề hai chiều.",
+    "chapter": 3
+  },
+  "s689-489": {
+    "review": "PDF gạch chân A, mệnh đề phù hợp với cách giáo trình định nghĩa lợi nhuận là hình thức chuyển hóa của giá trị thặng dư.",
+    "chapter": 3
+  },
+  "s689-445": {
+    "chapter": 1
+  },
+  "s689-446": {
+    "chapter": 1
+  },
+  "s689-447": {
+    "chapter": 3
+  },
+  "s689-448": {
+    "chapter": 3
+  },
+  "s689-449": {
+    "chapter": 3
+  },
+  "s689-450": {
+    "chapter": 2
+  },
+  "s689-451": {
+    "chapter": 2
+  },
+  "s689-452": {
+    "chapter": 2
+  },
+  "s689-453": {
+    "chapter": 2
+  },
+  "s689-454": {
+    "chapter": 2
+  },
+  "s689-455": {
+    "chapter": 2
+  },
+  "s689-456": {
+    "chapter": 2
+  },
+  "s689-457": {
+    "chapter": 2
+  },
+  "s689-458": {
+    "chapter": 2
+  },
+  "s689-459": {
+    "chapter": 2
+  },
+  "s689-460": {
+    "chapter": 2
+  },
+  "s689-461": {
+    "chapter": 2
+  },
+  "s689-462": {
+    "chapter": 2
+  },
+  "s689-463": {
+    "chapter": 2
+  },
+  "s689-464": {
+    "chapter": 2
+  },
+  "s689-465": {
+    "chapter": 3
+  },
+  "s689-466": {
+    "chapter": 2
+  },
+  "s689-467": {
+    "chapter": 2
+  },
+  "s689-469": {
+    "chapter": 3
+  },
+  "s689-470": {
+    "chapter": 3
+  },
+  "s689-471": {
+    "chapter": 3
+  },
+  "s689-474": {
+    "chapter": 3
+  },
+  "s689-475": {
+    "chapter": 3
+  },
+  "s689-476": {
+    "chapter": 3
+  },
+  "s689-477": {
+    "chapter": 3
+  },
+  "s689-478": {
+    "chapter": 3
+  },
+  "s689-479": {
+    "chapter": 3
+  },
+  "s689-480": {
+    "chapter": 3
+  },
+  "s689-481": {
+    "chapter": 3
+  },
+  "s689-482": {
+    "chapter": 3
+  },
+  "s689-483": {
+    "chapter": 3
+  },
+  "s689-484": {
+    "chapter": 3
+  },
+  "s689-485": {
+    "chapter": 3
+  },
+  "s689-486": {
+    "chapter": 3
+  },
+  "s689-487": {
+    "chapter": 3
+  },
+  "s689-488": {
+    "chapter": 3
+  },
+  "s689-490": {
+    "chapter": 3
+  },
+  "s689-491": {
+    "chapter": 3
+  },
+  "s689-492": {
+    "chapter": 3
+  },
+  "s689-493": {
+    "chapter": 5
+  },
+  "s689-494": {
+    "chapter": 5
+  },
+  "s689-495": {
+    "chapter": 5
+  },
+  "s689-496": {
+    "chapter": 5
+  },
+  "s689-497": {
+    "chapter": 5
+  },
+  "s689-498": {
+    "chapter": 5
+  },
+  "s689-499": {
+    "chapter": 5
+  },
+  "s689-500": {
+    "chapter": 5
+  },
+  "s689-501": {
+    "chapter": 5
+  },
+  "s689-502": {
+    "chapter": 5
+  },
+  "s689-503": {
+    "chapter": 5
+  },
+  "s689-504": {
+    "chapter": 5
+  },
+  "s689-505": {
+    "chapter": 5
+  },
+  "s689-506": {
+    "chapter": 5
+  },
+  "s689-508": {
+    "chapter": 5
+  },
+  "s689-509": {
+    "chapter": 5
+  },
+  "s689-510": {
+    "chapter": 5
+  },
+  "s689-511": {
+    "chapter": 5
+  },
+  "s689-512": {
+    "chapter": 5
+  },
+  "s689-513": {
+    "chapter": 6
+  },
+  "s689-514": {
+    "chapter": 6
+  },
+  "s689-515": {
+    "chapter": 6
+  },
+  "s689-516": {
+    "chapter": 5
+  },
+  "s689-517": {
+    "chapter": 5
+  },
+  "s689-518": {
+    "chapter": 5
+  },
+  "s689-519": {
+    "chapter": 5
+  },
+  "s689-520": {
+    "chapter": 5
+  },
+  "s689-521": {
+    "chapter": 5
+  },
+  "s689-522": {
+    "chapter": 5
+  },
+  "s689-523": {
+    "chapter": 5
+  },
+  "s689-524": {
+    "chapter": 5
+  },
+  "s689-525": {
+    "chapter": 5
+  },
+  "s689-526": {
+    "chapter": 5
+  },
+  "s689-527": {
+    "chapter": 5,
+    "review": "Các phương án chưa làm rõ phạm vi sở hữu nhà nước và mục tiêu của từng loại hình sở hữu."
+  },
+  "s689-528": {
+    "chapter": 5
+  },
+  "s689-529": {
+    "chapter": 5
+  },
+  "s689-530": {
+    "chapter": 5
+  },
+  "s689-531": {
+    "chapter": 5
+  },
+  "s689-532": {
+    "chapter": 5
+  },
+  "s689-533": {
+    "chapter": 5
+  },
+  "s689-534": {
+    "chapter": 5
+  },
+  "s689-535": {
+    "chapter": 5
+  },
+  "s689-536": {
+    "chapter": 5
+  },
+  "s689-537": {
+    "chapter": 5
+  },
+  "s689-538": {
+    "chapter": 5
+  },
+  "s689-539": {
+    "chapter": 5
+  },
+  "s689-540": {
+    "chapter": 5
+  },
+  "s689-541": {
+    "chapter": 5
+  },
+  "s689-542": {
+    "chapter": 5
+  },
+  "s689-543": {
+    "chapter": 5
+  },
+  "s689-544": {
+    "chapter": 5
+  },
+  "s689-545": {
+    "chapter": 5
+  },
+  "s689-546": {
+    "chapter": 5
+  },
+  "s689-547": {
+    "chapter": 5
+  },
+  "s689-548": {
+    "chapter": 5
+  },
+  "s689-549": {
+    "chapter": 5
+  },
+  "s689-550": {
+    "chapter": 5
+  },
+  "s689-551": {
+    "chapter": 5
+  },
+  "s689-552": {
+    "chapter": 5
+  },
+  "s689-553": {
+    "chapter": 5
+  },
+  "s689-554": {
+    "chapter": 5,
+    "review": "Phương án tổng hợp gạch chân bao gồm “đấu tranh loại trừ nhau”. Giáo trình nhấn mạnh bình đẳng, hợp tác và cạnh tranh theo pháp luật."
+  },
+  "s689-555": {
+    "chapter": 5
+  },
+  "s689-556": {
+    "chapter": 6
+  },
+  "s689-557": {
+    "chapter": 6
+  },
+  "s689-558": {
+    "chapter": 6
+  },
+  "s689-559": {
+    "chapter": 6
+  },
+  "s689-560": {
+    "chapter": 6
+  },
+  "s689-561": {
+    "chapter": 6
+  },
+  "s689-562": {
+    "chapter": 6
+  },
+  "s689-563": {
+    "chapter": 6
+  },
+  "s689-564": {
+    "chapter": 6
+  },
+  "s689-565": {
+    "chapter": 6
+  },
+  "s689-566": {
+    "chapter": 6
+  },
+  "s689-567": {
+    "chapter": 6
+  },
+  "s689-568": {
+    "chapter": 2
+  },
+  "s689-569": {
+    "chapter": 5,
+    "review": "Nhãn gạch chân D ghép những mục tiêu và điều kiện khác nhau, trong khi đề hỏi mục tiêu hàng đầu."
+  },
+  "s689-570": {
+    "chapter": 5
+  },
+  "s689-571": {
+    "chapter": 5
+  },
+  "s689-572": {
+    "chapter": 5
+  },
+  "s689-573": {
+    "chapter": 5
+  },
+  "s689-574": {
+    "chapter": 5
+  },
+  "s689-575": {
+    "chapter": 2
+  },
+  "s689-576": {
+    "chapter": 2
+  },
+  "s689-577": {
+    "chapter": 2
+  },
+  "s689-578": {
+    "chapter": 2
+  },
+  "s689-579": {
+    "chapter": 2
+  },
+  "s689-580": {
+    "chapter": 2
+  },
+  "s689-581": {
+    "chapter": 2
+  },
+  "s689-582": {
+    "chapter": 2
+  },
+  "s689-583": {
+    "chapter": 2
+  },
+  "s689-584": {
+    "chapter": 2
+  },
+  "s689-585": {
+    "chapter": 5
+  },
+  "s689-586": {
+    "chapter": 5
+  },
+  "s689-587": {
+    "chapter": 5
+  },
+  "s689-588": {
+    "chapter": 5
+  },
+  "s689-589": {
+    "chapter": 6
+  },
+  "s689-649": {
+    "chapter": 6
+  },
+  "s689-653": {
+    "chapter": 6
+  },
+  "s689-654": {
+    "chapter": 6
+  },
+  "s689-656": {
+    "chapter": 6
+  },
+  "s689-658": {
+    "chapter": 6
+  },
+  "s689-659": {
+    "chapter": 6
+  },
+  "s689-675": {
+    "chapter": 6
+  },
+  "s689-678": {
+    "chapter": 6,
+    "review": "Các mệnh đề đưa ra nhận định tuyệt đối về chuyển dịch lao động, trong khi số lao động tuyệt đối còn tùy vào từng nền kinh tế và thời kỳ."
+  },
+  "s689-682": {
+    "chapter": 6
+  },
+  "s689-686": {
+    "chapter": 6
+  },
+  "s689-590": {
+    "chapter": 5
+  },
+  "s689-593": {
+    "chapter": 5
+  },
+  "s689-594": {
+    "chapter": 5
+  },
+  "s689-595": {
+    "chapter": 5
+  },
+  "s689-596": {
+    "chapter": 5
+  },
+  "s689-628": {
+    "chapter": 5
+  },
+  "s689-629": {
+    "chapter": 5
+  },
+  "s689-630": {
+    "chapter": 5
+  },
+  "s689-631": {
+    "chapter": 5
+  },
+  "s689-632": {
+    "chapter": 5
+  },
+  "s689-633": {
+    "chapter": 5,
+    "review": "Phương án A và C chứa cùng ba lợi ích và chỉ khác thứ tự liệt kê."
+  },
+  "s689-634": {
+    "chapter": 5
+  },
+  "s689-635": {
+    "chapter": 5
+  },
+  "s689-636": {
+    "chapter": 5
+  },
+  "s689-637": {
+    "chapter": 5
+  },
+  "s689-638": {
+    "chapter": 5
+  },
+  "s689-639": {
+    "chapter": 5
+  },
+  "s689-640": {
+    "chapter": 5
+  },
+  "s689-641": {
+    "chapter": 5
+  },
+  "s689-642": {
+    "chapter": 5
+  },
+  "s689-643": {
+    "chapter": 5
+  },
+  "s689-644": {
+    "chapter": 5
+  },
+  "s689-645": {
+    "chapter": 5
+  },
+  "s689-646": {
+    "chapter": 5
+  },
+  "s689-647": {
+    "chapter": 5
+  },
+  "s689-648": {
+    "chapter": 5
+  },
+  "s689-650": {
+    "chapter": 5
+  },
+  "s689-651": {
+    "chapter": 5
+  },
+  "s689-652": {
+    "chapter": 5
+  },
+  "s689-655": {
+    "chapter": 5
+  },
+  "s689-669": {
+    "chapter": 5
+  },
+  "s689-672": {
+    "chapter": 5
+  },
+  "s689-673": {
+    "chapter": 5
+  },
+  "s689-674": {
+    "chapter": 5,
+    "review": "Các phương án về hợp tác xã và kinh tế tập thể chồng lấn. Cần xác minh giới hạn phạm vi của câu hỏi."
+  },
+  "s689-685": {
+    "chapter": 5
+  },
+  "s689-687": {
+    "chapter": 5
+  },
+  "s689-689": {
+    "chapter": 5
+  },
+  "s689-591": {
+    "chapter": 3
+  },
+  "s689-592": {
+    "chapter": 3
+  },
+  "s689-657": {
+    "chapter": 3
+  },
+  "s689-660": {
+    "chapter": 3
+  },
+  "s689-661": {
+    "chapter": 3
+  },
+  "s689-662": {
+    "chapter": 3
+  },
+  "s689-663": {
+    "chapter": 3
+  },
+  "s689-664": {
+    "chapter": 3
+  },
+  "s689-665": {
+    "chapter": 3
+  },
+  "s689-666": {
+    "chapter": 3
+  },
+  "s689-667": {
+    "chapter": 3
+  },
+  "s689-676": {
+    "chapter": 3
+  },
+  "s689-677": {
+    "chapter": 3
+  },
+  "s689-679": {
+    "chapter": 3
+  },
+  "s689-680": {
+    "chapter": 3,
+    "review": "Tư bản khả biến vừa là bộ phận của tư bản sản xuất vừa nằm trong tư bản lưu động và là vốn ứng trước. Đề không chỉ rõ tiêu chí phân loại."
+  },
+  "s689-683": {
+    "chapter": 3
+  },
+  "s689-597": {
+    "chapter": 2
+  },
+  "s689-598": {
+    "chapter": 2
+  },
+  "s689-599": {
+    "chapter": 2
+  },
+  "s689-600": {
+    "chapter": 2
+  },
+  "s689-601": {
+    "chapter": 2
+  },
+  "s689-602": {
+    "chapter": 2
+  },
+  "s689-603": {
+    "chapter": 2
+  },
+  "s689-604": {
+    "chapter": 2
+  },
+  "s689-605": {
+    "chapter": 2
+  },
+  "s689-606": {
+    "chapter": 2
+  },
+  "s689-607": {
+    "chapter": 2
+  },
+  "s689-608": {
+    "chapter": 2
+  },
+  "s689-609": {
+    "chapter": 2
+  },
+  "s689-610": {
+    "chapter": 2
+  },
+  "s689-611": {
+    "chapter": 2
+  },
+  "s689-612": {
+    "chapter": 2
+  },
+  "s689-613": {
+    "chapter": 2
+  },
+  "s689-614": {
+    "chapter": 2
+  },
+  "s689-615": {
+    "chapter": 2
+  },
+  "s689-616": {
+    "chapter": 2
+  },
+  "s689-617": {
+    "chapter": 2
+  },
+  "s689-618": {
+    "chapter": 2
+  },
+  "s689-619": {
+    "chapter": 2
+  },
+  "s689-620": {
+    "chapter": 2
+  },
+  "s689-621": {
+    "chapter": 2
+  },
+  "s689-622": {
+    "chapter": 2
+  },
+  "s689-623": {
+    "chapter": 2,
+    "review": "Một số dấu bất đẳng thức hiển thị bất thường trong PDF và làm các phương án khó phân biệt."
+  },
+  "s689-624": {
+    "chapter": 2
+  },
+  "s689-625": {
+    "chapter": 2
+  },
+  "s689-626": {
+    "chapter": 2
+  },
+  "s689-627": {
+    "chapter": 2
+  },
+  "s689-668": {
+    "chapter": 2
+  },
+  "s689-670": {
+    "chapter": 2
+  },
+  "s689-671": {
+    "chapter": 2
+  },
+  "s689-681": {
+    "chapter": 2
+  },
+  "s689-684": {
+    "chapter": 2
+  },
+  "s689-688": {
+    "chapter": 1
+  },
+  "s689-126": {
+    "review": "Phương án C mất ký hiệu tổng trong bản PDF. Đáp án kết hợp vì thế cần xác minh."
+  },
+  "s689-287": {
+    "review": "Bản PDF in hai phương án C và D cùng là k + p."
+  },
+  "s689-390": {
+    "review": "Can thiệp phi kinh tế chưa được định nghĩa đủ rõ trong đề và có thể được hiểu theo nhiều cách."
+  },
+  "s689-397": {
+    "review": "Lãi suất phụ thuộc vào cung cầu vốn vay và mức lợi nhuận, còn ý chí của một bên không đủ để xác định. Các phương án chưa phân biệt rõ hai ý này."
+  },
+  "s840-3-47": {
+    "review": "Lợi nhuận bình quân bằng tư bản ứng trước nhân tỷ suất lợi nhuận bình quân. Khi so sánh các ngành ở cùng tỷ suất, quy mô tư bản ứng trước mới làm lợi nhuận bình quân khác nhau."
+  }
+}

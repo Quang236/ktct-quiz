@@ -1,4 +1,4 @@
-"""Extract the two supplied PDFs. Run with Python and pdfplumber installed."""
+"""Extract the supplied question-bank PDFs. Run with Python and pdfplumber installed."""
 import json
 import re
 import unicodedata
@@ -130,12 +130,69 @@ def extract(path, older):
     return questions, unparsed
 
 
+def extract_700(path):
+    questions, keys = [], {}
+    question = None
+    current = None
+    in_key = False
+    with pdfplumber.open(path) as document:
+        for page in document.pages:
+            for line in page.extract_text_lines(x_tolerance=0.7):
+                text = clean(line['text'])
+                if not text or text == str(page.page_number):
+                    continue
+                if text.startswith('ĐÁP ÁN'):
+                    in_key = True
+                    continue
+                if in_key:
+                    for number, letter in re.findall(r'\b(\d+)\.\s*([A-D])\b', text):
+                        number = int(number)
+                        assert number not in keys, number
+                        keys[number] = letter
+                    continue
+                match = QUESTION.match(text)
+                if match:
+                    number = int(match[1])
+                    question = {
+                        'id': f's700-{number}', 'text': match[2], 'parts': {}, 'chapter': 0,
+                        'source': {'file': unicodedata.normalize('NFC', path.name), 'page': page.page_number,
+                                   'number': number},
+                    }
+                    questions.append(question)
+                    current = None
+                elif question is not None:
+                    option = OPTION.match(text) if line['x0'] > 65 else None
+                    if option:
+                        current = option[1].upper()
+                        assert current not in question['parts'], (question['id'], current)
+                        question['parts'][current] = option[2]
+                    elif current:
+                        question['parts'][current] = clean(question['parts'][current] + ' ' + text)
+                    else:
+                        question['text'] = clean(question['text'] + ' ' + text)
+    assert [q['source']['number'] for q in questions] == list(range(1, 701))
+    assert set(keys) == set(range(1, 701))
+    for q in questions:
+        q['key'] = keys[q['source']['number']]
+        if q['id'] == 's700-287':
+            # The PDF draws the overbar separately instead of encoding it as text.
+            assert q['parts']['D'] == 'k + p'
+            q['parts']['D'] = 'k + p̄'
+        if q['id'] == 's700-372':
+            q['parts']['D'] = q['parts']['D'].replace('̸=', '≠')
+    print(path.name, 'questions', len(questions), 'keys', len(keys))
+    return questions
+
+
 if __name__ == '__main__':
     output = Path('/tmp/ktct-work')
     output.mkdir(exist_ok=True)
     source = []
     issues = []
     for path in FILES:
+        if path.name.startswith('700-'):
+            source.extend(extract_700(path))
+            continue
         questions, warnings = extract(path, path.name.startswith('689'))
         source.extend(questions)
         issues.extend(warnings)

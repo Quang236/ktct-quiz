@@ -6,6 +6,7 @@ import re
 import unicodedata
 
 from final_review import TEXTBOOK, textbook_reference
+from import_700 import import_700
 
 ROOT = Path(__file__).resolve().parents[1]
 TMP = Path('/tmp/ktct-work')
@@ -15,6 +16,7 @@ DATA = ROOT / 'src' / 'data'
 def norm(s):
     s = unicodedata.normalize('NFKC', s).casefold()
     s = re.sub(r"[’′]", "'", s)
+    s = s.replace('p\u0304', 'lợi_nhuận_bình_quân')
     s = re.sub(r"(?<=\d)[.,](?=\d)", "·", s)
     s = re.sub(r"(?<=\d)\s*[-−]\s*(?=\d)", " − ", s)
     for a, b in [('hoá', 'hóa'), ('hoà', 'hòa'), ('hoả', 'hỏa'), ('hoạ', 'họa'),
@@ -22,12 +24,12 @@ def norm(s):
                  ('kỉ','kỷ')]:
         # Common spelling variants should not affect matching.
         s = s.replace(a, b)
-    return ' '.join(re.findall(r'[\w]+|[%+×=/<>·−\u0027-]', s))
+    return ' '.join(re.findall(r'[\w]+|[%+×=/<>≤≥≠·−\u0027-]', s))
 
 
 def equality(s):
     s = norm(s)
-    return ' '.join(re.findall(r'\w+|[%+×=/<>·−\u0027]', s))
+    return ' '.join(re.findall(r'\w+|[%+×=/<>≤≥≠·−\u0027]', s))
 
 
 def signature(q):
@@ -132,6 +134,8 @@ def final_reviews():
 
 def main():
     extract = json.loads((TMP / 'extracted.json').read_text())
+    added = [q for q in extract if q['id'].startswith('s700-')]
+    original_questions = [q for q in extract if not q['id'].startswith('s700-')]
     manual = manual_answers()
     underlined = {int(n): letters[0] for n, letters in json.loads((ROOT / 'scripts/underlined-answers.json').read_text()).items() if len(letters) == 1}
     corrections = json.loads((ROOT / 'scripts/assessment.json').read_text())
@@ -154,7 +158,7 @@ def main():
     review = []
     duplicates = 0
     accepted = []
-    for raw in sorted(extract, key=lambda q: not q['chapter']):
+    for raw in sorted(original_questions, key=lambda q: not q['chapter']):
         old = not raw['chapter']
         source = raw['source']
         labels = sorted(raw['parts'])
@@ -289,6 +293,8 @@ def main():
     assert not reviews, reviews.keys()
     assert not reviewed_inferred, reviewed_inferred.keys()
     assert not final, final.keys()
+    merged_700, status700 = import_700(accepted, review, original_questions, added, TEXTBOOK, signature)
+    duplicates += merged_700
     accepted.sort(key=lambda q: (q['chapter'], q['id'].startswith('s689'), q['sources'][0]['number']))
     DATA.mkdir(parents=True, exist_ok=True)
     write(DATA / 'questions.json', accepted)
@@ -297,6 +303,8 @@ def main():
                   inferred=sum(q['answerOrigin'] == 'inferred' for q in accepted),
                   verified=sum(q['answerOrigin'] == 'verified' for q in accepted),
                   chapters=[sum(q['chapter'] == n for q in accepted) for n in range(1,7)])
+    if status700:
+        status['import700'] = status700
     write(DATA / 'status.json', status)
     print(status, Counter(q['answerOrigin'] for q in accepted))
     print('Pending', Counter(r for q in review for r in q['reviewReasons']))

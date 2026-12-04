@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import review from '../materials-review.json'
+import { QuestionSources, sourceCode } from './QuestionSources'
 import { chapters, letters, questions, type Question } from './quiz'
 
 type ReviewQuestion = Omit<Question, 'answer' | 'explanation' | 'answerOrigin'> & {
@@ -21,8 +22,7 @@ function searchable(text: string) {
 const index = entries.map(q => ({
   q,
   terms: searchable([q.text, ...q.options].join(' ')),
-  ids: [q.id.slice(1), ...q.sources.map(source =>
-    source.chapter ? `840-${source.chapter}-${source.number}` : `689-${source.number}`)],
+  ids: [q.id.slice(1), ...q.sources.map(sourceCode)],
 }))
 
 export function StudyBank({ onBack }: { onBack: () => void }) {
@@ -31,7 +31,7 @@ export function StudyBank({ onBack }: { onBack: () => void }) {
   const [filter, setFilter] = useState<Filter>('all')
   const [page, setPage] = useState(1)
   const terms = searchable(search).trim().split(/\s+/).filter(Boolean)
-  const id = searchable(search).trim().match(/^s?((?:840-[1-6]|689)-\d+)$/)?.[1]
+  const id = searchable(search).trim().match(/^s?((?:840-[1-6]|689|700)-\d+)$/)?.[1]
   const matches = index.filter(({ q, terms: indexed, ids }) =>
     (!chapter || q.chapter === chapter) &&
     (filter === 'all' || (filter === 'confirmed') === (q.answer !== null)) &&
@@ -94,11 +94,7 @@ export function StudyBank({ onBack }: { onBack: () => void }) {
             </>}
             {q.verification && <small>Căn cứ · {q.verification.reference}</small>}
             {q.verification?.originalAnswer && <small>Khóa đáp án gốc · {q.verification.originalAnswer}</small>}
-            <details className="sources"><summary>Nguồn câu hỏi</summary>
-              {q.sources.map(source => <div key={JSON.stringify(source)}>
-                {source.file} · trang {source.page}{source.chapter ? ' · chương ' + source.chapter : ''} · câu {source.number}
-              </div>)}
-            </details>
+            <QuestionSources question={q} />
           </div>
         </details>)}
     </div>

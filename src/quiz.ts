@@ -10,10 +10,11 @@ export const chapters = [
   'Công nghiệp hóa, hiện đại hóa và hội nhập kinh tế quốc tế của Việt Nam',
 ]
 
-type Source = { file: string; page: number; number: number; chapter?: number; part?: number }
+export type Source = { file: string; page: number; number: number; chapter?: number; part?: number }
 export type Question = {
   id: string; text: string; options: string[]; chapter: number; answer: number
   explanation: string; answerOrigin: 'source' | 'inferred' | 'verified'; sources: Source[]
+  sourceAnswers?: Array<{ source: Source; letter: string; option?: string }>
   verification?: { reference: string; originalAnswer?: string; previousInference?: string }
 }
 export const questions: Question[] = bank as Question[]

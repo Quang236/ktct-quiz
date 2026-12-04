@@ -3,6 +3,8 @@ from collections import Counter
 import json
 from build_bank import ROOT, TMP, DATA, choices, equality, signature, inferred_reviews, final_reviews
 
+from import_700 import rows as import_rows
+
 def read(path):
     return json.loads(path.read_text())
 
@@ -18,7 +20,9 @@ def source_key(source):
 source_counts = Counter(source_key(q['source']) for q in original)
 bank_counts = Counter(source_key(source) for q in all_items for source in q['sources'])
 assert bank_counts == source_counts
-assert len(all_items) + status['duplicates'] == len(original) == status['extracted'] == 1529
+added = [q for q in original if q['id'].startswith('s700-')]
+assert len(all_items) + status['duplicates'] == len(original) == status['extracted'] == 1529 + len(added)
+assert not added or len(added) == 700
 assert len(review) == status['review']
 assert len({q['id'] for q in all_items}) == len(all_items)
 assert len({signature(q) for q in all_items}) == len(all_items)
@@ -30,8 +34,12 @@ decisions = [
 ]
 by_id = {q['id']: q for q in all_items}
 final = final_reviews()
+imports = {row[0]: row[1:] for row in import_rows('review-700.tsv')} if added else {}
+old_aliases = {source: target for source, target in import_rows('aliases-700.tsv')
+               if added and not source.startswith('s700-')}
+updated = set(imports) | set(old_aliases)
 for question_id, choice, reference, reasoning in decisions:
-    if question_id in final:
+    if question_id in final or question_id in updated:
         continue
     q = by_id[question_id]
     assert q['verification']['reference'] == reference
@@ -44,7 +52,7 @@ original_by_source = {source_key(q['source']): q for q in original}
 inference_decisions = inferred_reviews()
 assert len(inference_decisions) == 435
 for question_id, (choice, reference, reasoning) in inference_decisions.items():
-    if question_id in final:
+    if question_id in final or question_id in updated:
         continue
     q = by_id[question_id]
     assert q['verification']['reference'] == reference
@@ -55,7 +63,7 @@ for question_id, (choice, reference, reasoning) in inference_decisions.items():
         assert q['answerOrigin'] == 'verified' and q['explanation'] == reasoning, question_id
         if choice != '=':
             assert q['answer'] == ord(choice) - ord('A'), question_id
-assert sum(q['key'] is not None for q in original) == 840
+assert sum(q['key'] is not None for q in original) == 840 + len(added)
 assert all(q['answer'] is None and q['reviewReasons'] for q in review)
 assert all(q['verification']['reference'].strip() for q in all_items)
 assert status['inferred'] == 0
@@ -63,6 +71,8 @@ for q in all_items:
     canonical = original_by_source[source_key(q['sources'][0])]
     assert q['text'] == canonical['text'] and q['options'] == choices(canonical), q['id']
 for question_id, (action, reference, reasoning) in final.items():
+    if question_id in updated:
+        continue
     q = by_id[question_id]
     assert q['verification']['reference'] == reference, question_id
     if action == '-':
@@ -71,6 +81,30 @@ for question_id, (action, reference, reasoning) in final.items():
         assert q['explanation'] == reasoning and 'reviewReasons' not in q, question_id
         if action != '=':
             assert q['answer'] == ord(action) - ord('A'), question_id
+
+if added:
+    from final_review import TEXTBOOK
+
+    imported = status['import700']
+    assert imported['extracted'] == imported['merged'] + imported['newAccepted'] + imported['newReview'] == 700
+    assert imported['oldMerged'] == len(old_aliases)
+    marks = {source_key(mark['source']): mark for q in all_items for mark in q['sourceAnswers']
+             if mark['source']['file'].startswith('700-')}
+    assert len(marks) == 700
+    for raw in added:
+        mark = marks[source_key(raw['source'])]
+        assert mark['letter'] == raw['key'] and mark['option'] == raw['parts'][raw['key']], raw['id']
+    for ident, (chapter, edition, choice, reference, reason) in imports.items():
+        q = by_id[ident]
+        assert q['chapter'] == int(chapter), ident
+        if reference.startswith('Chương '):
+            reference = f'{TEXTBOOK}, {reference}'
+        assert q['verification']['reference'] == reference, ident
+        if choice == '-':
+            assert q['answer'] is None and q['reviewReasons'] == [reason], ident
+        else:
+            assert q['answer'] == ord(choice) - ord('A') and q['explanation'] == reason, ident
+
 
 for q in official:
     assert 1 <= q['chapter'] <= 6

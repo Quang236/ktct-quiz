@@ -4,6 +4,7 @@ import {
   byId, chapters, choose, dataStatus, fresh, letters, outcome, persist, questions,
   restore, shuffle, submit, totals, type Attempt, type Kind, type Mode, type Question, type State,
 } from './quiz'
+import { QuestionSources } from './QuestionSources'
 import { StudyBank } from './StudyBank'
 import './styles.css'
 
@@ -134,9 +135,7 @@ function App() {
       {q.verification && <small>Đối chiếu · {q.verification.reference}</small>}
       {q.verification?.originalAnswer && <small>Đáp án ghi trong tài liệu gốc · {q.verification.originalAnswer}</small>}
       {q.verification?.previousInference && <small>Đáp án suy luận trước khi rà soát · {q.verification.previousInference}</small>}
-      <details className="sources"><summary>Nguồn câu hỏi</summary>
-        {q.sources.map(source => <div key={JSON.stringify(source)}>{source.file} · trang {source.page}{source.chapter ? ' · chương ' + source.chapter : ''} · câu {source.number}</div>)}
-      </details>
+      <QuestionSources question={q} />
     </div>
   }
 

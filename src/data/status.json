@@ -1,16 +1,25 @@
 {
   "processed": true,
-  "extracted": 1529,
-  "duplicates": 85,
-  "review": 148,
+  "extracted": 2229,
+  "duplicates": 779,
+  "review": 149,
   "inferred": 0,
-  "verified": 400,
+  "verified": 415,
   "chapters": [
-    91,
-    322,
-    445,
-    175,
+    92,
+    323,
+    446,
+    177,
     162,
     101
-  ]
+  ],
+  "import700": {
+    "extracted": 700,
+    "merged": 687,
+    "oldMerged": 7,
+    "newAccepted": 11,
+    "newReview": 2,
+    "recovered": 3,
+    "reconsidered": 3
+  }
 }

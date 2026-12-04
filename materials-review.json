@@ -1,5 +1,164 @@
 [
   {
+    "id": "s689-120",
+    "text": "Các cặp phạm trù nào thuộc về lý luận tái sản xuất xã hội:",
+    "options": [
+      "Lực lượng sản xuất và QHSX",
+      "Tồn tại xã hội và ý thức xã hội",
+      "Tăng trưởng và phát triển kinh tế",
+      "Cả a, b, c"
+    ],
+    "chapter": 2,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 22,
+        "number": 120
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 21,
+        "number": 120
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+          "page": 22,
+          "number": 120
+        },
+        "letter": "C",
+        "notation": "underlined"
+      },
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 21,
+          "number": 120
+        },
+        "letter": "A",
+        "notation": "key",
+        "option": "Lực lượng sản xuất và QHSX"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 2, mục I, Sản xuất hàng hóa; Chương 3, mục II, Tích lũy tư bản"
+    },
+    "reviewReasons": [
+      "Tái sản xuất xã hội xét sự tái tạo lực lượng sản xuất và quan hệ sản xuất, đồng thời có thể phân tích mở rộng quy mô qua tăng trưởng và phát triển. Hai PDF chọn hai phương án khác nhau và đề chưa chỉ rõ phạm vi lý luận để tách A với C."
+    ]
+  },
+  {
+    "id": "s689-159",
+    "text": "Mức độ giàu có của xã hội phụ thuộc chủ yếu vào:",
+    "options": [
+      "Tài nguyên thiên nhiên",
+      "Trình độ khoa học công nghệ",
+      "Tổng sản phẩm quốc gia (GNP)",
+      "Khối lượng sản phẩm thặng dư"
+    ],
+    "chapter": 3,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 29,
+        "number": 159
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 27,
+        "number": 159
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+          "page": 29,
+          "number": 159
+        },
+        "letter": "B",
+        "notation": "underlined"
+      },
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 27,
+          "number": 159
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Khối lượng sản phẩm thặng dư"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 3, mục II, Tích lũy tư bản; Chương 6, mục I, Vai trò của cách mạng công nghiệp"
+    },
+    "reviewReasons": [
+      "Trình độ công nghệ ảnh hưởng năng suất. Sản phẩm thặng dư phản ánh khả năng tạo sản phẩm vượt nhu cầu tái sản xuất sức lao động. Đề không xác định “giàu có” đo theo của cải, thu nhập hay khả năng tích lũy, nên chưa thể chọn giữa hai căn cứ được các PDF đánh dấu."
+    ]
+  },
+  {
+    "id": "s689-574",
+    "text": "Sự quản lý của nhà nước trong kinh tế thị trường định hướng XHCN và kinh tế thị trường TBCN khác nhau. Sự khác nhau đó chủ yếu do:",
+    "options": [
+      "Mục tiêu phát triển kinh tế - xã hội",
+      "Bản chất của nhà nước",
+      "Các công cụ quản lý vĩ mô",
+      "Cả a, b, c"
+    ],
+    "chapter": 5,
+    "sources": [
+      {
+        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+        "page": 103,
+        "number": 574
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 96,
+        "number": 574
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
+          "page": 103,
+          "number": 574
+        },
+        "letter": "A",
+        "notation": "underlined"
+      },
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 96,
+          "number": 574
+        },
+        "letter": "B",
+        "notation": "key",
+        "option": "Bản chất của nhà nước"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 5, mục I.3, Đặc trưng về quan hệ quản lý"
+    },
+    "reviewReasons": [
+      "Giáo trình giải thích đặc trưng quản lý qua cả bản chất của Nhà nước và mục tiêu phát triển. Hai PDF lần lượt ưu tiên hai yếu tố ấy, trong khi đề không nêu tiêu chí để xác định yếu tố duy nhất là “chủ yếu”. Các công cụ vĩ mô là phương tiện thực hiện."
+    ]
+  },
+  {
     "id": "s840-1-8",
     "text": "Ý nghĩa của tư tưởng kinh tế của chủ nghĩa trọng Thương là gì?",
     "options": [
@@ -346,6 +505,11 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 58,
         "number": 325
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 55,
+        "number": 325
       }
     ],
     "sourceAnswers": [
@@ -358,6 +522,16 @@
         },
         "letter": "D",
         "notation": "key"
+      },
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 55,
+          "number": 325
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Tỷ suất lợi nhuận bình quân"
       }
     ],
     "answer": null,
@@ -506,47 +680,6 @@
     },
     "reviewReasons": [
       "Giá trị thặng dư siêu ngạch gắn với năng suất cá biệt cao hơn mức xã hội. Giá trị thặng dư tương đối gắn với rút ngắn thời gian lao động tất yếu nhờ tăng năng suất xã hội trong các ngành có liên quan. Đề thiếu phương án diễn đạt đúng điểm chung và giữ được sự phân biệt này."
-    ]
-  },
-  {
-    "id": "s840-4-7",
-    "text": "Sự ra đời của tư bản tài chính là kết quả của sự phát triển…",
-    "options": [
-      "độc quyền ngân hàng",
-      "sự phát triển của thị trường tài chính",
-      "độc quyền công nghiệp",
-      "quá trình xâm nhập liên kết độc quyền ngân hàng với độc quyền"
-    ],
-    "chapter": 4,
-    "sources": [
-      {
-        "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
-        "page": 103,
-        "number": 7,
-        "chapter": 4
-      }
-    ],
-    "sourceAnswers": [
-      {
-        "source": {
-          "file": "Ngân Hàng 840 Câu Trắc Nghiệm Kinh Tế Chính Trị Mác - Lênin 2024 - Studocu.pdf",
-          "page": 103,
-          "number": 7,
-          "chapter": 4
-        },
-        "letter": "D",
-        "notation": "key"
-      }
-    ],
-    "answer": null,
-    "answerOrigin": null,
-    "explanation": null,
-    "verification": {
-      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 4, mục II.1, Tư bản tài chính",
-      "originalAnswer": "D"
-    },
-    "reviewReasons": [
-      "Phương án D trong tài liệu kết thúc ở chữ “độc quyền” và bỏ đối tượng liên kết. Định nghĩa đầy đủ là sự dung hợp giữa tư bản độc quyền ngân hàng và tư bản độc quyền công nghiệp. Có thể ôn cùng câu s840-4-60."
     ]
   },
   {
@@ -1197,6 +1330,11 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 3,
         "number": 14
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 3,
+        "number": 14
       }
     ],
     "sourceAnswers": [
@@ -1208,6 +1346,16 @@
         },
         "letter": "D",
         "notation": "underlined"
+      },
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 3,
+          "number": 14
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b, c"
       }
     ],
     "answer": null,
@@ -1236,9 +1384,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 3,
         "number": 17
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 3,
+        "number": 17
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 3,
+          "number": 17
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b và c"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -1265,9 +1429,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 10,
         "number": 54
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 10,
+        "number": 54
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 10,
+          "number": 54
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Tái sản xuất sức lao động, của cải vật chất, QHSX và môi trường sinh thái"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -1294,9 +1474,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 12,
         "number": 62
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 11,
+        "number": 62
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 11,
+          "number": 62
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b và c"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -1323,9 +1519,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 12,
         "number": 64
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 11,
+        "number": 64
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 11,
+          "number": 64
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b, c"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -1352,9 +1564,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 12,
         "number": 66
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 12,
+        "number": 66
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 12,
+          "number": 66
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b và c"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -1380,6 +1608,11 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 13,
         "number": 68
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 12,
+        "number": 68
       }
     ],
     "sourceAnswers": [
@@ -1391,6 +1624,16 @@
         },
         "letter": "D",
         "notation": "underlined"
+      },
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 12,
+          "number": 68
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b, c đều đúng"
       }
     ],
     "answer": null,
@@ -1418,9 +1661,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 17,
         "number": 89
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 15,
+        "number": 89
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 15,
+          "number": 89
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b và c"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -1447,9 +1706,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 23,
         "number": 123
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 21,
+        "number": 123
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 21,
+          "number": 123
+        },
+        "letter": "B",
+        "notation": "key",
+        "option": "Chức năng phương tiện lưu thông và phương tiện thanh toán"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -1458,34 +1733,6 @@
     },
     "reviewReasons": [
       "Ở chức năng thước đo giá trị, không cần có tiền vàng hiện diện trực tiếp để định giá. Lưu thông và thanh toán cũng có thể dùng tiền đại diện. A và B vì vậy cùng có thể được bênh vực, tùy cách hiểu “có tiền vàng”."
-    ]
-  },
-  {
-    "id": "s689-126",
-    "text": "Lưu thông hàng hoá dựa trên nguyên tắc ngang giá. Điều này được hiểu như thế nào là đúng?",
-    "options": [
-      "Giá cả của từng hàng hoá luôn luôn bằng giá trị của nó",
-      "Giá cả có thể tách rời giá trị và xoay quanh giá trị của nó",
-      "( giá trị = ( giá cả",
-      "Cả b và c"
-    ],
-    "chapter": 2,
-    "sources": [
-      {
-        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
-        "page": 23,
-        "number": 126
-      }
-    ],
-    "sourceAnswers": [],
-    "answer": null,
-    "answerOrigin": null,
-    "explanation": null,
-    "verification": {
-      "reference": "Giáo trình 2021, Chương 2, mục Quy luật giá trị"
-    },
-    "reviewReasons": [
-      "B mô tả đúng sự dao động của giá cả quanh giá trị. Bản PDF in dấu “(” ở hai vế của C, khiến không thể xác định C đang phát biểu đẳng thức nào. Vì D phụ thuộc C, chưa thể chốt giữa B và D mà không sửa đề."
     ]
   },
   {
@@ -1502,9 +1749,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 24,
         "number": 129
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 22,
+        "number": 129
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 22,
+          "number": 129
+        },
+        "letter": "C",
+        "notation": "key",
+        "option": "Có nhưng rất chậm chạp"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -1531,9 +1794,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 27,
         "number": 146
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 25,
+        "number": 146
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 25,
+          "number": 146
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b, c"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -1560,9 +1839,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 28,
         "number": 153
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 26,
+        "number": 153
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 26,
+          "number": 153
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b và c"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -1589,9 +1884,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 28,
         "number": 154
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 26,
+        "number": 154
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 26,
+          "number": 154
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -1617,6 +1928,11 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 32,
         "number": 176
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 30,
+        "number": 176
       }
     ],
     "sourceAnswers": [
@@ -1628,6 +1944,16 @@
         },
         "letter": "D",
         "notation": "underlined"
+      },
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 30,
+          "number": 176
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả b và c"
       }
     ],
     "answer": null,
@@ -1656,6 +1982,11 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 34,
         "number": 184
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 31,
+        "number": 184
       }
     ],
     "sourceAnswers": [
@@ -1667,6 +1998,16 @@
         },
         "letter": "D",
         "notation": "underlined"
+      },
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 31,
+          "number": 184
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b và c"
       }
     ],
     "answer": null,
@@ -1695,9 +2036,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 38,
         "number": 202
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 34,
+        "number": 202
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 34,
+          "number": 202
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Lớn hơn thời gian lao động cần thiết"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -1723,9 +2080,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 41,
         "number": 217
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 37,
+        "number": 217
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 37,
+          "number": 217
+        },
+        "letter": "B",
+        "notation": "key",
+        "option": "ODA"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -1751,9 +2124,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 41,
         "number": 219
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 37,
+        "number": 219
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 37,
+          "number": 219
+        },
+        "letter": "C",
+        "notation": "key",
+        "option": "Là hiệu số giữa tổng doanh thu trừ đi tổng chi phí"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -1779,9 +2168,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 41,
         "number": 221
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 38,
+        "number": 221
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 38,
+          "number": 221
+        },
+        "letter": "B",
+        "notation": "key",
+        "option": "Lợi nhuận và giá trị thặng dư luôn luôn bằng nhau"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -1807,9 +2212,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 42,
         "number": 223
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 38,
+        "number": 223
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 38,
+          "number": 223
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Chi phí tư bản (c) và (v)"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -1835,9 +2256,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 42,
         "number": 225
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 38,
+        "number": 225
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 38,
+          "number": 225
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b, c đều đúng."
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -1864,9 +2301,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 44,
         "number": 237
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 40,
+        "number": 237
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 40,
+          "number": 237
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b và c"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -1892,9 +2345,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 45,
         "number": 239
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 41,
+        "number": 239
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 41,
+          "number": 239
+        },
+        "letter": "B",
+        "notation": "key",
+        "option": "Lợi nhuận"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -1921,9 +2390,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 45,
         "number": 241
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 41,
+        "number": 241
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 41,
+          "number": 241
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b và c"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -1949,9 +2434,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 45,
         "number": 243
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 41,
+        "number": 243
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 41,
+          "number": 243
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Quá trình bần cùng hoá giai cấp vô sản."
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -1977,9 +2478,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 46,
         "number": 250
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 42,
+        "number": 250
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 42,
+          "number": 250
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b và c"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2005,6 +2522,11 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 48,
         "number": 257
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 44,
+        "number": 257
       }
     ],
     "sourceAnswers": [
@@ -2016,6 +2538,16 @@
         },
         "letter": "C",
         "notation": "underlined"
+      },
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 44,
+          "number": 257
+        },
+        "letter": "C",
+        "notation": "key",
+        "option": "V không tăng"
       }
     ],
     "answer": null,
@@ -2044,9 +2576,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 51,
         "number": 275
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 47,
+        "number": 275
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 47,
+          "number": 275
+        },
+        "letter": "A",
+        "notation": "key",
+        "option": "1825"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2073,9 +2621,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 51,
         "number": 277
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 47,
+        "number": 277
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 47,
+          "number": 277
+        },
+        "letter": "A",
+        "notation": "key",
+        "option": "Không có tính chu kỳ đều đặn và thường kéo dài hơn"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2102,9 +2666,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 51,
         "number": 278
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 47,
+        "number": 278
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 47,
+          "number": 278
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b và c"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2130,9 +2710,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 52,
         "number": 282
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 48,
+        "number": 282
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 48,
+          "number": 282
+        },
+        "letter": "C",
+        "notation": "key",
+        "option": "Tạo ra giá trị hàng hoá"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2142,34 +2738,6 @@
     },
     "reviewReasons": [
       "Chi phí lao động xã hội được biểu hiện trong toàn bộ giá trị hàng hóa. Sản phẩm cần thiết, sản phẩm thặng dư và giá trị thặng dư cũng là những phần của kết quả sản xuất. Đề không ghi hỏi kết quả “toàn bộ” nên nhiều mệnh đề có thể đúng."
-    ]
-  },
-  {
-    "id": "s689-287",
-    "text": "Giá cả sản xuất được xác định theo công thức nào?",
-    "options": [
-      "c + v + m",
-      "c + v",
-      "k + p",
-      "k + p"
-    ],
-    "chapter": 3,
-    "sources": [
-      {
-        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
-        "page": 53,
-        "number": 287
-      }
-    ],
-    "sourceAnswers": [],
-    "answer": null,
-    "answerOrigin": null,
-    "explanation": null,
-    "verification": {
-      "reference": "Giáo trình 2021, tr. 115"
-    },
-    "reviewReasons": [
-      "Giá cả sản xuất bằng chi phí sản xuất cộng lợi nhuận bình quân, tức k + p̄. Bản PDF in C và D cùng là k + p. Không thể gán duy nhất một chữ cái mà vẫn giữ nguyên phương án."
     ]
   },
   {
@@ -2187,9 +2755,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 53,
         "number": 292
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 49,
+        "number": 292
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 49,
+          "number": 292
+        },
+        "letter": "A",
+        "notation": "key",
+        "option": "Tư bản tiền tệ"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2215,9 +2799,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 54,
         "number": 297
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 50,
+        "number": 297
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 50,
+          "number": 297
+        },
+        "letter": "B",
+        "notation": "key",
+        "option": "Tỷ suất lợi nhuận bình quân"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2244,9 +2844,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 55,
         "number": 301
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 51,
+        "number": 301
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 51,
+          "number": 301
+        },
+        "letter": "C",
+        "notation": "key",
+        "option": "Công trái"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2272,9 +2888,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 55,
         "number": 302
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 51,
+        "number": 302
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 51,
+          "number": 302
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b, c"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2301,9 +2933,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 57,
         "number": 316
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 53,
+        "number": 316
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 53,
+          "number": 316
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b, c"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2330,9 +2978,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 57,
         "number": 318
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 54,
+        "number": 318
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 54,
+          "number": 318
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a và c"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2359,9 +3023,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 57,
         "number": 320
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 54,
+        "number": 320
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 54,
+          "number": 320
+        },
+        "letter": "B",
+        "notation": "key",
+        "option": "Tư bản ngân hàng là tư bản tiềm thế"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2388,9 +3068,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 58,
         "number": 321
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 54,
+        "number": 321
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 54,
+          "number": 321
+        },
+        "letter": "C",
+        "notation": "key",
+        "option": "Cấu tạo hữu cơ của tư bản"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2417,9 +3113,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 60,
         "number": 335
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 56,
+        "number": 335
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 56,
+          "number": 335
+        },
+        "letter": "A",
+        "notation": "key",
+        "option": "Độ màu mỡ của đất"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2446,9 +3158,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 62,
         "number": 347
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 58,
+        "number": 347
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 58,
+          "number": 347
+        },
+        "letter": "C",
+        "notation": "key",
+        "option": "Của CNTB tự do cạnh tranh"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2475,9 +3203,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 63,
         "number": 352
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 59,
+        "number": 352
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 59,
+          "number": 352
+        },
+        "letter": "C",
+        "notation": "key",
+        "option": "Cuối thế kỷ 18 - thế kỷ 19"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2504,9 +3248,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 64,
         "number": 362
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 61,
+        "number": 362
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 61,
+          "number": 362
+        },
+        "letter": "A",
+        "notation": "key",
+        "option": "Anh - Nga - Pháp - Mỹ"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2532,9 +3292,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 65,
         "number": 364
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 61,
+        "number": 364
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 61,
+          "number": 364
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Độc chiếm nguồn nguyên liệu, sức lao động..."
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2560,9 +3336,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 65,
         "number": 369
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 62,
+        "number": 369
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 62,
+          "number": 369
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2571,35 +3363,6 @@
     },
     "reviewReasons": [
       "Giá bán độc quyền cao và giá mua độc quyền thấp đều được sử dụng. B và C cùng phù hợp, còn D ghép A với B và bỏ C."
-    ]
-  },
-  {
-    "id": "s689-372",
-    "text": "Trong thời kỳ CNTB độc quyền quan hệ giá trị và giá cả hàng hoá sẽ thế nào nếu xét toàn bộ hệ thống kinh tế TBCN?",
-    "options": [
-      "Tổng giá cả > tổng giá trị",
-      "Tổng giá cả < tổng giá trị",
-      "Tổng giá cả = tổng giá trị",
-      "Tổng giá cả ( tổng giá trị"
-    ],
-    "chapter": 2,
-    "sources": [
-      {
-        "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
-        "page": 66,
-        "number": 372
-      }
-    ],
-    "sourceAnswers": [],
-    "answer": null,
-    "answerOrigin": null,
-    "explanation": null,
-    "verification": {
-      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 4: Giá cả độc quyền; bản PDF 689 câu",
-      "previousInference": "C"
-    },
-    "reviewReasons": [
-      "Giá cả độc quyền có thể phân phối lại giá trị trong khung lý luận. Phương án D bị mất ký hiệu so sánh, nên không thể kiểm tra có trùng với C hoặc làm thay đổi lựa chọn theo bản gốc."
     ]
   },
   {
@@ -2617,9 +3380,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 68,
         "number": 384
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 64,
+        "number": 384
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 64,
+          "number": 384
+        },
+        "letter": "C",
+        "notation": "key",
+        "option": "Mâu thuẫn trên ngày càng sâu sắc hơn"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2646,9 +3425,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 68,
         "number": 385
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 65,
+        "number": 385
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 65,
+          "number": 385
+        },
+        "letter": "B",
+        "notation": "key",
+        "option": "Làm cho mâu thuẫn trên sâu sắc hơn"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2674,9 +3469,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 68,
         "number": 388
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 65,
+        "number": 388
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 65,
+          "number": 388
+        },
+        "letter": "B",
+        "notation": "key",
+        "option": "Nhà nước phụ thuộc vào tổ chức độc quyền"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2702,9 +3513,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 69,
         "number": 389
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 65,
+        "number": 389
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 65,
+          "number": 389
+        },
+        "letter": "A",
+        "notation": "key",
+        "option": "Một quan hệ kinh tế, chính trị, xã hội"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2730,9 +3557,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 69,
         "number": 390
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 65,
+        "number": 390
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 65,
+          "number": 390
+        },
+        "letter": "A",
+        "notation": "key",
+        "option": "Phong kiến"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2758,9 +3601,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 69,
         "number": 391
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 66,
+        "number": 391
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 66,
+          "number": 391
+        },
+        "letter": "B",
+        "notation": "key",
+        "option": "Sở hữu nhà nước và sở hữu độc quyền tư nhân"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2787,9 +3646,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 70,
         "number": 397
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 67,
+        "number": 397
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 67,
+          "number": 397
+        },
+        "letter": "C",
+        "notation": "key",
+        "option": "Tỷ suất lợi nhuận bình quân"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2815,9 +3690,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 70,
         "number": 398
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 67,
+        "number": 398
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 67,
+          "number": 398
+        },
+        "letter": "B",
+        "notation": "key",
+        "option": "Bằng tỷ suất lợi nhuận bình quân (z′ = p′)"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2843,9 +3734,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 70,
         "number": 400
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 67,
+        "number": 400
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 67,
+          "number": 400
+        },
+        "letter": "C",
+        "notation": "key",
+        "option": "Giá cả sản xuất"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2871,9 +3778,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 71,
         "number": 402
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 67,
+        "number": 402
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 67,
+          "number": 402
+        },
+        "letter": "C",
+        "notation": "key",
+        "option": "Cổ phiếu là đầu tư trực tiếp còn trái phiếu là đầu tư gián tiếp"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2899,9 +3822,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 72,
         "number": 408
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 68,
+        "number": 408
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 68,
+          "number": 408
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Mua hàng hoá hoặc vàng cất giữ"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2927,9 +3866,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 72,
         "number": 410
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 69,
+        "number": 410
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 69,
+          "number": 410
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b và c"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2956,9 +3911,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 72,
         "number": 412
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 69,
+        "number": 412
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 69,
+          "number": 412
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b và c"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -2985,9 +3956,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 73,
         "number": 414
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 69,
+        "number": 414
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 69,
+          "number": 414
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Năng suất lao động"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -3014,9 +4001,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 75,
         "number": 427
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 72,
+        "number": 427
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 72,
+          "number": 427
+        },
+        "letter": "C",
+        "notation": "key",
+        "option": "Đầu tư trực tiếp kết hợp đầu tư gián tiếp."
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -3043,9 +4046,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 76,
         "number": 430
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 72,
+        "number": 430
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 72,
+          "number": 430
+        },
+        "letter": "B",
+        "notation": "key",
+        "option": "Xuất hiện CNTB độc quyền"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -3072,9 +4091,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 76,
         "number": 433
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 73,
+        "number": 433
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 73,
+          "number": 433
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Tuổi thọ trung bình, thành tựu giáo dục, GDP/người."
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -3100,9 +4135,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 77,
         "number": 437
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 73,
+        "number": 437
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 73,
+          "number": 437
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b, c"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -3128,6 +4179,11 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 78,
         "number": 442
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 74,
+        "number": 442
       }
     ],
     "sourceAnswers": [
@@ -3139,6 +4195,16 @@
         },
         "letter": "A",
         "notation": "underlined"
+      },
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 74,
+          "number": 442
+        },
+        "letter": "C",
+        "notation": "key",
+        "option": "Lịch sử phát triển của lực lượng sản xuất"
       }
     ],
     "answer": null,
@@ -3166,6 +4232,11 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 84,
         "number": 472
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 79,
+        "number": 472
       }
     ],
     "sourceAnswers": [
@@ -3177,6 +4248,16 @@
         },
         "letter": "B",
         "notation": "underlined"
+      },
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 79,
+          "number": 472
+        },
+        "letter": "B",
+        "notation": "key",
+        "option": "Giá cả = giá trị mới do sức lao động tạo ra"
       }
     ],
     "answer": null,
@@ -3204,9 +4285,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 85,
         "number": 477
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 80,
+        "number": 477
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 80,
+          "number": 477
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b và c đều đúng"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -3233,6 +4330,11 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 87,
         "number": 489
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 82,
+        "number": 489
       }
     ],
     "sourceAnswers": [
@@ -3244,6 +4346,16 @@
         },
         "letter": "A",
         "notation": "underlined"
+      },
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 82,
+          "number": 489
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b, c"
       }
     ],
     "answer": null,
@@ -3271,9 +4383,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 88,
         "number": 493
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 83,
+        "number": 493
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 83,
+          "number": 493
+        },
+        "letter": "C",
+        "notation": "key",
+        "option": "V.I.Lênin"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -3299,9 +4427,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 89,
         "number": 500
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 84,
+        "number": 500
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 84,
+          "number": 500
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b và c"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -3328,9 +4472,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 89,
         "number": 501
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 84,
+        "number": 501
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 84,
+          "number": 501
+        },
+        "letter": "C",
+        "notation": "key",
+        "option": "Từ 1917 - 1936"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -3356,9 +4516,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 90,
         "number": 503
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 84,
+        "number": 503
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 84,
+          "number": 503
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b và c"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -3384,9 +4560,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 90,
         "number": 505
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 85,
+        "number": 505
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 85,
+          "number": 505
+        },
+        "letter": "A",
+        "notation": "key",
+        "option": "Năm 1930 trong cương lĩnh do đồng chí Trần Phú soạn thảo"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -3411,9 +4603,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 90,
         "number": 507
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 85,
+        "number": 507
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 85,
+          "number": 507
+        },
+        "letter": "B",
+        "notation": "key",
+        "option": "Sau khi miền Bắc được giải phóng (1954)"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -3439,9 +4647,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 92,
         "number": 514
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 86,
+        "number": 514
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 86,
+          "number": 514
+        },
+        "letter": "B",
+        "notation": "key",
+        "option": "Đại hội VII"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -3467,9 +4691,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 92,
         "number": 517
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 87,
+        "number": 517
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 87,
+          "number": 517
+        },
+        "letter": "C",
+        "notation": "key",
+        "option": "Là quan hệ giữa người với người trong việc chiếm hữu của cải."
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -3496,9 +4736,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 94,
         "number": 526
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 88,
+        "number": 526
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 88,
+          "number": 526
+        },
+        "letter": "C",
+        "notation": "key",
+        "option": "Chủ đạo trong cơ cấu sở hữu ở nước ta"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -3524,9 +4780,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 94,
         "number": 527
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 88,
+        "number": 527
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 88,
+          "number": 527
+        },
+        "letter": "A",
+        "notation": "key",
+        "option": "Đối với lĩnh vực kết cấu hạ tầng, tài nguyên, các tài sản quốc gia"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -3552,9 +4824,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 95,
         "number": 530
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 89,
+        "number": 530
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 89,
+          "number": 530
+        },
+        "letter": "B",
+        "notation": "key",
+        "option": "Là hình thức, là phương tiện để phát triển LLSX, nâng cao đời sống nhân dân"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -3581,9 +4869,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 97,
         "number": 542
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 91,
+        "number": 542
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 91,
+          "number": 542
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b, c"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -3610,9 +4914,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 98,
         "number": 547
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 92,
+        "number": 547
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 92,
+          "number": 547
+        },
+        "letter": "B",
+        "notation": "key",
+        "option": "Kinh tế tiểu chủ có sử dụng lao động làm thuê nhưng không đáng kể"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -3638,9 +4958,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 98,
         "number": 548
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 92,
+        "number": 548
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 92,
+          "number": 548
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Sử dụng lao động làm thuê"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -3667,9 +5003,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 98,
         "number": 549
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 92,
+        "number": 549
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 92,
+          "number": 549
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b, c"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -3695,9 +5047,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 99,
         "number": 551
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 92,
+        "number": 551
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 92,
+          "number": 551
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Các DN có 100% vốn nước ngoài."
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -3723,6 +5091,11 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 99,
         "number": 554
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 93,
+        "number": 554
       }
     ],
     "sourceAnswers": [
@@ -3734,6 +5107,16 @@
         },
         "letter": "D",
         "notation": "underlined"
+      },
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 93,
+          "number": 554
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b, c"
       }
     ],
     "answer": null,
@@ -3761,9 +5144,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 99,
         "number": 556
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 93,
+        "number": 556
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 93,
+          "number": 556
+        },
+        "letter": "A",
+        "notation": "key",
+        "option": "CNH là tất yếu đối với mọi nước lạc hậu"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -3789,9 +5188,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 101,
         "number": 564
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 94,
+        "number": 564
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 94,
+          "number": 564
+        },
+        "letter": "C",
+        "notation": "key",
+        "option": "Kinh tế cá thể, tiểu chủ"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -3818,9 +5233,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 101,
         "number": 567
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 95,
+        "number": 567
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 95,
+          "number": 567
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b, c"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -3846,6 +5277,11 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 102,
         "number": 570
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 95,
+        "number": 570
       }
     ],
     "sourceAnswers": [
@@ -3857,6 +5293,16 @@
         },
         "letter": "C",
         "notation": "underlined"
+      },
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 95,
+          "number": 570
+        },
+        "letter": "C",
+        "notation": "key",
+        "option": "Vai trò chủ đạo của kinh tế nhà nước"
       }
     ],
     "answer": null,
@@ -3885,9 +5331,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 108,
         "number": 600
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 101,
+        "number": 600
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 101,
+          "number": 600
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b, c"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -3914,9 +5376,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 108,
         "number": 603
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 101,
+        "number": 603
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 101,
+          "number": 603
+        },
+        "letter": "C",
+        "notation": "key",
+        "option": "Các khoản thu từ thuế"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -3943,9 +5421,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 109,
         "number": 607
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 102,
+        "number": 607
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 102,
+          "number": 607
+        },
+        "letter": "A",
+        "notation": "key",
+        "option": "Cơ quan nhà nước"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -3972,9 +5466,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 109,
         "number": 608
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 102,
+        "number": 608
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 102,
+          "number": 608
+        },
+        "letter": "B",
+        "notation": "key",
+        "option": "Các hoạt động kinh tế có liên quan đến các quan hệ phân phối tài chính"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -4001,9 +5511,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 109,
         "number": 609
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 102,
+        "number": 609
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 102,
+          "number": 609
+        },
+        "letter": "A",
+        "notation": "key",
+        "option": "Ngân sách nhà nước"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -4030,9 +5556,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 110,
         "number": 612
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 103,
+        "number": 612
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 103,
+          "number": 612
+        },
+        "letter": "A",
+        "notation": "key",
+        "option": "Chủ yếu từ ngân sách nhà nước và các nguồn thu khác"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -4058,9 +5600,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 110,
         "number": 616
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 103,
+        "number": 616
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 103,
+          "number": 616
+        },
+        "letter": "C",
+        "notation": "key",
+        "option": "Quan hệ giữa chủ thể sở hữu và chủ thể sử dụng vốn nhàn rỗi theo nguyên tắc hoàn trả có kỳ hạn gốc và lãi."
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -4087,9 +5645,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 111,
         "number": 619
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 104,
+        "number": 619
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 104,
+          "number": 619
+        },
+        "letter": "B",
+        "notation": "key",
+        "option": "Thời hạn dài, lãi suất thấp"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -4115,9 +5689,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 111,
         "number": 621
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 104,
+        "number": 621
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 104,
+          "number": 621
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b, c"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -4133,28 +5723,59 @@
     "id": "s689-623",
     "text": "Tỷ suất lợi tức biến động thế nào?",
     "options": [
-      "0 < tỷ suất lợi tức ( Tỷ suất lợi nhuận bình quân",
+      "0 < tỷ suất lợi tức ≤ Tỷ suất lợi nhuận bình quân",
       "0 < tỷ suất lợi tức < Tỷ suất lợi nhuận bình quân",
-      "0 ( tỷ suất lợi tức < Tỷ suất lợi nhuận bình quân",
-      "0 ( tỷ suất lợi tức ( Tỷ suất lợi nhuận bình quân"
+      "0 ≤ tỷ suất lợi tức < Tỷ suất lợi nhuận bình quân",
+      "0 ≤ tỷ suất lợi tức ≤ Tỷ suất lợi nhuận bình quân"
     ],
-    "chapter": 2,
+    "chapter": 3,
     "sources": [
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 104,
+        "number": 623
+      },
       {
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 112,
         "number": 623
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 112,
+        "number": 670
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 104,
+          "number": 623
+        },
+        "letter": "A",
+        "notation": "key",
+        "option": "0 < tỷ suất lợi tức ≤ Tỷ suất lợi nhuận bình quân"
+      },
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 112,
+          "number": 670
+        },
+        "letter": "A",
+        "notation": "key",
+        "option": "0 < tỷ suất lợi tức <= tỷ suất lợi nhuận bình quân."
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
     "verification": {
-      "reference": "Giáo trình 2021, tr. 117–118"
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 3, mục III.2, tr. 117–118; C. Mác, Tư bản, quyển III, chương 22"
     },
     "reviewReasons": [
-      "Công thức lý luận thường đặt tỷ suất lợi tức dương và thấp hơn tỷ suất lợi nhuận bình quân. B thể hiện được khoảng này, nhưng bản PDF in dấu “(” ở A, C và D nên không thể xác minh các bất đẳng thức cạnh tranh. Giữ riêng câu đến khi có bản đủ ký hiệu."
+      "Bản mới hiển thị đủ dấu bất đẳng thức. Nếu bên đi vay giữ được một phần lợi nhuận bình quân và lãi dương thì z′ nhỏ hơn p̄′. Nếu xét cận trên lý thuyết, lợi tức có thể bằng toàn bộ lợi nhuận. Đề không nói đang xét trường hợp thông thường hay cận trên, nên A và B phụ thuộc giả thiết."
     ]
   },
   {
@@ -4172,9 +5793,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 112,
         "number": 625
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 105,
+        "number": 625
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 105,
+          "number": 625
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a và b"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -4201,9 +5838,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 113,
         "number": 632
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 106,
+        "number": 632
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 106,
+          "number": 632
+        },
+        "letter": "A",
+        "notation": "key",
+        "option": "Lợi ích nhà nước, lợi ích tập thể, lợi ích cá nhân"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -4230,9 +5883,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 113,
         "number": 633
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 106,
+        "number": 633
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 106,
+          "number": 633
+        },
+        "letter": "A",
+        "notation": "key",
+        "option": "Lợi ích tập thể, lợi ích xã hội, lợi ích cá nhân."
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -4258,9 +5927,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 113,
         "number": 634
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 106,
+        "number": 634
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 106,
+          "number": 634
+        },
+        "letter": "B",
+        "notation": "key",
+        "option": "Lợi ích chủ doanh nghiệp, lợi ích xã hội, lợi ích cá nhân"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -4286,9 +5971,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 113,
         "number": 635
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 106,
+        "number": 635
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 106,
+          "number": 635
+        },
+        "letter": "C",
+        "notation": "key",
+        "option": "Lợi ích cá nhân, lợi ích xã hội."
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -4315,9 +6016,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 114,
         "number": 636
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 107,
+        "number": 636
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 107,
+          "number": 636
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Lợi ích chủ doanh nghiệp, lợi ích cá nhân, lợi ích xã hội"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -4344,9 +6061,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 114,
         "number": 640
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 107,
+        "number": 640
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 107,
+          "number": 640
+        },
+        "letter": "A",
+        "notation": "key",
+        "option": "Phương thức sản xuất"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -4373,9 +6106,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 115,
         "number": 645
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 108,
+        "number": 645
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 108,
+          "number": 645
+        },
+        "letter": "C",
+        "notation": "key",
+        "option": "Theo lao động"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -4402,9 +6151,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 115,
         "number": 647
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 108,
+        "number": 647
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 108,
+          "number": 647
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b, c"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -4431,9 +6196,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 116,
         "number": 652
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 109,
+        "number": 652
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 109,
+          "number": 652
+        },
+        "letter": "B",
+        "notation": "key",
+        "option": "Kinh tế quốc doanh và tập thể"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -4460,9 +6241,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 117,
         "number": 654
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 110,
+        "number": 654
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 110,
+          "number": 654
+        },
+        "letter": "C",
+        "notation": "key",
+        "option": "Nội lực là chính, ngoại lực là rất quan trọng trong thời kỳ đầu."
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -4489,9 +6286,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 117,
         "number": 656
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 110,
+        "number": 656
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 110,
+          "number": 656
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Cả a, b, c"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -4517,9 +6330,25 @@
         "file": "689-Câu hỏi trắc nghiệm Kinh tế Chính trị Mác - Lênin - Studocu.pdf",
         "page": 117,
         "number": 659
+      },
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 110,
+        "number": 659
       }
     ],
-    "sourceAnswers": [],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 110,
+          "number": 659
+        },
+        "letter": "D",
+        "notation": "key",
+        "option": "Tên gọi của đầu tư nước ngoài trong những điều kiện khác nhau"
+      }
+    ],
     "answer": null,
     "answerOrigin": null,
     "explanation": null,
@@ -4727,6 +6556,84 @@
     },
     "reviewReasons": [
       "Giáo trình xác định hai điều kiện kinh tế thay vì một mốc xuất hiện chung cho mọi xã hội. Trao đổi ban đầu và sản xuất thường xuyên để bán cũng không nhất thiết xuất hiện cùng lúc. Không đủ căn cứ chọn một giai đoạn tuyệt đối."
+    ]
+  },
+  {
+    "id": "s700-688",
+    "text": "Tăng trưởng kinh tế và phát triển kinh tế khác nhau ở:",
+    "options": [
+      "Tăng trưởng kinh tế là sự tăng lên về lượng còn phát triển kinh tế là sự biến đổi cả về lượng và về chất của nền kinh tế",
+      "Tăng trưởng kinh tế là tăng số lượng sản phẩm còn phát triển kinh tế là tăng chất lượng sản phẩm",
+      "Tăng trưởng kinh tế là tăng quy mô sản lượng của nền kinh tế còn phát triển kinh tế là sự phát triển toàn diện kinh tế - xã hội.",
+      "Cả a, b và c"
+    ],
+    "sources": [
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 115,
+        "number": 688
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 115,
+          "number": 688
+        },
+        "letter": "C",
+        "notation": "key",
+        "option": "Tăng trưởng kinh tế là tăng quy mô sản lượng của nền kinh tế còn phát triển kinh tế là sự phát triển toàn diện kinh tế - xã hội."
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 6, mục I.2, Công nghiệp hóa, chuyển dịch cơ cấu và phát triển"
+    },
+    "chapter": 1,
+    "reviewReasons": [
+      "C định nghĩa tăng trưởng bằng quy mô sản lượng và nói đến phát triển toàn diện. A cũng phân biệt tăng về lượng với biến đổi cả lượng và chất. B thu hẹp phát triển thành chất lượng sản phẩm, còn đề không có tiêu chí để chọn giữa A và C."
+    ]
+  },
+  {
+    "id": "s700-692",
+    "text": "Hình thức xuất khẩu tư bản chủ yếu hiện nay là:",
+    "options": [
+      "Đầu tư trực tiếp",
+      "Đầu tư gián tiếp",
+      "Đầu tư trực tiếp kết hợp đầu tư gián tiếp",
+      "Viện trợ không hoàn lại."
+    ],
+    "sources": [
+      {
+        "file": "700-câu-KTCT.pdf",
+        "page": 116,
+        "number": 692
+      }
+    ],
+    "sourceAnswers": [
+      {
+        "source": {
+          "file": "700-câu-KTCT.pdf",
+          "page": 116,
+          "number": 692
+        },
+        "letter": "C",
+        "notation": "key",
+        "option": "Đầu tư trực tiếp kết hợp đầu tư gián tiếp"
+      }
+    ],
+    "answer": null,
+    "answerOrigin": null,
+    "explanation": null,
+    "verification": {
+      "reference": "Giáo trình Kinh tế chính trị Mác – Lênin (2021), Chương 4, mục II, Xuất khẩu tư bản; Chương 4, mục III, Biểu hiện mới của độc quyền"
+    },
+    "chapter": 4,
+    "reviewReasons": [
+      "Giáo trình phân biệt xuất khẩu tư bản trực tiếp và gián tiếp, với cơ cấu thay đổi theo giai đoạn. Từ “hiện nay” không kèm thời kỳ, địa bàn hay chỉ tiêu. Có cả hai hình thức cũng không đồng nghĩa mọi giao dịch phải kết hợp cả hai."
     ]
   }
 ]

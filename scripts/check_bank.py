@@ -38,6 +38,9 @@ decisions = [
 by_id = {q['id']: q for q in all_items}
 option_feedback = read(DATA / 'option-feedback.json')
 official_ids = {q['id'] for q in official}
+if added:
+    missing_feedback = official_ids - option_feedback.keys()
+    assert not missing_feedback, sorted(missing_feedback)
 for ident, explanations in option_feedback.items():
     if not added and ident not in by_id:
         continue

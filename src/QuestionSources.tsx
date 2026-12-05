@@ -1,9 +1,8 @@
-import type { Question, Source } from './quiz'
+import { questionSourceId, type Question, type Source } from './quiz'
 
 export function sourceCode(source: Source) {
-  if (source.file.startsWith('700-')) return `700-${source.number}`
-  if (source.chapter) return `840-${source.chapter}-${source.number}`
-  return `689-${source.number}`
+  const id = questionSourceId(source)
+  return id === '840' ? `${id}-${source.chapter}-${source.number}` : `${id}-${source.number}`
 }
 
 export function QuestionSources({ question }: { question: Pick<Question, 'sources' | 'sourceAnswers'> }) {

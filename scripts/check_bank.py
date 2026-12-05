@@ -45,15 +45,6 @@ if added:
     assert len(focus_ids) == len(set(focus_ids))
     assert set(focus_ids) <= official_ids
     assert {by_id[ident]['chapter'] for ident in focus_ids} == set(range(1, 7))
-    practice_chapters = read(DATA / 'chapter-practice.json')
-    assert len(practice_chapters) == 6
-    practice_ids = set()
-    for chapter, ids in enumerate(practice_chapters, start=1):
-        assert ids and len(ids) == len(set(ids)), chapter
-        assert set(ids) <= official_ids, chapter
-        assert all(by_id[ident]['chapter'] == chapter for ident in ids), chapter
-        practice_ids.update(ids)
-    assert set(focus_ids) <= practice_ids
 for ident, explanations in option_feedback.items():
     if not added and ident not in by_id:
         continue

@@ -1,8 +1,8 @@
 import { useRef, useState, type ReactNode } from 'react'
 import { createRoot } from 'react-dom/client'
 import {
-  byId, chapterPracticeIds, chapters, choose, dataStatus, focusQuestionIds, fresh, letters, outcome, persist, questions,
-  restore, shuffle, submit, totals, type Attempt, type Kind, type Mode, type Question, type State,
+  byId, chapterSources, chapters, choose, dataStatus, focusQuestionIds, fresh, letters, outcome, persist, questions,
+  restore, shuffle, submit, totals, type Attempt, type Kind, type Mode, type Question, type SourceId, type State,
 } from './quiz'
 import { OptionFeedback } from './OptionFeedback'
 import { QuestionSources } from './QuestionSources'
@@ -49,10 +49,12 @@ function App() {
   const filteredWrong = wrongEntries.filter(([id, entry]) =>
     (!wrongChapter || byId.get(id)!.chapter === wrongChapter) &&
     (mastery === 'all' || entry.mastered === (mastery === 'mastered')))
+  const chapterSource = chapterSources.find(source => source.size && source.id === state.chapterSource) ?? chapterSources[0]
+  const chapterIds = chapterSource.chapters[chapter - 1] ?? []
   const focusIds = focusByChapter[chapter - 1] ?? focusQuestionIds
   const focusAllChapters = active?.kind === 'focus' && active.title === focusTitle
   const setupDetails = {
-    chapter: { title: `Chương ${chapter}`, size: chapterPracticeIds[chapter - 1]?.length ?? 0 },
+    chapter: { title: `Chương ${chapter}`, size: chapterIds.length },
     focus: { title: focusTitle, size: focusIds.length },
     mixed: { title: 'Thi thử tổng hợp', size: questions.length },
     wrong: { title: 'Ôn tập câu sai', size: filteredWrong.length },
@@ -98,7 +100,8 @@ function App() {
         ids = focusIds
         break
       case 'chapter':
-        ids = chapterPracticeIds[chapter - 1]
+        title = `${title} · ${chapterSource.label}`
+        ids = chapterIds
         break
       case 'mixed':
         title = 'Đề tổng hợp'
@@ -136,6 +139,14 @@ function App() {
     const wrong = { ...stateRef.current.wrong }
     delete wrong[id]
     update({ ...stateRef.current, wrong })
+  }
+
+  function sourcePicker() {
+    return <label className="field">Nguồn đề
+      <select value={chapterSource.id} onChange={e => update({ ...stateRef.current, chapterSource: e.target.value as SourceId })}>
+        {chapterSources.map(source => <option key={source.id} value={source.id} disabled={!source.size}>{source.label}</option>)}
+      </select>
+    </label>
   }
 
   function options(q: Question, selected: number | undefined, reveal: boolean, locked: boolean, onChoose?: (index: number) => void) {
@@ -176,10 +187,10 @@ function App() {
       </section>
       {active && <section className="resume panel"><div><strong>{active.submitted ? 'Bài vừa hoàn thành' : 'Bài đang làm'} · {active.title}</strong><p>{Object.keys(active.answers).length}/{active.ids.length} câu đã trả lời · {modeNames[active.mode]}</p></div><button className="primary" onClick={() => { setFilter('all'); go(active.submitted ? 'results' : 'quiz') }}>{active.submitted ? 'Xem kết quả' : 'Tiếp tục làm bài'}</button></section>}
       <section className="home-section">
-        <div className="section-heading"><h2>Luyện tập theo chương</h2></div>
+        <div className="section-heading"><h2>Luyện tập theo chương</h2>{sourcePicker()}</div>
         <div className="chapter-grid">{chapters.map((title, index) => <button className="chapter-card" key={title} onClick={() => setup('chapter', index + 1)}>
           <span className="card-kicker">Chương {index + 1}</span>
-          <strong>{title}</strong><span className="card-count">{count.format(chapterPracticeIds[index].length)} câu đã chọn lọc</span>
+          <strong>{title}</strong><span className="card-count">{count.format(chapterSource.chapters[index].length)} câu hỏi</span>
         </button>)}</div>
       </section>
       <section className="home-section"><div className="section-heading"><h2>Ôn tập tổng hợp</h2></div>
@@ -196,7 +207,7 @@ function App() {
     content = <>
       <button className="quiet back" onClick={() => go('home')}>Trang chủ</button>
       <h1>{setupDetails.title}</h1>
-      {kind === 'chapter' && <p className="subtitle">{chapters[chapter - 1]}</p>}
+      {kind === 'chapter' && <><p className="subtitle">{chapters[chapter - 1]}</p>{sourcePicker()}</>}
       {kind === 'focus' && <p className="subtitle">{focusQuestionIds.length} câu đại diện cho kiến thức và dạng bài chính của 6 chương.</p>}
       {kind === 'wrong' && <div className="panel setup-panel">
         <h2>{wrongEntries.length} câu từng trả lời sai</h2>

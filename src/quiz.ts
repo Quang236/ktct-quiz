@@ -1,5 +1,4 @@
 import bank from './data/questions.json'
-import chapterPracticeBank from './data/chapter-practice.json'
 import focusBank from './data/focus-questions.json'
 import status from './data/status.json'
 
@@ -22,8 +21,29 @@ export type Question = {
 export const questions: Question[] = bank as Question[]
 export const dataStatus = status
 export const byId = new Map(questions.map(q => [q.id, q]))
-export const chapterPracticeIds = chapterPracticeBank.map((ids, index) =>
-  ids.filter(id => byId.get(id)?.chapter === index + 1))
+const sourceIds = ['840', '689', '700'] as const
+export type SourceId = typeof sourceIds[number]
+
+export function questionSourceId(source: Source): SourceId {
+  if (source.file.startsWith('700-')) return '700'
+  return source.chapter ? '840' : '689'
+}
+
+export const chapterSources = sourceIds.map(id => {
+  const ordered = questions.flatMap(question => {
+    const numbers = question.sources.filter(source => questionSourceId(source) === id).map(source => source.number)
+    return numbers.length ? [{ question, number: Math.min(...numbers) }] : []
+  }).sort((a, b) => a.number - b.number)
+
+  return {
+    id,
+    label: `PDF ${id} câu`,
+    size: ordered.length,
+    chapters: chapters.map((_, index) => ordered.filter(({ question }) => question.chapter === index + 1)
+      .map(({ question }) => question.id)),
+  }
+})
+
 export const focusQuestionIds = focusBank.filter(id => byId.has(id))
 export const letters = ['A', 'B', 'C', 'D', 'E', 'F']
 export type Mode = 'practice' | 'exam'
@@ -34,7 +54,7 @@ export type Attempt = {
   answers: Record<string, number>; marked: string[]; index: number; submitted: boolean
   removedQuestions?: number
 }
-export type State = { active: Attempt | null; wrong: Record<string, Wrong> }
+export type State = { active: Attempt | null; wrong: Record<string, Wrong>; chapterSource?: SourceId }
 const storageKey = 'ktct-quiz-v1'
 
 export function restore(): State {
@@ -42,18 +62,19 @@ export function restore(): State {
     const saved = JSON.parse(localStorage.getItem(storageKey) ?? 'null') as State | null
     if (!saved || typeof saved.wrong !== 'object' || !saved.wrong) return { active: null, wrong: {} }
     const wrong = Object.fromEntries(Object.entries(saved.wrong).filter(([id]) => byId.has(id)))
+    const retainedState = { wrong, chapterSource: saved.chapterSource }
     const active = saved.active
     if (!active?.ids.length || active.index < 0 || active.index >= active.ids.length) {
-      return { active: null, wrong }
+      return { ...retainedState, active: null }
     }
     const ids = active.ids.filter(id => byId.has(id))
-    if (!ids.length) return { active: null, wrong }
-    if (ids.length === active.ids.length) return { active, wrong }
+    if (!ids.length) return { ...retainedState, active: null }
+    if (ids.length === active.ids.length) return { ...retainedState, active }
 
     const retained = new Set(ids)
     const index = active.ids.slice(0, active.index).filter(id => retained.has(id)).length
     return {
-      wrong,
+      ...retainedState,
       active: {
         ...active,
         ids,
@@ -96,7 +117,7 @@ export function choose(state: State, id: string, answer: number): State {
   if (!active || active.submitted || (active.mode === 'practice' && id in active.answers)) return state
   const wrong = { ...state.wrong }
   if (active.mode === 'practice') record(wrong, id, answer)
-  return { active: { ...active, answers: { ...active.answers, [id]: answer } }, wrong }
+  return { ...state, active: { ...active, answers: { ...active.answers, [id]: answer } }, wrong }
 }
 
 export function submit(state: State): State {
@@ -106,7 +127,7 @@ export function submit(state: State): State {
   if (active.mode === 'exam') {
     for (const [id, answer] of Object.entries(active.answers)) record(wrong, id, answer)
   }
-  return { active: { ...active, submitted: true }, wrong }
+  return { ...state, active: { ...active, submitted: true }, wrong }
 }
 
 export function outcome(id: string, answers: Attempt['answers']) {

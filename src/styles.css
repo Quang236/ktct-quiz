@@ -23,6 +23,7 @@ main.narrow{max-width:850px}
 .hero-kicker,.hero-stats{display:flex;align-items:center;gap:.65rem;color:#bad0ff;font-size:.91rem}
 .hero-stats{gap:1.4rem;flex-wrap:wrap;margin-top:1.45rem}
 .hero-stats strong{color:#fff;margin-right:.18rem}
+.hero-action{margin-top:1.35rem}
 .notice{margin-bottom:18px;background:#fff4dc;border:1px solid #ead5a0;color:#684a16;border-radius:10px;padding:10px 15px;font-size:.93rem}
 .home-section{margin-top:34px}
 .section-heading{margin-bottom:14px}

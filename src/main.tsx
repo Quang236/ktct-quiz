@@ -1,7 +1,7 @@
 import { useRef, useState, type ReactNode } from 'react'
 import { createRoot } from 'react-dom/client'
 import {
-  byId, chapters, choose, dataStatus, fresh, letters, outcome, persist, questions,
+  byId, chapters, choose, dataStatus, focusQuestionIds, fresh, letters, outcome, persist, questions,
   restore, shuffle, submit, totals, type Attempt, type Kind, type Mode, type Question, type State,
 } from './quiz'
 import { OptionFeedback } from './OptionFeedback'
@@ -13,6 +13,8 @@ const modeNames = { practice: 'Luyện tập', exam: 'Thi thử' }
 const count = new Intl.NumberFormat('vi-VN')
 const decimal = new Intl.NumberFormat('vi-VN', { maximumFractionDigits: 2 })
 const chapterQuestions = chapters.map((_, index) => questions.filter(q => q.chapter === index + 1))
+const focusByChapter = chapters.map((_, index) => focusQuestionIds.filter(id => byId.get(id)?.chapter === index + 1))
+const focusTitle = 'Ôn trọng tâm'
 type View = 'home' | 'study' | 'setup' | 'quiz' | 'results'
 type Filter = 'all' | ReturnType<typeof outcome>
 
@@ -48,6 +50,14 @@ function App() {
   const filteredWrong = wrongEntries.filter(([id, entry]) =>
     (!wrongChapter || byId.get(id)!.chapter === wrongChapter) &&
     (mastery === 'all' || entry.mastered === (mastery === 'mastered')))
+  const focusIds = focusByChapter[chapter - 1] ?? focusQuestionIds
+  const focusAllChapters = active?.kind === 'focus' && active.title === focusTitle
+  const setupDetails = {
+    chapter: { title: `Chương ${chapter}`, size: chapterQuestions[chapter - 1]?.length ?? 0 },
+    focus: { title: focusTitle, size: focusIds.length },
+    mixed: { title: 'Thi thử tổng hợp', size: questions.length },
+    wrong: { title: 'Ôn tập câu sai', size: filteredWrong.length },
+  }[kind]
 
   function update(next: State) {
     stateRef.current = next
@@ -81,10 +91,24 @@ function App() {
     } else launch(attempt)
   }
   function start() {
-    const title = kind === 'chapter' ? 'Chương ' + chapter : kind === 'mixed' ? 'Đề tổng hợp' : 'Ôn tập câu sai'
-    const ids = kind === 'chapter' ? chapterQuestions[chapter - 1].map(q => q.id) :
-      kind === 'mixed' ? shuffle(questions).slice(0, 40).map(q => q.id) :
-      [...filteredWrong].sort((a, b) => order === 'frequent' ? b[1].count - a[1].count : 0).map(([id]) => id)
+    let title = setupDetails.title
+    let ids: string[]
+    switch (kind) {
+      case 'focus':
+        if (chapter) title = `${title} · Chương ${chapter}`
+        ids = focusIds
+        break
+      case 'chapter':
+        ids = chapterQuestions[chapter - 1].map(q => q.id)
+        break
+      case 'mixed':
+        title = 'Đề tổng hợp'
+        ids = shuffle(questions).slice(0, 40).map(q => q.id)
+        break
+      case 'wrong':
+        ids = [...filteredWrong].sort((a, b) => order === 'frequent' ? b[1].count - a[1].count : 0).map(([id]) => id)
+        break
+    }
     if (!ids.length || (kind === 'mixed' && ids.length < 40)) return
     requestStart(fresh(order === 'random' && kind !== 'mixed' ? shuffle(ids) : ids, title, kind, mode))
   }
@@ -149,6 +173,7 @@ function App() {
         <h1>Kinh tế chính trị<br />Mác – Lênin</h1>
         <p>Luyện tập theo chương, làm đề tổng hợp và ôn lại những câu bạn từng trả lời sai.</p>
         <div className="hero-stats"><span><strong>6</strong> chương</span><span><strong>{count.format(questions.length)}</strong> câu hỏi</span><span><strong>2</strong> chế độ</span></div>
+        <button className="secondary hero-action" onClick={() => setup('focus', 0)}><Icon name="play" /> {focusTitle} · {focusQuestionIds.length} câu</button>
       </section>
       {active && <section className="resume panel"><div><strong>{active.submitted ? 'Bài vừa hoàn thành' : 'Bài đang làm'} · {active.title}</strong><p>{Object.keys(active.answers).length}/{active.ids.length} câu đã trả lời · {modeNames[active.mode]}</p></div><button className="primary" onClick={() => { setFilter('all'); go(active.submitted ? 'results' : 'quiz') }}>{active.submitted ? 'Xem kết quả' : 'Tiếp tục làm bài'}</button></section>}
       <section className="home-section">
@@ -168,11 +193,12 @@ function App() {
   } else if (view === 'study') {
     content = <StudyBank onBack={() => go('home')} />
   } else if (view === 'setup') {
-    const available = kind === 'mixed' ? questions.length : kind === 'chapter' ? chapterQuestions[chapter - 1].length : filteredWrong.length
+    const available = setupDetails.size
     content = <>
       <button className="quiet back" onClick={() => go('home')}>Trang chủ</button>
-      <h1>{kind === 'chapter' ? 'Chương ' + chapter : kind === 'mixed' ? 'Thi thử tổng hợp' : 'Ôn tập câu sai'}</h1>
+      <h1>{setupDetails.title}</h1>
       {kind === 'chapter' && <p className="subtitle">{chapters[chapter - 1]}</p>}
+      {kind === 'focus' && <p className="subtitle">{focusQuestionIds.length} câu đại diện cho kiến thức và dạng bài chính của 6 chương.</p>}
       {kind === 'wrong' && <div className="panel setup-panel">
         <h2>{wrongEntries.length} câu từng trả lời sai</h2>
         <div className="chapter-filters" aria-label="Lọc theo chương">
@@ -184,6 +210,12 @@ function App() {
       </div>}
       <section className="panel setup-panel"><h2>Chọn chế độ</h2>
         <div className="mode-grid">{(['practice', 'exam'] as const).map(value => <button key={value} className={'mode ' + (mode === value ? 'selected' : '')} aria-pressed={mode === value} onClick={() => setMode(value)}><strong>{modeNames[value]}</strong><span>{value === 'practice' ? 'Hiện đáp án ngay sau mỗi câu' : 'Hiện đáp án sau khi nộp bài'}</span></button>)}</div>
+        {kind === 'focus' && <label className="field">Phạm vi ôn tập
+          <select value={chapter} onChange={e => setChapter(Number(e.target.value))}>
+            <option value={0}>Cả 6 chương · {focusQuestionIds.length} câu</option>
+            {focusByChapter.map((ids, index) => <option key={index} value={index + 1} disabled={!ids.length}>Chương {index + 1} · {ids.length} câu</option>)}
+          </select>
+        </label>}
         {kind !== 'mixed' && <label className="field">Thứ tự câu hỏi
           <select value={order} onChange={e => setOrder(e.target.value)}><option value="ordered">Theo thứ tự</option><option value="random">Xáo trộn ngẫu nhiên</option>{kind === 'wrong' && <option value="frequent">Ưu tiên số lần sai nhiều nhất</option>}</select>
         </label>}
@@ -201,7 +233,7 @@ function App() {
     const figures = active.mode === 'practice' ? totals(active.ids, active.answers) : null
     const marked = active.marked.includes(q.id)
     content = <>
-      <div className="quiz-header"><div><button className="quiet back" onClick={() => go('home')}>Trang chủ</button><h1>{active.title}</h1>{active.kind === 'chapter' && <p className="subtitle">{chapters[q.chapter - 1]}</p>}</div><span className="mode-badge">{modeNames[active.mode]}</span></div>
+      <div className="quiz-header"><div><button className="quiet back" onClick={() => go('home')}>Trang chủ</button><h1>{active.title}</h1>{(active.kind === 'chapter' || active.kind === 'focus') && <p className="subtitle">{focusAllChapters ? `Chương ${q.chapter} · ` : ''}{chapters[q.chapter - 1]}</p>}</div><span className="mode-badge">{modeNames[active.mode]}</span></div>
       <div className="progress-line"><span>{answered}/{active.ids.length} câu đã trả lời</span><progress value={answered} max={active.ids.length} aria-label="Tiến độ làm bài" /></div>
       <div className="quiz-grid">
         <section className="panel question-card">
@@ -246,7 +278,7 @@ function App() {
           <button className="secondary" onClick={() => go('home')}>Về trang chủ</button>
         </div>
       </section>
-      {active.kind === 'mixed' && <section className="panel setup-panel"><h2>Kết quả theo chương</h2><div className="table-wrap"><table><thead><tr><th>Chương</th><th>Đúng</th><th>Sai</th><th>Chưa trả lời</th></tr></thead><tbody>
+      {(active.kind === 'mixed' || focusAllChapters) && <section className="panel setup-panel"><h2>Kết quả theo chương</h2><div className="table-wrap"><table><thead><tr><th>Chương</th><th>Đúng</th><th>Sai</th><th>Chưa trả lời</th></tr></thead><tbody>
         {chapters.map((title, index) => { const row = totals(active.ids.filter(id => byId.get(id)!.chapter === index + 1), active.answers); return <tr key={title}><th scope="row">Chương {index + 1}</th><td>{row.right}</td><td>{row.wrong}</td><td>{row.blank}</td></tr> })}
       </tbody></table></div></section>}
       <section className="review"><h2>Đáp án và lời giải</h2><div className="chapter-filters">{Object.entries(filters).map(([value, label]) => <button key={value} className={value === filter ? 'pill chosen' : 'pill'} aria-pressed={value === filter} onClick={() => setFilter(value as Filter)}>{label} · {value === 'all' ? total : figures[value as keyof typeof figures]}</button>)}</div>

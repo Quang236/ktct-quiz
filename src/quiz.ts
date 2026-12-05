@@ -1,4 +1,5 @@
 import bank from './data/questions.json'
+import focusBank from './data/focus-questions.json'
 import status from './data/status.json'
 
 export const chapters = [
@@ -20,9 +21,10 @@ export type Question = {
 export const questions: Question[] = bank as Question[]
 export const dataStatus = status
 export const byId = new Map(questions.map(q => [q.id, q]))
+export const focusQuestionIds = focusBank.filter(id => byId.has(id))
 export const letters = ['A', 'B', 'C', 'D', 'E', 'F']
 export type Mode = 'practice' | 'exam'
-export type Kind = 'chapter' | 'mixed' | 'wrong'
+export type Kind = 'chapter' | 'focus' | 'mixed' | 'wrong'
 export type Wrong = { count: number; mastered: boolean }
 export type Attempt = {
   ids: string[]; title: string; kind: Kind; mode: Mode

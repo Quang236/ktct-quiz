@@ -41,6 +41,10 @@ official_ids = {q['id'] for q in official}
 if added:
     missing_feedback = official_ids - option_feedback.keys()
     assert not missing_feedback, sorted(missing_feedback)
+    focus_ids = read(DATA / 'focus-questions.json')
+    assert len(focus_ids) == len(set(focus_ids))
+    assert set(focus_ids) <= official_ids
+    assert {by_id[ident]['chapter'] for ident in focus_ids} == set(range(1, 7))
 for ident, explanations in option_feedback.items():
     if not added and ident not in by_id:
         continue

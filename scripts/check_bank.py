@@ -38,7 +38,7 @@ decisions = [
 by_id = {q['id']: q for q in all_items}
 option_feedback = read(DATA / 'option-feedback.json')
 official_ids = {q['id'] for q in official}
-for ident, explanations in option_feedback['reviewed'].items():
+for ident, explanations in option_feedback.items():
     if not added and ident not in by_id:
         continue
     assert ident in official_ids, ident

@@ -36,6 +36,15 @@ decisions = [
     line.split('\t') for line in (ROOT / 'scripts/review-82.tsv').read_text().splitlines()
 ]
 by_id = {q['id']: q for q in all_items}
+option_feedback = read(DATA / 'option-feedback.json')
+official_ids = {q['id'] for q in official}
+for ident, explanations in option_feedback['reviewed'].items():
+    if not added and ident not in by_id:
+        continue
+    assert ident in official_ids, ident
+    q = by_id[ident]
+    assert explanations.keys() == {text for i, text in enumerate(q['options']) if i != q['answer']}, ident
+    assert all(isinstance(text, str) and text.strip() for text in explanations.values()), ident
 reviewed_chapters = chapter_reviews(bool(added))
 assert reviewed_chapters.keys() <= by_id.keys()
 for q in all_items:

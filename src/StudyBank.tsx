@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import review from '../materials-review.json'
+import { OptionFeedback } from './OptionFeedback'
 import { QuestionSources, sourceCode } from './QuestionSources'
 import { chapters, letters, questions, type Question } from './quiz'
 
@@ -90,6 +91,7 @@ export function StudyBank({ onBack }: { onBack: () => void }) {
             </> : <>
               <h4>Đáp án {letters[q.answer]} · Lời giải</h4>
               <p>{q.explanation}</p>
+              <OptionFeedback question={q} />
               <small>{q.answerOrigin === 'verified' ? 'Đáp án đã đối chiếu' : 'Đáp án theo tài liệu'}</small>
             </>}
             {q.verification && <small>Căn cứ · {q.verification.reference}</small>}

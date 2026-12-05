@@ -4,6 +4,7 @@ import {
   byId, chapters, choose, dataStatus, fresh, letters, outcome, persist, questions,
   restore, shuffle, submit, totals, type Attempt, type Kind, type Mode, type Question, type State,
 } from './quiz'
+import { OptionFeedback } from './OptionFeedback'
 import { QuestionSources } from './QuestionSources'
 import { StudyBank } from './StudyBank'
 import './styles.css'
@@ -131,6 +132,7 @@ function App() {
       <strong>{selected === undefined ? 'Bạn chưa trả lời' : selected === q.answer ? 'Bạn trả lời đúng' : 'Bạn trả lời sai'}</strong>
       <h4>Lời giải thích · Đáp án {letters[q.answer]}</h4>
       <p>{q.explanation}</p>
+      <OptionFeedback question={q} />
       <small>{q.answerOrigin === 'verified' ? 'Đáp án đã đối chiếu' : q.answerOrigin === 'inferred' ? 'Đáp án do AI suy luận' : 'Đáp án theo tài liệu'}</small>
       {q.verification && <small>Đối chiếu · {q.verification.reference}</small>}
       {q.verification?.originalAnswer && <small>Đáp án ghi trong tài liệu gốc · {q.verification.originalAnswer}</small>}

@@ -1,7 +1,7 @@
 import { useRef, useState, type ReactNode } from 'react'
 import { createRoot } from 'react-dom/client'
 import {
-  byId, chapters, choose, dataStatus, focusQuestionIds, fresh, letters, outcome, persist, questions,
+  byId, chapterPracticeIds, chapters, choose, dataStatus, focusQuestionIds, fresh, letters, outcome, persist, questions,
   restore, shuffle, submit, totals, type Attempt, type Kind, type Mode, type Question, type State,
 } from './quiz'
 import { OptionFeedback } from './OptionFeedback'
@@ -12,7 +12,6 @@ import './styles.css'
 const modeNames = { practice: 'Luyện tập', exam: 'Thi thử' }
 const count = new Intl.NumberFormat('vi-VN')
 const decimal = new Intl.NumberFormat('vi-VN', { maximumFractionDigits: 2 })
-const chapterQuestions = chapters.map((_, index) => questions.filter(q => q.chapter === index + 1))
 const focusByChapter = chapters.map((_, index) => focusQuestionIds.filter(id => byId.get(id)?.chapter === index + 1))
 const focusTitle = 'Ôn trọng tâm'
 type View = 'home' | 'study' | 'setup' | 'quiz' | 'results'
@@ -53,7 +52,7 @@ function App() {
   const focusIds = focusByChapter[chapter - 1] ?? focusQuestionIds
   const focusAllChapters = active?.kind === 'focus' && active.title === focusTitle
   const setupDetails = {
-    chapter: { title: `Chương ${chapter}`, size: chapterQuestions[chapter - 1]?.length ?? 0 },
+    chapter: { title: `Chương ${chapter}`, size: chapterPracticeIds[chapter - 1]?.length ?? 0 },
     focus: { title: focusTitle, size: focusIds.length },
     mixed: { title: 'Thi thử tổng hợp', size: questions.length },
     wrong: { title: 'Ôn tập câu sai', size: filteredWrong.length },
@@ -99,7 +98,7 @@ function App() {
         ids = focusIds
         break
       case 'chapter':
-        ids = chapterQuestions[chapter - 1].map(q => q.id)
+        ids = chapterPracticeIds[chapter - 1]
         break
       case 'mixed':
         title = 'Đề tổng hợp'
@@ -172,7 +171,7 @@ function App() {
         <div className="hero-kicker"><Icon name="book" /> Ôn thi cuối kỳ</div>
         <h1>Kinh tế chính trị<br />Mác – Lênin</h1>
         <p>Luyện tập theo chương, làm đề tổng hợp và ôn lại những câu bạn từng trả lời sai.</p>
-        <div className="hero-stats"><span><strong>6</strong> chương</span><span><strong>{count.format(questions.length)}</strong> câu hỏi</span><span><strong>2</strong> chế độ</span></div>
+        <div className="hero-stats"><span><strong>6</strong> chương</span><span><strong>{count.format(questions.length)}</strong> câu trong ngân hàng</span><span><strong>2</strong> chế độ</span></div>
         <button className="secondary hero-action" onClick={() => setup('focus', 0)}><Icon name="play" /> {focusTitle} · {focusQuestionIds.length} câu</button>
       </section>
       {active && <section className="resume panel"><div><strong>{active.submitted ? 'Bài vừa hoàn thành' : 'Bài đang làm'} · {active.title}</strong><p>{Object.keys(active.answers).length}/{active.ids.length} câu đã trả lời · {modeNames[active.mode]}</p></div><button className="primary" onClick={() => { setFilter('all'); go(active.submitted ? 'results' : 'quiz') }}>{active.submitted ? 'Xem kết quả' : 'Tiếp tục làm bài'}</button></section>}
@@ -180,7 +179,7 @@ function App() {
         <div className="section-heading"><h2>Luyện tập theo chương</h2></div>
         <div className="chapter-grid">{chapters.map((title, index) => <button className="chapter-card" key={title} onClick={() => setup('chapter', index + 1)}>
           <span className="card-kicker">Chương {index + 1}</span>
-          <strong>{title}</strong><span className="card-count">{count.format(chapterQuestions[index].length)} câu hỏi</span>
+          <strong>{title}</strong><span className="card-count">{count.format(chapterPracticeIds[index].length)} câu đã chọn lọc</span>
         </button>)}</div>
       </section>
       <section className="home-section"><div className="section-heading"><h2>Ôn tập tổng hợp</h2></div>

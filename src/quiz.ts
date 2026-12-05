@@ -1,4 +1,5 @@
 import bank from './data/questions.json'
+import chapterPracticeBank from './data/chapter-practice.json'
 import focusBank from './data/focus-questions.json'
 import status from './data/status.json'
 
@@ -21,6 +22,8 @@ export type Question = {
 export const questions: Question[] = bank as Question[]
 export const dataStatus = status
 export const byId = new Map(questions.map(q => [q.id, q]))
+export const chapterPracticeIds = chapterPracticeBank.map((ids, index) =>
+  ids.filter(id => byId.get(id)?.chapter === index + 1))
 export const focusQuestionIds = focusBank.filter(id => byId.has(id))
 export const letters = ['A', 'B', 'C', 'D', 'E', 'F']
 export type Mode = 'practice' | 'exam'

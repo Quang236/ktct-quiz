@@ -1,7 +1,10 @@
 """Check extraction coverage, provenance, and question bank integrity."""
 from collections import Counter
 import json
-from build_bank import ROOT, TMP, DATA, choices, equality, signature, inferred_reviews, final_reviews
+from build_bank import (
+    ROOT, TMP, DATA, chapter_reviews, choices, equality, final_reviews,
+    inferred_reviews, signature, source_chapter,
+)
 
 from import_700 import rows as import_rows
 
@@ -33,6 +36,15 @@ decisions = [
     line.split('\t') for line in (ROOT / 'scripts/review-82.tsv').read_text().splitlines()
 ]
 by_id = {q['id']: q for q in all_items}
+reviewed_chapters = chapter_reviews(bool(added))
+assert reviewed_chapters.keys() <= by_id.keys()
+for q in all_items:
+    assert 1 <= q['chapter'] <= 6, q['id']
+    printed_chapter = source_chapter(q)
+    if printed_chapter is not None:
+        assert q['chapter'] == printed_chapter, q['id']
+    elif q['id'] in reviewed_chapters:
+        assert q['chapter'] == reviewed_chapters[q['id']], q['id']
 final = final_reviews()
 imports = {row[0]: row[1:] for row in import_rows('review-700.tsv')} if added else {}
 old_aliases = {source: target for source, target in import_rows('aliases-700.tsv')
@@ -96,7 +108,8 @@ if added:
         assert mark['letter'] == raw['key'] and mark['option'] == raw['parts'][raw['key']], raw['id']
     for ident, (chapter, edition, choice, reference, reason) in imports.items():
         q = by_id[ident]
-        assert q['chapter'] == int(chapter), ident
+        expected_chapter = source_chapter(q) or reviewed_chapters.get(ident, int(chapter))
+        assert q['chapter'] == expected_chapter, ident
         if reference.startswith('Chương '):
             reference = f'{TEXTBOOK}, {reference}'
         assert q['verification']['reference'] == reference, ident
@@ -107,7 +120,6 @@ if added:
 
 
 for q in official:
-    assert 1 <= q['chapter'] <= 6
     assert 3 <= len(q['options']) <= 4
     assert q['text'] and q['explanation'] and all(q['options'])
     assert 0 <= q['answer'] < len(q['options'])

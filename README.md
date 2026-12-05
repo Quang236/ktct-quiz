@@ -18,7 +18,7 @@ Mục **Tra cứu câu hỏi** có toàn bộ câu đã gộp trùng, với bộ
 - `materials-review.json` chứa câu chờ xác minh cùng lý do và đáp án gốc nếu xác định được. Bài luyện tập và đề thi lấy câu từ ngân hàng hợp lệ.
 - `src/data/status.json` ghi số lượng trích xuất, câu trùng, câu chờ xác minh và phân bố theo chương.
 
-Bảng đáp án và các phương án được gạch chân trong PDF là căn cứ ghi đáp án nguồn. Các câu từng dùng đáp án suy luận đã được rà lại và ghi kết luận theo từng câu. Các câu ngoài cấu trúc sáu chương của PDF 689 câu được xếp vào chương gần nhất về kiến thức. Một số lời giải dùng chung cho các câu cùng kiểm tra một khái niệm.
+Bảng đáp án và các phương án được gạch chân trong PDF là căn cứ ghi đáp án nguồn. Các câu từng dùng đáp án suy luận đã được rà lại và ghi kết luận theo từng câu. Ngân hàng ưu tiên chương ghi trong PDF 840 câu, kể cả khi câu được gộp với bản từ nguồn khác. PDF 689 câu và PDF 700 câu đánh số liên tục và không ghi chương. Các câu chỉ có trong hai PDF này được xếp theo chủ đề và nhóm câu liền kề, đối chiếu với sáu chương của giáo trình. Các điều chỉnh sau rà soát được lưu trong `scripts/chapter-review.tsv`. Một số lời giải dùng chung cho các câu cùng kiểm tra một khái niệm.
 
 Có thể tái tạo và kiểm tra dữ liệu bằng Python với gói `pdfplumber`.
 

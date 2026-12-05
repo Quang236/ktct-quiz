@@ -6,7 +6,7 @@ import re
 import unicodedata
 
 from final_review import TEXTBOOK, textbook_reference
-from import_700 import import_700
+from import_700 import import_700, rows
 
 ROOT = Path(__file__).resolve().parents[1]
 TMP = Path('/tmp/ktct-work')
@@ -130,6 +130,22 @@ def final_reviews():
             reference = f'{TEXTBOOK}, {reference}'
         decisions[question_id] = (action, reference, reasoning)
     return decisions
+
+
+def chapter_reviews(include_700):
+    decisions = {}
+    for chapter, question_ids, reason in rows('chapter-review.tsv'):
+        chapter = int(chapter)
+        assert 1 <= chapter <= 6 and reason.strip()
+        for question_id in question_ids.split(','):
+            if include_700 or not question_id.startswith('s700-'):
+                assert question_id not in decisions, question_id
+                decisions[question_id] = chapter
+    return decisions
+
+
+def source_chapter(question):
+    return next((source['chapter'] for source in question['sources'] if 'chapter' in source), None)
 
 
 def main():
@@ -295,6 +311,11 @@ def main():
     assert not final, final.keys()
     merged_700, status700 = import_700(accepted, review, original_questions, added, TEXTBOOK, signature)
     duplicates += merged_700
+    reviewed_chapters = chapter_reviews(bool(added))
+    for q in accepted + review:
+        reviewed_chapter = reviewed_chapters.pop(q['id'], q['chapter'])
+        q['chapter'] = source_chapter(q) or reviewed_chapter
+    assert not reviewed_chapters, reviewed_chapters.keys()
     accepted.sort(key=lambda q: (q['chapter'], q['id'].startswith('s689'), q['sources'][0]['number']))
     DATA.mkdir(parents=True, exist_ok=True)
     write(DATA / 'questions.json', accepted)
